@@ -1,0 +1,150 @@
+log,expected,test_type,predicted,status,confidence,margin,reason,recovery_authorized,correct
+CPU overload caused increased response latency,CPU_OVERLOAD,known_category,CPU_OVERLOAD,CLASSIFIED,0.7419115524507266,0.6823327934990332,ML confidence and margin accepted,False,True
+Express route handler execution failed,API_FAILURE,known_category,API_FAILURE,CLASSIFIED,0.6889086923804305,0.6131574120806735,ML confidence and margin accepted,False,True
+Storage device write failed during persistence,STORAGE_FAILURE,known_category,STORAGE_FAILURE,CLASSIFIED,0.7301529923739672,0.676702830336821,ML confidence and margin accepted,False,True
+CPU quota exhausted during batch processing,CPU_OVERLOAD,known_category,CPU_OVERLOAD,CLASSIFIED,0.8430675592014836,0.8082292205958673,ML confidence and margin accepted,False,True
+Processor contention increased significantly,CPU_OVERLOAD,known_category,CPU_OVERLOAD,CLASSIFIED,0.8281965829136659,0.8037392096763177,ML confidence and margin accepted,False,True
+TemplateNotFound: dashboard_layout.html,RESOURCE_MISSING,known_category,RESOURCE_MISSING,CLASSIFIED,0.7705113072847098,0.745142404774337,ML confidence and margin accepted,False,True
+Container memory limit exceeded,MEMORY_PRESSURE,known_category,MEMORY_PRESSURE,CLASSIFIED,0.8934302542492947,0.8636921214278248,ML confidence and margin accepted,False,True
+CPU overload detected alongside memory pressure,UNKNOWN,conflicting,UNKNOWN,ABSTAIN,0.5049714343119123,0.13245010712468314,Multiple possible failure categories,False,True
+OOM killer terminated application worker,MEMORY_PRESSURE,known_category,MEMORY_PRESSURE,CLASSIFIED,0.5341907584440369,0.45650055291073816,ML prediction corroborated by technical evidence,False,True
+Network interface reported link down,NETWORK_FAILURE,known_category,NETWORK_FAILURE,CLASSIFIED,0.8698411853913343,0.8516909913400612,ML confidence and margin accepted,False,True
+Protected resource access rejected by security policy,PERMISSION_ERROR,known_category,PERMISSION_ERROR,CLASSIFIED,0.8508596224457753,0.832414037291853,ML confidence and margin accepted,False,True
+HTTP 500 returned from checkout route,API_FAILURE,known_category,UNKNOWN,ABSTAIN,0.2570073709086197,0.08635708590522942,Insufficient classification confidence,False,False
+No such file or directory: application_logo.png,RESOURCE_MISSING,known_category,RESOURCE_MISSING,CLASSIFIED,0.9037031789401679,0.8901728243941669,ML confidence and margin accepted,False,True
+Service startup checks completed successfully,NORMAL,known_category,NORMAL,CLASSIFIED,0.9567942290865497,0.9472584753327992,ML confidence and margin accepted,False,True
+Internal server error during account creation,API_FAILURE,known_category,API_FAILURE,CLASSIFIED,0.47271766132463927,0.34571699854550786,ML prediction corroborated by technical evidence,False,True
+Async task cancelled after timeout,TIMEOUT,known_category,TIMEOUT,CLASSIFIED,0.7976138416557239,0.7627139041448175,ML confidence and margin accepted,False,True
+The train arrived at the station,UNKNOWN,out_of_domain,UNKNOWN,ABSTAIN,0.16588448271716616,0.05927689878157108,Insufficient classification confidence,False,True
+Available memory insufficient for new allocation,MEMORY_PRESSURE,known_category,MEMORY_PRESSURE,CLASSIFIED,0.9466493623644714,0.9321292128002089,ML confidence and margin accepted,False,True
+Connection timed out before response arrived,TIMEOUT,known_category,TIMEOUT,CLASSIFIED,0.7993671073630467,0.7558640586687195,ML confidence and margin accepted,False,True
+Tomorrow is a public holiday,UNKNOWN,out_of_domain,UNKNOWN,ABSTAIN,0.16118104473415815,0.02189142943881392,Insufficient classification confidence,False,True
+OperationalError: no such table patient_records,DATABASE_FAILURE,known_category,DATABASE_FAILURE,CLASSIFIED,0.8924717081097753,0.8761439944106209,ML confidence and margin accepted,False,True
+Something failed unexpectedly,UNKNOWN,ambiguous,UNKNOWN,ABSTAIN,0.3221404138624203,0.19101054623099173,Insufficient classification confidence,False,True
+Database connection limit exhausted,DATABASE_FAILURE,known_category,DATABASE_FAILURE,CLASSIFIED,0.6769335203582494,0.6033777041141275,ML confidence and margin accepted,False,True
+Unable to complete operation,UNKNOWN,ambiguous,UNKNOWN,ABSTAIN,0.19355767518366943,0.04940883919682015,Insufficient classification confidence,False,True
+Application encountered a problem,UNKNOWN,ambiguous,UNKNOWN,ABSTAIN,0.28651104927540827,0.13461326943071347,Insufficient classification confidence,False,True
+OutOfMemoryError with invalid configuration settings,UNKNOWN,conflicting,UNKNOWN,ABSTAIN,0.8729013668972042,0.8389081623952496,Multiple possible failure categories,False,True
+ENOSPC while writing application report,STORAGE_FAILURE,known_category,UNKNOWN,ABSTAIN,0.14759985597826283,0.03232132427959296,ML prediction conflicts with technical evidence,False,False
+EACCES returned during resource access,PERMISSION_ERROR,known_category,PERMISSION_ERROR,CLASSIFIED,0.4129302686209727,0.31989714267245317,ML prediction corroborated by technical evidence,False,True
+Invalid settings supplied for listening port,CONFIGURATION_ERROR,known_category,CONFIGURATION_ERROR,CLASSIFIED,0.5903547426022178,0.49967579136939166,ML confidence and margin accepted,False,True
+FileNotFoundError while loading invoice document,RESOURCE_MISSING,known_category,RESOURCE_MISSING,CLASSIFIED,0.5538654752854631,0.4842982844472568,ML confidence and margin accepted,False,True
+SQLite transaction failed because database is locked,DATABASE_FAILURE,known_category,DATABASE_FAILURE,CLASSIFIED,0.8095153576364245,0.7684364940109093,ML confidence and margin accepted,False,True
+Request handler crashed while parsing payload,API_FAILURE,known_category,API_FAILURE,CLASSIFIED,0.6740684415595403,0.6173520335887609,ML confidence and margin accepted,False,True
+Cannot allocate memory for requested operation,MEMORY_PRESSURE,known_category,MEMORY_PRESSURE,CLASSIFIED,0.7737815499484659,0.7369383184439864,ML confidence and margin accepted,False,True
+REST endpoint raised an unexpected TypeError,API_FAILURE,known_category,API_FAILURE,CLASSIFIED,0.624929154759333,0.5601928930866213,ML confidence and margin accepted,False,True
+JSONDecodeError while reading application settings,CONFIGURATION_ERROR,known_category,CONFIGURATION_ERROR,CLASSIFIED,0.701307561673972,0.6501965493371673,ML confidence and margin accepted,False,True
+Authorization policy rejected requested operation,PERMISSION_ERROR,known_category,PERMISSION_ERROR,CLASSIFIED,0.6703044930446689,0.6254978493218736,ML confidence and margin accepted,False,True
+Background operation exceeded its execution deadline,TIMEOUT,known_category,TIMEOUT,CLASSIFIED,0.8463877080140247,0.8225061023930775,ML confidence and margin accepted,False,True
+JDBC driver reported database connection failure,DATABASE_FAILURE,known_category,DATABASE_FAILURE,CLASSIFIED,0.7222588073033089,0.6370246710909439,ML confidence and margin accepted,False,True
+Application readiness check passed,NORMAL,known_category,NORMAL,CLASSIFIED,0.5612425683668856,0.47492366330994173,ML confidence and margin accepted,False,True
+ENOENT while opening application manifest,RESOURCE_MISSING,known_category,RESOURCE_MISSING,CLASSIFIED,0.3362319777799262,0.2449154711234015,ML prediction corroborated by technical evidence,False,True
+Error,UNKNOWN,ambiguous,UNKNOWN,ABSTAIN,0.3396769355414745,0.20436833077120412,Insufficient classification confidence,False,True
+DNS lookup failed with NXDOMAIN response,NETWORK_FAILURE,known_category,NETWORK_FAILURE,CLASSIFIED,0.5996072979051758,0.5081916750620348,ML confidence and margin accepted,False,True
+TCP transport disconnected unexpectedly,NETWORK_FAILURE,known_category,NETWORK_FAILURE,CLASSIFIED,0.8870944736025786,0.8734246072386114,ML confidence and margin accepted,False,True
+FastAPI route raised an application exception,API_FAILURE,known_category,UNKNOWN,ABSTAIN,0.5369685677272947,0.4734284562530899,Insufficient classification confidence,False,False
+HTTP 502 bad gateway returned by application proxy,API_FAILURE,known_category,UNKNOWN,ABSTAIN,0.21746046402438365,0.05097423468693407,Insufficient classification confidence,False,False
+TCP socket reset during communication,NETWORK_FAILURE,known_category,NETWORK_FAILURE,CLASSIFIED,0.8195466210932504,0.792656792504378,ML confidence and margin accepted,False,True
+The classroom has forty students,UNKNOWN,out_of_domain,UNKNOWN,ABSTAIN,0.12976987200026513,0.009086525417158459,Insufficient classification confidence,False,True
+Permission denied while database connection failed,UNKNOWN,conflicting,UNKNOWN,ABSTAIN,0.5106308775140802,0.27199863487994913,Multiple possible failure categories,False,True
+CPU resource limit exceeded by background task,CPU_OVERLOAD,known_category,CPU_OVERLOAD,CLASSIFIED,0.3999380633331547,0.26804342383468893,ML prediction corroborated by technical evidence,False,True
+Filesystem permissions prevented write access,PERMISSION_ERROR,known_category,PERMISSION_ERROR,CLASSIFIED,0.7442770135249165,0.6289006005579243,ML confidence and margin accepted,False,True
+Service dependency health probe returned failure,DEPENDENCY_FAILURE,known_category,DEPENDENCY_FAILURE,CLASSIFIED,0.8777530779441941,0.8471352219681487,ML confidence and margin accepted,False,True
+Insufficient privileges to modify application file,PERMISSION_ERROR,known_category,UNKNOWN,ABSTAIN,0.34152000383971554,0.14907531637063964,Insufficient classification confidence,False,False
+Heap allocation failed during image processing,MEMORY_PRESSURE,known_category,MEMORY_PRESSURE,CLASSIFIED,0.6678095288988517,0.5939135392756429,ML confidence and margin accepted,False,True
+Web server initialization completed without errors,NORMAL,known_category,NORMAL,CLASSIFIED,0.6328863195514766,0.4875027989102212,ML confidence and margin accepted,False,True
+DNS resolution failed and required template is missing,UNKNOWN,conflicting,UNKNOWN,ABSTAIN,0.40350140385457584,0.0847314013776222,Multiple possible failure categories,False,True
+Resident memory consumption exceeded limit,MEMORY_PRESSURE,known_category,MEMORY_PRESSURE,CLASSIFIED,0.7681940405392572,0.7106077342762726,ML confidence and margin accepted,False,True
+SQLAlchemy failed to initialize database session,DATABASE_FAILURE,known_category,DATABASE_FAILURE,CLASSIFIED,0.4993371565363935,0.38835156530454557,ML prediction corroborated by technical evidence,False,True
+Invalid configuration value for worker threads,CONFIGURATION_ERROR,known_category,CONFIGURATION_ERROR,CLASSIFIED,0.8189954768556719,0.7861464468962961,ML confidence and margin accepted,False,True
+Configuration validation failed during initialization,CONFIGURATION_ERROR,known_category,CONFIGURATION_ERROR,CLASSIFIED,0.584430963190481,0.4796668340414222,ML confidence and margin accepted,False,True
+Java OutOfMemoryError during object allocation,MEMORY_PRESSURE,known_category,MEMORY_PRESSURE,CLASSIFIED,0.8084190067624486,0.7779550373040577,ML confidence and margin accepted,False,True
+Unavailable,UNKNOWN,ambiguous,UNKNOWN,ABSTAIN,0.5300373150848211,0.4407908885309734,Insufficient classification confidence,False,True
+Database query failed with invalid column reference,DATABASE_FAILURE,known_category,DATABASE_FAILURE,CLASSIFIED,0.5604284413824112,0.4688680274396293,ML confidence and margin accepted,False,True
+SQL transaction rolled back following deadlock,DATABASE_FAILURE,known_category,DATABASE_FAILURE,CLASSIFIED,0.47583272791839176,0.39794410230708066,ML prediction corroborated by technical evidence,False,True
+MongoDB connection pool could not allocate connection,DATABASE_FAILURE,known_category,DATABASE_FAILURE,CLASSIFIED,0.6408439919878482,0.5348298357239876,ML confidence and margin accepted,False,True
+Dependent reporting microservice not responding,DEPENDENCY_FAILURE,known_category,DEPENDENCY_FAILURE,CLASSIFIED,0.9138839323079737,0.9030850105495561,ML confidence and margin accepted,False,True
+Application resource lookup failed for report template,RESOURCE_MISSING,known_category,RESOURCE_MISSING,CLASSIFIED,0.8898821242202835,0.8704387635800452,ML confidence and margin accepted,False,True
+Upstream authentication provider unhealthy,DEPENDENCY_FAILURE,known_category,DEPENDENCY_FAILURE,CLASSIFIED,0.8758807816350854,0.8557006913147417,ML confidence and margin accepted,False,True
+The restaurant serves breakfast,UNKNOWN,out_of_domain,UNKNOWN,ABSTAIN,0.1490486574083595,0.005053780246568579,Insufficient classification confidence,False,True
+Configuration parser rejected invalid parameter,CONFIGURATION_ERROR,known_category,CONFIGURATION_ERROR,CLASSIFIED,0.8799768926929896,0.8648508145192103,ML confidence and margin accepted,False,True
+Interservice communication failed with required provider,DEPENDENCY_FAILURE,known_category,DEPENDENCY_FAILURE,CLASSIFIED,0.5662303920718037,0.4768611639868598,ML confidence and margin accepted,False,True
+Disk quota exceeded for application directory,STORAGE_FAILURE,known_category,STORAGE_FAILURE,CLASSIFIED,0.4382557646789303,0.26767571567005366,ML prediction corroborated by technical evidence,False,True
+Required JavaScript asset not found,RESOURCE_MISSING,known_category,RESOURCE_MISSING,CLASSIFIED,0.8035909600006486,0.7655156452269493,ML confidence and margin accepted,False,True
+Dependent notification component offline,DEPENDENCY_FAILURE,known_category,DEPENDENCY_FAILURE,CLASSIFIED,0.8991523863688488,0.8885290113110562,ML confidence and margin accepted,False,True
+Network unreachable and upstream service unavailable,UNKNOWN,conflicting,UNKNOWN,ABSTAIN,0.5480353345426698,0.2833824840372991,Multiple possible failure categories,False,True
+Python MemoryError while creating large array,MEMORY_PRESSURE,known_category,MEMORY_PRESSURE,CLASSIFIED,0.43937389880912847,0.37515325549090406,ML prediction corroborated by technical evidence,False,True
+Network packet loss exceeded acceptable limit,NETWORK_FAILURE,known_category,NETWORK_FAILURE,CLASSIFIED,0.7583426833166099,0.6997775926721138,ML confidence and margin accepted,False,True
+Filesystem unable to allocate additional storage blocks,STORAGE_FAILURE,known_category,STORAGE_FAILURE,CLASSIFIED,0.7047579685035784,0.6226576332131335,ML confidence and margin accepted,False,True
+HTTP 504 gateway timeout during report generation,TIMEOUT,known_category,UNKNOWN,ABSTAIN,0.7802235363437668,0.7444589940236498,Multiple possible failure categories,False,False
+Worker process started normally,NORMAL,known_category,UNKNOWN,ABSTAIN,0.23652582653628093,0.021548139507246433,Insufficient classification confidence,False,False
+Disk quota exceeded and CPU saturation detected,UNKNOWN,conflicting,UNKNOWN,ABSTAIN,0.7283705472431353,0.6075120675092436,Multiple possible failure categories,False,True
+The garden contains many flowers,UNKNOWN,out_of_domain,UNKNOWN,ABSTAIN,0.14842814334792176,0.044854406108293124,Insufficient classification confidence,False,True
+Invalid application configuration prevented startup,CONFIGURATION_ERROR,known_category,CONFIGURATION_ERROR,CLASSIFIED,0.8463095183829765,0.8018756060634966,ML confidence and margin accepted,False,True
+Required model resource absent from directory,RESOURCE_MISSING,known_category,RESOURCE_MISSING,CLASSIFIED,0.9030642151906163,0.8882513477447807,ML confidence and margin accepted,False,True
+DNS resolution failed for application hostname,NETWORK_FAILURE,known_category,NETWORK_FAILURE,CLASSIFIED,0.6862746024069951,0.6226382614136675,ML confidence and margin accepted,False,True
+Sustained high CPU usage detected,CPU_OVERLOAD,known_category,CPU_OVERLOAD,CLASSIFIED,0.881488492823588,0.8634151937544418,ML confidence and margin accepted,False,True
+Application template file is missing,RESOURCE_MISSING,known_category,RESOURCE_MISSING,CLASSIFIED,0.8720901515591618,0.8501255735056948,ML confidence and margin accepted,False,True
+Filesystem has insufficient free space for upload,STORAGE_FAILURE,known_category,STORAGE_FAILURE,CLASSIFIED,0.6852706000600343,0.6399021435038138,ML confidence and margin accepted,False,True
+Data synchronization completed successfully,NORMAL,known_category,NORMAL,CLASSIFIED,0.9487460365621038,0.9407300228544211,ML confidence and margin accepted,False,True
+Required environment variable is undefined,CONFIGURATION_ERROR,known_category,CONFIGURATION_ERROR,CLASSIFIED,0.6887302120138419,0.6334094664213421,ML confidence and margin accepted,False,True
+CPU saturation observed across application workers,CPU_OVERLOAD,known_category,CPU_OVERLOAD,CLASSIFIED,0.6997648200213812,0.6423219521104977,ML confidence and margin accepted,False,True
+Required downstream inventory service unavailable,DEPENDENCY_FAILURE,known_category,DEPENDENCY_FAILURE,CLASSIFIED,0.9015494786043129,0.878471592372968,ML confidence and margin accepted,False,True
+No route to host during connectivity probe,NETWORK_FAILURE,known_category,NETWORK_FAILURE,CLASSIFIED,0.8040474517041347,0.7761347104761375,ML confidence and margin accepted,False,True
+Please purchase fresh vegetables,UNKNOWN,out_of_domain,UNKNOWN,ABSTAIN,0.17874171325381,0.07650146777334588,Insufficient classification confidence,False,True
+The football match ended in a draw,UNKNOWN,out_of_domain,UNKNOWN,ABSTAIN,0.17242136350043502,0.05983620216438382,Insufficient classification confidence,False,True
+Socket transport interrupted by connectivity loss,NETWORK_FAILURE,known_category,NETWORK_FAILURE,CLASSIFIED,0.8896053989905723,0.8761064133572478,ML confidence and margin accepted,False,True
+Background processing finished without errors,NORMAL,known_category,UNKNOWN,ABSTAIN,0.4912818860382228,0.389917234716056,Insufficient classification confidence,False,False
+Web controller encountered an unhandled exception,API_FAILURE,known_category,API_FAILURE,CLASSIFIED,0.7843300708867337,0.7467889894033924,ML confidence and margin accepted,False,True
+Disk capacity exceeded while saving logs,STORAGE_FAILURE,known_category,STORAGE_FAILURE,CLASSIFIED,0.6393025685333962,0.542005874730978,ML confidence and margin accepted,False,True
+Request unsuccessful,UNKNOWN,ambiguous,UNKNOWN,ABSTAIN,0.4347737942948271,0.1721697243115105,Insufficient classification confidence,False,True
+Scheduled backup finished successfully,NORMAL,known_category,NORMAL,CLASSIFIED,0.9023516869158215,0.8912175666049684,ML confidence and margin accepted,False,True
+HTTP status=500 while submitting registration,API_FAILURE,known_category,UNKNOWN,ABSTAIN,0.23004475989851442,0.10044593654084955,ML prediction conflicts with technical evidence,False,False
+Required stylesheet file not found,RESOURCE_MISSING,known_category,RESOURCE_MISSING,CLASSIFIED,0.8843670561335832,0.864257751380987,ML confidence and margin accepted,False,True
+Container CPU throttling detected during computation,CPU_OVERLOAD,known_category,CPU_OVERLOAD,CLASSIFIED,0.8629536745760824,0.8391696448203763,ML confidence and margin accepted,False,True
+A new book was published yesterday,UNKNOWN,out_of_domain,UNKNOWN,ABSTAIN,0.19243608243273433,0.04935513042563877,Insufficient classification confidence,False,True
+Incoming request completed with status 201,NORMAL,known_category,NORMAL,CLASSIFIED,0.5768936118068332,0.3630295135491425,ML confidence and margin accepted,False,True
+No space left on device during backup,STORAGE_FAILURE,known_category,STORAGE_FAILURE,CLASSIFIED,0.5175335242017217,0.46594053209718345,ML prediction corroborated by technical evidence,False,True
+PermissionError while opening restricted directory,PERMISSION_ERROR,known_category,PERMISSION_ERROR,CLASSIFIED,0.43875666801620195,0.3010916673510403,ML prediction corroborated by technical evidence,False,True
+User session established successfully,NORMAL,known_category,NORMAL,CLASSIFIED,0.8537730180622609,0.8278088011060908,ML confidence and margin accepted,False,True
+JavaScript heap out of memory,MEMORY_PRESSURE,known_category,MEMORY_PRESSURE,CLASSIFIED,0.9642248992603215,0.9587652670007519,ML confidence and margin accepted,False,True
+Request processing deadline expired,TIMEOUT,known_category,TIMEOUT,CLASSIFIED,0.6061793047983852,0.4570402772799077,ML confidence and margin accepted,False,True
+An unspecified exception occurred,UNKNOWN,ambiguous,UNKNOWN,ABSTAIN,0.15655081194506704,0.021717834169812295,Insufficient classification confidence,False,True
+ReadTimeout while awaiting upstream response,TIMEOUT,known_category,TIMEOUT,CLASSIFIED,0.5819343417374342,0.43646510469227984,ML confidence and margin accepted,False,True
+Persistent storage volume capacity exhausted,STORAGE_FAILURE,known_category,STORAGE_FAILURE,CLASSIFIED,0.909379968851064,0.8889370590986174,ML confidence and margin accepted,False,True
+Malformed TOML detected in service configuration,CONFIGURATION_ERROR,known_category,CONFIGURATION_ERROR,CLASSIFIED,0.6701658838628672,0.5992342768217201,ML confidence and margin accepted,False,True
+Disk partition reported full capacity,STORAGE_FAILURE,known_category,STORAGE_FAILURE,CLASSIFIED,0.7402504782865639,0.7096726838359166,ML confidence and margin accepted,False,True
+Worker process terminated due to memory pressure,MEMORY_PRESSURE,known_category,MEMORY_PRESSURE,CLASSIFIED,0.7660745442397785,0.7073821005697064,ML confidence and margin accepted,False,True
+FileNotFoundError followed by permission denied,UNKNOWN,conflicting,UNKNOWN,ABSTAIN,0.46209483537484763,0.26165305661370064,Multiple possible failure categories,False,True
+Compute worker experiencing processor saturation,CPU_OVERLOAD,known_category,CPU_OVERLOAD,CLASSIFIED,0.9089794056490326,0.8914547429877787,ML confidence and margin accepted,False,True
+Response not received before configured timeout,TIMEOUT,known_category,TIMEOUT,CLASSIFIED,0.7934091563634014,0.7559388471101667,ML confidence and margin accepted,False,True
+Downstream messaging component failed readiness check,DEPENDENCY_FAILURE,known_category,DEPENDENCY_FAILURE,CLASSIFIED,0.7846348800372027,0.7525203143368484,ML confidence and margin accepted,False,True
+Malformed YAML detected in deployment settings,CONFIGURATION_ERROR,known_category,CONFIGURATION_ERROR,CLASSIFIED,0.6099692423691303,0.5507121250082702,ML confidence and margin accepted,False,True
+Worker exceeded maximum allowed execution time,TIMEOUT,known_category,TIMEOUT,CLASSIFIED,0.8799369365530405,0.860423173028924,ML confidence and margin accepted,False,True
+Required upstream pricing service unavailable,DEPENDENCY_FAILURE,known_category,DEPENDENCY_FAILURE,CLASSIFIED,0.9533290744134709,0.9415364449005656,ML confidence and margin accepted,False,True
+Environment variable missing from startup settings,CONFIGURATION_ERROR,known_category,CONFIGURATION_ERROR,CLASSIFIED,0.920018261478606,0.9061574892952446,ML confidence and margin accepted,False,True
+Network unreachable during outbound connection,NETWORK_FAILURE,known_category,NETWORK_FAILURE,CLASSIFIED,0.9103406881520284,0.890113579662525,ML confidence and margin accepted,False,True
+AccessDeniedException while opening user records,PERMISSION_ERROR,known_category,UNKNOWN,ABSTAIN,0.5113886431841724,0.44880007103240416,Insufficient classification confidence,False,False
+Component encountered an issue,UNKNOWN,ambiguous,UNKNOWN,ABSTAIN,0.22424402875097332,0.04515346688549282,Insufficient classification confidence,False,True
+MySQL query execution aborted unexpectedly,DATABASE_FAILURE,known_category,UNKNOWN,ABSTAIN,0.27526909938825556,0.10529250336151086,Insufficient classification confidence,False,False
+TimeoutException during authentication request,TIMEOUT,known_category,TIMEOUT,CLASSIFIED,0.5776939362975034,0.4950819161663748,ML confidence and margin accepted,False,True
+HTTP 500 internal server error and disk is full,UNKNOWN,conflicting,UNKNOWN,ABSTAIN,0.47526310730529847,0.3163545911588723,Multiple possible failure categories,False,True
+Connection interrupted,UNKNOWN,ambiguous,NETWORK_FAILURE,CLASSIFIED,0.5768096396109611,0.4729356570938401,ML confidence and margin accepted,False,False
+Static resource missing from public directory,RESOURCE_MISSING,known_category,RESOURCE_MISSING,CLASSIFIED,0.8348285053414847,0.8094142111667897,ML confidence and margin accepted,False,True
+The museum opens on Monday,UNKNOWN,out_of_domain,UNKNOWN,ABSTAIN,0.1690805168460457,0.0670920068503777,Insufficient classification confidence,False,True
+Health endpoint returned status 200,NORMAL,known_category,UNKNOWN,ABSTAIN,0.26634134387224606,0.07691114415673458,Insufficient classification confidence,False,False
+Socket receive operation timed out,TIMEOUT,known_category,TIMEOUT,CLASSIFIED,0.8246643484110622,0.7839923541380089,ML confidence and margin accepted,False,True
+The library closes at six,UNKNOWN,out_of_domain,UNKNOWN,ABSTAIN,0.13454405516267473,0.021686791787279933,Insufficient classification confidence,False,True
+HTTP 403 returned for restricted endpoint,PERMISSION_ERROR,known_category,UNKNOWN,ABSTAIN,0.5011322039860837,0.41703548813295604,ML prediction conflicts with technical evidence,False,False
+Upstream search microservice failed health verification,DEPENDENCY_FAILURE,known_category,DEPENDENCY_FAILURE,CLASSIFIED,0.8487618875423351,0.826702082548377,ML confidence and margin accepted,False,True
+Read-only filesystem prevented database export,STORAGE_FAILURE,known_category,UNKNOWN,ABSTAIN,0.47477584639760717,0.3237728718230518,Insufficient classification confidence,False,False
+Network routing failure prevented communication,NETWORK_FAILURE,known_category,NETWORK_FAILURE,CLASSIFIED,0.8997471548542251,0.8875890426623331,ML confidence and margin accepted,False,True
+Worker CPU consumption above configured threshold,CPU_OVERLOAD,known_category,CPU_OVERLOAD,CLASSIFIED,0.8489643239641695,0.8224194320050445,ML confidence and margin accepted,False,True
+Failed,UNKNOWN,ambiguous,UNKNOWN,ABSTAIN,0.28006311436333364,0.11662478762897174,Insufficient classification confidence,False,True
+Database connection failed and request timed out,UNKNOWN,conflicting,UNKNOWN,ABSTAIN,0.3699862766361749,0.04333313701991731,Multiple possible failure categories,False,True
+PostgreSQL rejected a new database connection,DATABASE_FAILURE,known_category,DATABASE_FAILURE,CLASSIFIED,0.8898957305671579,0.8662155176721211,ML confidence and margin accepted,False,True
+Processor utilization exceeded safe operating limit,CPU_OVERLOAD,known_category,CPU_OVERLOAD,CLASSIFIED,0.8271480234620521,0.7721472770481859,ML confidence and margin accepted,False,True
+Permission denied while accessing system resource,PERMISSION_ERROR,known_category,PERMISSION_ERROR,CLASSIFIED,0.781250736104634,0.7303745032902772,ML confidence and margin accepted,False,True
+API response serialization failed,API_FAILURE,known_category,API_FAILURE,CLASSIFIED,0.820244849969781,0.7952422464794984,ML confidence and margin accepted,False,True
+External identity service dependency offline,DEPENDENCY_FAILURE,known_category,DEPENDENCY_FAILURE,CLASSIFIED,0.9671515822043334,0.9611690745629891,ML confidence and margin accepted,False,True
+Access denied when writing protected document,PERMISSION_ERROR,known_category,PERMISSION_ERROR,CLASSIFIED,0.7802705750533044,0.7501238534849332,ML confidence and margin accepted,False,True

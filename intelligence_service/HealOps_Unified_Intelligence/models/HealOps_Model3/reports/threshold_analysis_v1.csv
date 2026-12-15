@@ -1,0 +1,6 @@
+metric,critical_threshold,critical_observations,normal_observations,runs_with_threshold_crossing,critical_percentage
+cpu_percent,90.0,2066,41134,108,4.78
+memory_percent,90.0,2489,40711,78,5.76
+latency_ms,1500.0,3710,39490,176,8.59
+error_rate,10.0,6117,37083,189,14.16
+disk_percent,95.0,655,42545,25,1.52

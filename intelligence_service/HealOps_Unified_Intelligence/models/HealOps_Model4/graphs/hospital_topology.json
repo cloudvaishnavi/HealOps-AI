@@ -1,0 +1,140 @@
+{
+    "application_id": "hospital_demo",
+    "services": [
+        {
+            "id": "frontend",
+            "type": "FRONTEND"
+        },
+        {
+            "id": "gateway",
+            "type": "API"
+        },
+        {
+            "id": "appointment_api",
+            "type": "API"
+        },
+        {
+            "id": "patient_api",
+            "type": "API"
+        },
+        {
+            "id": "auth_service",
+            "type": "AUTHENTICATION"
+        },
+        {
+            "id": "database",
+            "type": "DATABASE"
+        },
+        {
+            "id": "cache",
+            "type": "CACHE"
+        },
+        {
+            "id": "storage",
+            "type": "STORAGE"
+        },
+        {
+            "id": "notification",
+            "type": "NOTIFICATION"
+        },
+        {
+            "id": "config_service",
+            "type": "CONFIGURATION"
+        },
+        {
+            "id": "network",
+            "type": "NETWORK"
+        },
+        {
+            "id": "background_worker",
+            "type": "WORKER"
+        }
+    ],
+    "dependencies": [
+        {
+            "source": "frontend",
+            "target": "gateway",
+            "critical": true
+        },
+        {
+            "source": "gateway",
+            "target": "appointment_api",
+            "critical": true
+        },
+        {
+            "source": "gateway",
+            "target": "patient_api",
+            "critical": true
+        },
+        {
+            "source": "gateway",
+            "target": "auth_service",
+            "critical": true
+        },
+        {
+            "source": "appointment_api",
+            "target": "database",
+            "critical": true
+        },
+        {
+            "source": "appointment_api",
+            "target": "cache",
+            "critical": false
+        },
+        {
+            "source": "appointment_api",
+            "target": "notification",
+            "critical": false
+        },
+        {
+            "source": "appointment_api",
+            "target": "config_service",
+            "critical": true
+        },
+        {
+            "source": "patient_api",
+            "target": "database",
+            "critical": true
+        },
+        {
+            "source": "patient_api",
+            "target": "storage",
+            "critical": true
+        },
+        {
+            "source": "auth_service",
+            "target": "database",
+            "critical": true
+        },
+        {
+            "source": "auth_service",
+            "target": "cache",
+            "critical": false
+        },
+        {
+            "source": "database",
+            "target": "storage",
+            "critical": true
+        },
+        {
+            "source": "database",
+            "target": "network",
+            "critical": true
+        },
+        {
+            "source": "notification",
+            "target": "network",
+            "critical": true
+        },
+        {
+            "source": "background_worker",
+            "target": "database",
+            "critical": true
+        },
+        {
+            "source": "background_worker",
+            "target": "notification",
+            "critical": false
+        }
+    ]
+}

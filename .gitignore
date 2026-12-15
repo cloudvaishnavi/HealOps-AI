@@ -1,7 +1,14 @@
 .env
 .env.*
 !.env.example
+intelligence_service/**/.env
+intelligence_service/**/.env.*
+!intelligence_service/**/.env.example
 .venv/
+venv/
+.agent-venv/
+intelligence_service/**/.venv/
+intelligence_service/**/venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -11,7 +18,7 @@ htmlcov/
 *.key
 .agent-credentials.json
 .agent-state/
-.agent-venv/
+intelligence_service/**/configs/calibrations/
 *.egg-info/
 build/
 
@@ -20,3 +27,12 @@ backups/*
 node_modules/
 dist/
 *.log
+*.pid
+tatus
+
+# Exclude duplicate archives, training datasets, and superseded model checkpoints
+# while preserving all active model artifacts and inference code
+*.zip
+intelligence_service/**/model_packages/
+intelligence_service/**/models/**/datasets/
+intelligence_service/**/models/**/versions/

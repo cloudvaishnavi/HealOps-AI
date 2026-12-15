@@ -1,0 +1,29 @@
+{
+    "history": {
+        "type": "array_of_telemetry_objects",
+        "minimum_observations": 24,
+        "sampling_interval_seconds": 5,
+        "required_metrics": [
+            "cpu_percent",
+            "memory_percent",
+            "latency_ms",
+            "error_rate",
+            "disk_percent",
+            "requests_per_second"
+        ],
+        "time_field": [
+            "timestamp",
+            "elapsed_seconds"
+        ]
+    },
+    "thresholds": {
+        "type": "optional_object",
+        "defaults": {
+            "cpu_percent": 90.0,
+            "memory_percent": 90.0,
+            "latency_ms": 1500.0,
+            "error_rate": 10.0,
+            "disk_percent": 95.0
+        }
+    }
+}

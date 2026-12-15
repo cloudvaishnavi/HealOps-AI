@@ -1,0 +1,22 @@
+{
+    "accuracy": 0.5333333333333333,
+    "precision": 0.5544554455445545,
+    "recall": 0.9333333333333333,
+    "f1_score": 0.6956521739130435,
+    "false_positive_rate": 1.0,
+    "confusion_matrix": [
+        [
+            0,
+            180
+        ],
+        [
+            16,
+            224
+        ]
+    ],
+    "samples": 420,
+    "runs": 21,
+    "model_version": "2.0.0",
+    "thresholds_frozen": true,
+    "evaluation_scope": "New controlled workloads in Colab"
+}

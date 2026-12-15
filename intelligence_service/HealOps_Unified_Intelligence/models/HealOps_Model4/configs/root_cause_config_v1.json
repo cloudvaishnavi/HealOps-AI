@@ -1,0 +1,56 @@
+{
+    "model_id": "healops_model_4",
+    "version": "1.0.0",
+    "architecture": "GRAPH_BASED_EVIDENCE_REASONING",
+    "random_seed": 42,
+    "service_types": [
+        "FRONTEND",
+        "API",
+        "DATABASE",
+        "CACHE",
+        "STORAGE",
+        "AUTHENTICATION",
+        "NOTIFICATION",
+        "EXTERNAL_SERVICE",
+        "NETWORK",
+        "CONFIGURATION",
+        "WORKER",
+        "MESSAGE_QUEUE"
+    ],
+    "health_states": [
+        "HEALTHY",
+        "DEGRADED",
+        "FAILED",
+        "UNKNOWN"
+    ],
+    "evidence_types": [
+        "HEALTH_CHECK",
+        "LOG_CLASSIFICATION",
+        "ANOMALY_DETECTION",
+        "FORECAST_WARNING",
+        "DEPENDENCY_FAILURE",
+        "RESOURCE_CHECK",
+        "CONFIGURATION_CHECK",
+        "DATABASE_CHECK",
+        "PROCESS_CHECK",
+        "NETWORK_CHECK"
+    ],
+    "evidence_weights": {
+        "HEALTH_CHECK": 0.9,
+        "LOG_CLASSIFICATION": 0.75,
+        "ANOMALY_DETECTION": 0.65,
+        "FORECAST_WARNING": 0.25,
+        "DEPENDENCY_FAILURE": 0.6,
+        "RESOURCE_CHECK": 0.95,
+        "CONFIGURATION_CHECK": 0.95,
+        "DATABASE_CHECK": 0.95,
+        "PROCESS_CHECK": 0.95,
+        "NETWORK_CHECK": 0.85
+    },
+    "root_cause_threshold": 0.65,
+    "ambiguity_margin": 0.12,
+    "max_root_causes": 5,
+    "graph_edge_direction": "DEPENDENT_TO_DEPENDENCY",
+    "direct_recovery_authorization": false,
+    "unknown_cause_abstention": true
+}

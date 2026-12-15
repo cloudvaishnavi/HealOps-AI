@@ -1,0 +1,67 @@
+{
+    "services": {
+        "type": "array",
+        "required_fields": [
+            "id",
+            "type"
+        ],
+        "supported_types": [
+            "FRONTEND",
+            "API",
+            "DATABASE",
+            "CACHE",
+            "STORAGE",
+            "AUTHENTICATION",
+            "NOTIFICATION",
+            "EXTERNAL_SERVICE",
+            "NETWORK",
+            "CONFIGURATION",
+            "WORKER",
+            "MESSAGE_QUEUE"
+        ]
+    },
+    "dependencies": {
+        "type": "array",
+        "required_fields": [
+            "source",
+            "target"
+        ],
+        "optional_fields": [
+            "critical"
+        ],
+        "direction": "DEPENDENT_TO_DEPENDENCY"
+    },
+    "health_states": {
+        "type": "object",
+        "allowed_values": [
+            "HEALTHY",
+            "DEGRADED",
+            "FAILED",
+            "UNKNOWN"
+        ]
+    },
+    "evidence": {
+        "type": "array",
+        "required_fields": [
+            "service_id",
+            "type",
+            "state"
+        ],
+        "optional_fields": [
+            "confidence",
+            "message"
+        ],
+        "supported_types": [
+            "HEALTH_CHECK",
+            "LOG_CLASSIFICATION",
+            "ANOMALY_DETECTION",
+            "FORECAST_WARNING",
+            "DEPENDENCY_FAILURE",
+            "RESOURCE_CHECK",
+            "CONFIGURATION_CHECK",
+            "DATABASE_CHECK",
+            "PROCESS_CHECK",
+            "NETWORK_CHECK"
+        ]
+    }
+}

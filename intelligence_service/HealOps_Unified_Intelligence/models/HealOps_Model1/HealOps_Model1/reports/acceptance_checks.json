@@ -1,0 +1,10 @@
+{
+    "Accuracy >= 90%": false,
+    "Precision >= 90%": false,
+    "Recall >= 95%": false,
+    "F1 >= 90%": false,
+    "False positive rate <= 10%": false,
+    "Service failure detection = 100%": true,
+    "High error rate detection >= 95%": false,
+    "Memory pressure detection >= 90%": true
+}

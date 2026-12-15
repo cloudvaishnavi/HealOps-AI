@@ -1,0 +1,23 @@
+{
+    "model_id": "healops_model_6",
+    "version": "1.0.0",
+    "architecture": "EVIDENCE_FUSION_AND_SELECTIVE_ABSTENTION",
+    "evidence_weights": {
+        "anomaly_detection": 0.15,
+        "log_classification": 0.2,
+        "failure_forecasting": 0.05,
+        "root_cause_analysis": 0.4,
+        "recovery_recommendation": 0.2
+    },
+    "minimum_evidence_completeness": 0.8,
+    "minimum_root_cause_score": 0.65,
+    "minimum_log_confidence": 0.55,
+    "minimum_decision_score": 0.7,
+    "maximum_evidence_age_seconds": 60,
+    "require_root_cause": true,
+    "require_recovery_recommendation": true,
+    "require_direct_failure_evidence": true,
+    "abstain_on_conflict": true,
+    "abstain_on_multiple_root_causes": true,
+    "direct_recovery_authorization": false
+}

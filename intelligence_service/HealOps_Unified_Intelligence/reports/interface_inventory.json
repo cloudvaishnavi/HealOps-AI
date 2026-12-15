@@ -1,0 +1,113 @@
+{
+    "1": [
+        {
+            "file": "models/HealOps_Model1/HealOps_Model1/inference/anomaly_detector.py",
+            "functions": [],
+            "classes": {
+                "HealOpsAnomalyDetector": [
+                    "__init__(self, model_path=None)",
+                    "validate_input(self, data)",
+                    "calibrate(self, healthy_samples)",
+                    "predict(self, metrics, profile=None)"
+                ]
+            }
+        }
+    ],
+    "2": [
+        {
+            "file": "models/HealOps_Model2/inference/log_classifier.py",
+            "functions": [
+                "normalize_log(message)",
+                "extract_log_evidence_v4(message)",
+                "is_ambiguous_log_v4(message)",
+                "classify_log_v4(message)",
+                "classify_log(message)"
+            ],
+            "classes": {
+                "LogClassifier": [
+                    "predict(self, message)",
+                    "predict_batch(self, messages)"
+                ]
+            }
+        }
+    ],
+    "3": [
+        {
+            "file": "models/HealOps_Model3/inference/predictive_forecaster.py",
+            "functions": [
+                "calculate_slope(values)",
+                "extract_forecast_features(history)",
+                "clip_forecast_predictions(predictions)",
+                "persistence_forecast(X)",
+                "linear_trend_forecast(X)",
+                "boosting_forecast(X, models)",
+                "hybrid_forecast(X)",
+                "forecast_intervals(predictions)",
+                "predict_failure_risk(history, thresholds=None)"
+            ],
+            "classes": {
+                "PredictiveForecaster": [
+                    "predict(self, history, thresholds=None)"
+                ]
+            }
+        }
+    ],
+    "4": [
+        {
+            "file": "models/HealOps_Model4/inference/root_cause_analyzer.py",
+            "functions": [
+                "build_dependency_graph(services, dependencies)",
+                "analyze_dependencies(graph, service_id)",
+                "create_evidence(service_id, evidence_type, state, confidence=1.0, message='')",
+                "process_evidence(graph, evidence)",
+                "critical_dependency_graph(graph)",
+                "analyze_failure_propagation(graph, root_service, health_states)",
+                "score_root_candidates(graph, health_states, grouped_evidence)",
+                "diagnose_root_cause(services, dependencies, health_states, evidence)"
+            ],
+            "classes": {
+                "RootCauseAnalyzer": [
+                    "predict(self, services, dependencies, health_states, evidence)"
+                ]
+            }
+        }
+    ],
+    "5": [
+        {
+            "file": "models/HealOps_Model5/inference/recovery_intelligence.py",
+            "functions": [
+                "validate_recovery_record(record)",
+                "prepare_recovery_history(history)",
+                "calculate_recovery_statistics(history, application_id, service_id, failure_category, action)",
+                "validate_recovery_context(context)",
+                "check_action_safety(action, context)",
+                "rank_recovery_actions(context, history)",
+                "recommend_recovery(context, history=None)"
+            ],
+            "classes": {
+                "RecoveryIntelligence": [
+                    "predict(self, context, history=None)"
+                ]
+            }
+        }
+    ],
+    "6": [
+        {
+            "file": "models/HealOps_Model6/inference/uncertainty_engine.py",
+            "functions": [
+                "validate_normalized_evidence(evidence)",
+                "filter_fresh_evidence(evidence)",
+                "calculate_evidence_completeness(evidence)",
+                "detect_evidence_conflicts(evidence)",
+                "calculate_decision_score(evidence)",
+                "validate_decision_context(context)",
+                "assess_uncertainty(context, evidence)"
+            ],
+            "classes": {
+                "UncertaintyEngine": [
+                    "predict(self, context, evidence)"
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,51 @@
+{
+    "model_id": "healops_model_2",
+    "model_name": "Intelligent Log Classification",
+    "version": "1.0.0",
+    "algorithm": "TF-IDF + Logistic Regression",
+    "training_platform": "Google Colab",
+    "input": {
+        "log_message": {
+            "type": "string",
+            "required": true
+        }
+    },
+    "output": {
+        "predicted_class": "string",
+        "confidence": "number",
+        "class_probabilities": "object",
+        "supporting_evidence": "array",
+        "abstained": "boolean",
+        "recovery_authorized": false
+    },
+    "classes": {
+        "0": "NORMAL",
+        "1": "API_FAILURE",
+        "2": "DATABASE_FAILURE",
+        "3": "RESOURCE_MISSING",
+        "4": "CONFIGURATION_ERROR",
+        "5": "TIMEOUT",
+        "6": "MEMORY_PRESSURE",
+        "7": "CPU_OVERLOAD",
+        "8": "NETWORK_FAILURE",
+        "9": "DEPENDENCY_FAILURE",
+        "10": "PERMISSION_ERROR",
+        "11": "STORAGE_FAILURE"
+    },
+    "class_descriptions": {
+        "NORMAL": "Successful application operation",
+        "API_FAILURE": "Application endpoint or request processing failure",
+        "DATABASE_FAILURE": "Database connection, query or transaction failure",
+        "RESOURCE_MISSING": "Required file or application resource unavailable",
+        "CONFIGURATION_ERROR": "Invalid or missing application configuration",
+        "TIMEOUT": "Operation exceeded its allowed execution time",
+        "MEMORY_PRESSURE": "Insufficient memory or excessive memory usage",
+        "CPU_OVERLOAD": "Excessive processor utilization",
+        "NETWORK_FAILURE": "Network connectivity or transport failure",
+        "DEPENDENCY_FAILURE": "Required upstream service unavailable",
+        "PERMISSION_ERROR": "Unauthorized resource access or operation",
+        "STORAGE_FAILURE": "Storage capacity or write operation failure"
+    },
+    "unknown_handling": "ABSTAIN",
+    "automatic_recovery_authorization": false
+}

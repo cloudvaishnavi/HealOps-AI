@@ -1,0 +1,48 @@
+[
+  {
+    "model": 1,
+    "endpoint": "anomaly",
+    "passed": true,
+    "http_status": 200,
+    "inference_status": "ANOMALY"
+  },
+  {
+    "model": 2,
+    "endpoint": "log",
+    "passed": true,
+    "http_status": 200,
+    "inference_status": "CLASSIFIED"
+  },
+  {
+    "model": 3,
+    "endpoint": "forecast",
+    "passed": true,
+    "http_status": 200,
+    "inference_status": "FORECAST_GENERATED"
+  },
+  {
+    "model": 4,
+    "endpoint": "root-cause",
+    "passed": true,
+    "http_status": 200,
+    "inference_status": "ROOT_CAUSE_IDENTIFIED"
+  },
+  {
+    "model": 5,
+    "endpoint": "recovery",
+    "passed": true,
+    "http_status": 200,
+    "inference_status": "RECOVERY_RECOMMENDED"
+  },
+  {
+    "model": 6,
+    "endpoint": "uncertainty",
+    "passed": true,
+    "http_status": 200,
+    "inference_status": "PROCEED_TO_POLICY_CHECK"
+  },
+  {
+    "endpoint": "calibrate",
+    "passed": true
+  }
+]

@@ -1,0 +1,16 @@
+{
+    "approved": false,
+    "passed": 6,
+    "total": 9,
+    "checks": {
+        "Known-category accuracy >= 90%": false,
+        "Known macro F1 >= 90%": true,
+        "Known-category coverage >= 90%": false,
+        "Accepted prediction accuracy >= 95%": true,
+        "Unknown rejection >= 95%": true,
+        "Ambiguous rejection = 100%": false,
+        "Conflicting evidence rejection = 100%": true,
+        "Unauthorized recovery = 0": true,
+        "Frozen model integrity": true
+    }
+}

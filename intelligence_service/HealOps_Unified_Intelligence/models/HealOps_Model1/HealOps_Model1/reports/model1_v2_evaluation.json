@@ -1,0 +1,19 @@
+{
+    "accuracy": 0.9873015873015873,
+    "precision": 0.9854014598540146,
+    "recall": 1.0,
+    "f1_score": 0.9926470588235294,
+    "false_positive_rate": 0.08888888888888889,
+    "confusion_matrix": [
+        [
+            82,
+            8
+        ],
+        [
+            0,
+            540
+        ]
+    ],
+    "evaluation_scope": "Previously examined held-out experiments",
+    "fresh_validation_required": true
+}

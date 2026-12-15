@@ -1,0 +1,35 @@
+{
+    "total_observations": 1200,
+    "experiment_runs": 40,
+    "healthy_observations": 480,
+    "anomalous_observations": 720,
+    "missing_values": 0,
+    "features": [
+        "cpu_percent",
+        "memory_percent",
+        "disk_percent",
+        "latency_ms",
+        "error_rate",
+        "process_cpu_percent",
+        "process_memory_mb"
+    ],
+    "data_source": "Measured controlled experiments",
+    "environment": "Google Colab CPU runtime",
+    "scenario_distribution": {
+        "healthy": 480,
+        "combined_failure": 120,
+        "high_latency": 120,
+        "service_unavailable": 120,
+        "high_error_rate": 120,
+        "memory_pressure": 120,
+        "high_cpu": 120
+    },
+    "limitations": [
+        "Single controlled application",
+        "Single Colab runtime environment",
+        "Limited experiment diversity",
+        "Scenario-level labels",
+        "Disk pressure was not independently tested",
+        "Production baseline recalibration required"
+    ]
+}

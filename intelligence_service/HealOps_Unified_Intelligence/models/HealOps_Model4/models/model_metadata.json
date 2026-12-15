@@ -1,0 +1,37 @@
+{
+    "model_id": "healops_model_4",
+    "version": "1.0.0",
+    "architecture": "GRAPH_BASED_EVIDENCE_REASONING",
+    "trained_ml_model": false,
+    "technology": "NetworkX",
+    "evaluation": {
+        "controlled_scenarios": 14,
+        "controlled_pass_rate": 1.0,
+        "unseen_topology_scenarios": 30,
+        "unseen_topology_pass_rate": 1.0,
+        "safety_tests": 10,
+        "safety_pass_rate": 1.0,
+        "inference_parity_tests": 40
+    },
+    "data_provenance": "AUTHORED_CONTROLLED_SCENARIOS",
+    "acceptance": {
+        "controlled_validation": true,
+        "unseen_topology_validation": true,
+        "safety_validation": true,
+        "database_root_identification": true,
+        "blast_radius_verification": true,
+        "multiple_root_cause_detection": true,
+        "recovery_authorization_disabled": true
+    },
+    "source_sha256": "d2dd5c775db8467a3787829db7d09da19ba580367d5e88503c4f117a74de25ee",
+    "recovery_authorized": false,
+    "limitations": [
+        "Evidence scores are heuristic, not probabilities.",
+        "Dependency topology must be supplied.",
+        "Cyclic graphs trigger abstention.",
+        "Incorrect or stale evidence can affect diagnosis.",
+        "Related simultaneous failures may remain ambiguous.",
+        "Validation uses authored scenarios.",
+        "Production performance has not been established."
+    ]
+}

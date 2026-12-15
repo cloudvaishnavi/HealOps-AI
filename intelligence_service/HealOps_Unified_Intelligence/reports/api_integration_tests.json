@@ -1,0 +1,52 @@
+[
+  {
+    "test": "Health endpoint",
+    "passed": true,
+    "details": 200
+  },
+  {
+    "test": "Missing API key rejected",
+    "passed": true,
+    "details": 401
+  },
+  {
+    "test": "Invalid API key rejected",
+    "passed": true,
+    "details": 401
+  },
+  {
+    "test": "Authenticated model readiness",
+    "passed": true,
+    "details": 200
+  },
+  {
+    "test": "Model 2 inference endpoint",
+    "passed": true,
+    "details": 200
+  },
+  {
+    "test": "Unauthorized inference rejected",
+    "passed": true,
+    "details": 401
+  },
+  {
+    "test": "Invalid input rejected",
+    "passed": true,
+    "details": 422
+  },
+  {
+    "test": "Complete six-model API pipeline",
+    "passed": true,
+    "details": 200
+  },
+  {
+    "test": "API emergency stop",
+    "passed": true,
+    "details": 200
+  },
+  {
+    "test": "API identity mismatch rejected",
+    "passed": true,
+    "details": 422
+  }
+]

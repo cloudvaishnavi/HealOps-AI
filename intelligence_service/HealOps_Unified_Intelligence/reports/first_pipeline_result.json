@@ -1,0 +1,1422 @@
+{
+  "application_id": "hospital_integration_test",
+  "incident_id": "resource_test_001",
+  "symptom_service": "appointment_api",
+  "root_service": "template_storage",
+  "failure_category": "RESOURCE_MISSING",
+  "status": "PROCEED_TO_POLICY_CHECK",
+  "recommended_action": "RESTORE_RESOURCE",
+  "service_intelligence": {
+    "appointment_api": {
+      "1": {
+        "model_id": "healops_model_1",
+        "version": "4.0.0",
+        "status": "ANOMALY",
+        "is_anomaly": true,
+        "is_warning": false,
+        "ml_score": 0.7497514266417582,
+        "statistical_score": 94.14651302478313,
+        "ml_alert": false,
+        "statistical_alert": true,
+        "health_alert": true,
+        "feature_deviations": {
+          "latency_ms": 94.14651302478313,
+          "process_cpu_percent": 0.0,
+          "process_memory_mb": 0.0
+        },
+        "evidence": [
+          {
+            "feature": "latency_ms",
+            "observed": 1800.0,
+            "baseline": 52.885553759517954,
+            "deviation_score": 94.14651302478313
+          },
+          {
+            "feature": "error_rate",
+            "observed": 0.85,
+            "threshold": 0.3333333333333333,
+            "reason": "Observed request failures"
+          }
+        ],
+        "recovery_authorized": false,
+        "recommended_next_step": "ROOT_CAUSE_ANALYSIS"
+      },
+      "2": {
+        "model_id": "healops_model_2",
+        "version": "4.0.0",
+        "category": "API_FAILURE",
+        "status": "CLASSIFIED",
+        "confidence": 0.587871570176248,
+        "margin": 0.4359002844038786,
+        "candidate_category": "DEPENDENCY_FAILURE",
+        "category_probability": 0.05950506384327869,
+        "decision_source": "TECHNICAL_SIGNATURE",
+        "evidence": {
+          "API_FAILURE": [
+            {
+              "pattern": "\\bhttp(?:/\\d(?:\\.\\d)?)?\\s*(?:status\\s*(?:code)?\\s*[:=]?\\s*)?(?:500|501|502|503|505)\\b",
+              "matched_text": "http 503"
+            }
+          ]
+        },
+        "reason": "Explicit technical signature detected",
+        "recovery_authorized": false,
+        "recommended_next_step": "ROOT_CAUSE_ANALYSIS"
+      },
+      "3": {
+        "model_id": "healops_model_3",
+        "version": "1.0.0",
+        "status": "FORECAST_GENERATED",
+        "risk_level": "CURRENT_CRITICAL",
+        "forecasts": [
+          {
+            "metric": "cpu_percent",
+            "horizon_seconds": 30,
+            "current_value": 28.0,
+            "predicted_value": 30.5686,
+            "lower_bound": 22.2427,
+            "upper_bound": 38.5932,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "memory_percent",
+            "horizon_seconds": 30,
+            "current_value": 45.0,
+            "predicted_value": 43.8291,
+            "lower_bound": 41.9573,
+            "upper_bound": 45.9382,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Ridge Regression",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "latency_ms",
+            "horizon_seconds": 30,
+            "current_value": 1800.0,
+            "predicted_value": 2548.8907,
+            "lower_bound": 2315.0499,
+            "upper_bound": 2682.2264,
+            "critical_threshold": 1500.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 75.8696
+          },
+          {
+            "metric": "error_rate",
+            "horizon_seconds": 30,
+            "current_value": 85.0,
+            "predicted_value": 92.8233,
+            "lower_bound": 90.4069,
+            "upper_bound": 95.0349,
+            "critical_threshold": 10.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Ridge Regression",
+            "recent_slope_per_sample": 3.6957
+          },
+          {
+            "metric": "disk_percent",
+            "horizon_seconds": 30,
+            "current_value": 33.0,
+            "predicted_value": 31.4477,
+            "lower_bound": 30.9002,
+            "upper_bound": 31.9595,
+            "critical_threshold": 95.0,
+            "risk_level": "LOW",
+            "algorithm": "Ridge Regression",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "cpu_percent",
+            "horizon_seconds": 60,
+            "current_value": 28.0,
+            "predicted_value": 29.1185,
+            "lower_bound": 17.0987,
+            "upper_bound": 40.0938,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "memory_percent",
+            "horizon_seconds": 60,
+            "current_value": 45.0,
+            "predicted_value": 45.0126,
+            "lower_bound": 42.1568,
+            "upper_bound": 47.3479,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "latency_ms",
+            "horizon_seconds": 60,
+            "current_value": 1800.0,
+            "predicted_value": 2211.2587,
+            "lower_bound": 1795.1504,
+            "upper_bound": 2429.8567,
+            "critical_threshold": 1500.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 75.8696
+          },
+          {
+            "metric": "error_rate",
+            "horizon_seconds": 60,
+            "current_value": 85.0,
+            "predicted_value": 100.0,
+            "lower_bound": 97.7402,
+            "upper_bound": 100.0,
+            "critical_threshold": 10.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Linear Trend",
+            "recent_slope_per_sample": 3.6957
+          },
+          {
+            "metric": "disk_percent",
+            "horizon_seconds": 60,
+            "current_value": 33.0,
+            "predicted_value": 33.0,
+            "lower_bound": 32.368,
+            "upper_bound": 33.7652,
+            "critical_threshold": 95.0,
+            "risk_level": "LOW",
+            "algorithm": "Linear Trend",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "cpu_percent",
+            "horizon_seconds": 120,
+            "current_value": 28.0,
+            "predicted_value": 27.4227,
+            "lower_bound": 11.0986,
+            "upper_bound": 44.5885,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "memory_percent",
+            "horizon_seconds": 120,
+            "current_value": 45.0,
+            "predicted_value": 45.0,
+            "lower_bound": 41.661,
+            "upper_bound": 54.7316,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Linear Trend",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "latency_ms",
+            "horizon_seconds": 120,
+            "current_value": 1800.0,
+            "predicted_value": 2254.3885,
+            "lower_bound": 1668.3248,
+            "upper_bound": 2664.8561,
+            "critical_threshold": 1500.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 75.8696
+          },
+          {
+            "metric": "error_rate",
+            "horizon_seconds": 120,
+            "current_value": 85.0,
+            "predicted_value": 69.0518,
+            "lower_bound": 59.5997,
+            "upper_bound": 75.6729,
+            "critical_threshold": 10.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 3.6957
+          },
+          {
+            "metric": "disk_percent",
+            "horizon_seconds": 120,
+            "current_value": 33.0,
+            "predicted_value": 33.0,
+            "lower_bound": 32.138,
+            "upper_bound": 34.2056,
+            "critical_threshold": 95.0,
+            "risk_level": "LOW",
+            "algorithm": "Linear Trend",
+            "recent_slope_per_sample": 0.0
+          }
+        ],
+        "warnings": [
+          {
+            "metric": "latency_ms",
+            "horizon_seconds": 30,
+            "current_value": 1800.0,
+            "predicted_value": 2548.8907,
+            "lower_bound": 2315.0499,
+            "upper_bound": 2682.2264,
+            "critical_threshold": 1500.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 75.8696
+          },
+          {
+            "metric": "error_rate",
+            "horizon_seconds": 30,
+            "current_value": 85.0,
+            "predicted_value": 92.8233,
+            "lower_bound": 90.4069,
+            "upper_bound": 95.0349,
+            "critical_threshold": 10.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Ridge Regression",
+            "recent_slope_per_sample": 3.6957
+          },
+          {
+            "metric": "latency_ms",
+            "horizon_seconds": 60,
+            "current_value": 1800.0,
+            "predicted_value": 2211.2587,
+            "lower_bound": 1795.1504,
+            "upper_bound": 2429.8567,
+            "critical_threshold": 1500.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 75.8696
+          },
+          {
+            "metric": "error_rate",
+            "horizon_seconds": 60,
+            "current_value": 85.0,
+            "predicted_value": 100.0,
+            "lower_bound": 97.7402,
+            "upper_bound": 100.0,
+            "critical_threshold": 10.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Linear Trend",
+            "recent_slope_per_sample": 3.6957
+          },
+          {
+            "metric": "latency_ms",
+            "horizon_seconds": 120,
+            "current_value": 1800.0,
+            "predicted_value": 2254.3885,
+            "lower_bound": 1668.3248,
+            "upper_bound": 2664.8561,
+            "critical_threshold": 1500.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 75.8696
+          },
+          {
+            "metric": "error_rate",
+            "horizon_seconds": 120,
+            "current_value": 85.0,
+            "predicted_value": 69.0518,
+            "lower_bound": 59.5997,
+            "upper_bound": 75.6729,
+            "critical_threshold": 10.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 3.6957
+          }
+        ],
+        "earliest_predicted_critical_horizon_seconds": null,
+        "interval_method": "EMPIRICAL_CALIBRATION_RESIDUALS",
+        "recovery_authorized": false,
+        "recommended_next_step": "INVESTIGATE_WITH_ROOT_CAUSE_ENGINE"
+      },
+      "all_log_results": [
+        {
+          "model_id": "healops_model_2",
+          "version": "4.0.0",
+          "category": "API_FAILURE",
+          "status": "CLASSIFIED",
+          "confidence": 0.587871570176248,
+          "margin": 0.4359002844038786,
+          "candidate_category": "DEPENDENCY_FAILURE",
+          "category_probability": 0.05950506384327869,
+          "decision_source": "TECHNICAL_SIGNATURE",
+          "evidence": {
+            "API_FAILURE": [
+              {
+                "pattern": "\\bhttp(?:/\\d(?:\\.\\d)?)?\\s*(?:status\\s*(?:code)?\\s*[:=]?\\s*)?(?:500|501|502|503|505)\\b",
+                "matched_text": "http 503"
+              }
+            ]
+          },
+          "reason": "Explicit technical signature detected",
+          "recovery_authorized": false,
+          "recommended_next_step": "ROOT_CAUSE_ANALYSIS"
+        }
+      ],
+      "observed_at": 1797274688.116337
+    },
+    "database": {
+      "1": {
+        "model_id": "healops_model_1",
+        "version": "4.0.0",
+        "status": "HEALTHY",
+        "is_anomaly": false,
+        "is_warning": false,
+        "ml_score": 0.7497514266417582,
+        "statistical_score": 0.11394087030080337,
+        "ml_alert": false,
+        "statistical_alert": false,
+        "health_alert": false,
+        "feature_deviations": {
+          "latency_ms": 0.11394087030080337,
+          "process_cpu_percent": 0.0,
+          "process_memory_mb": 0.0
+        },
+        "evidence": [],
+        "recovery_authorized": false,
+        "recommended_next_step": "CONTINUE_MONITORING"
+      },
+      "2": {
+        "model_id": "healops_model_2",
+        "version": "4.0.0",
+        "category": "NORMAL",
+        "status": "CLASSIFIED",
+        "confidence": 0.4307614251262082,
+        "margin": 0.31638797612504516,
+        "candidate_category": "NORMAL",
+        "category_probability": 0.4307614251262082,
+        "decision_source": "ML_AND_EVIDENCE",
+        "evidence": {
+          "NORMAL": [
+            {
+              "pattern": "(?:started|initialized|completed).*normally",
+              "matched_text": "started normally"
+            }
+          ]
+        },
+        "reason": "ML prediction corroborated by technical evidence",
+        "recovery_authorized": false,
+        "recommended_next_step": "CONTINUE_MONITORING"
+      },
+      "3": {
+        "model_id": "healops_model_3",
+        "version": "1.0.0",
+        "status": "FORECAST_GENERATED",
+        "risk_level": "HIGH",
+        "forecasts": [
+          {
+            "metric": "cpu_percent",
+            "horizon_seconds": 30,
+            "current_value": 28.0,
+            "predicted_value": 30.4681,
+            "lower_bound": 22.1422,
+            "upper_bound": 38.4927,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "memory_percent",
+            "horizon_seconds": 30,
+            "current_value": 45.0,
+            "predicted_value": 44.7335,
+            "lower_bound": 42.8616,
+            "upper_bound": 46.8425,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Ridge Regression",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "latency_ms",
+            "horizon_seconds": 30,
+            "current_value": 55.0,
+            "predicted_value": 1256.6983,
+            "lower_bound": 1022.8574,
+            "upper_bound": 1390.0339,
+            "critical_threshold": 1500.0,
+            "risk_level": "LOW",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "error_rate",
+            "horizon_seconds": 30,
+            "current_value": 0.0,
+            "predicted_value": 2.0307,
+            "lower_bound": 0.0,
+            "upper_bound": 4.2423,
+            "critical_threshold": 10.0,
+            "risk_level": "LOW",
+            "algorithm": "Ridge Regression",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "disk_percent",
+            "horizon_seconds": 30,
+            "current_value": 33.0,
+            "predicted_value": 32.7585,
+            "lower_bound": 32.211,
+            "upper_bound": 33.2703,
+            "critical_threshold": 95.0,
+            "risk_level": "LOW",
+            "algorithm": "Ridge Regression",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "cpu_percent",
+            "horizon_seconds": 60,
+            "current_value": 28.0,
+            "predicted_value": 36.4982,
+            "lower_bound": 24.4785,
+            "upper_bound": 47.4736,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "memory_percent",
+            "horizon_seconds": 60,
+            "current_value": 45.0,
+            "predicted_value": 47.5609,
+            "lower_bound": 44.7052,
+            "upper_bound": 49.8963,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "latency_ms",
+            "horizon_seconds": 60,
+            "current_value": 55.0,
+            "predicted_value": 1363.8655,
+            "lower_bound": 947.7573,
+            "upper_bound": 1582.4636,
+            "critical_threshold": 1500.0,
+            "risk_level": "POSSIBLE",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "error_rate",
+            "horizon_seconds": 60,
+            "current_value": 0.0,
+            "predicted_value": 0.0,
+            "lower_bound": 0.0,
+            "upper_bound": 3.0977,
+            "critical_threshold": 10.0,
+            "risk_level": "LOW",
+            "algorithm": "Linear Trend",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "disk_percent",
+            "horizon_seconds": 60,
+            "current_value": 33.0,
+            "predicted_value": 33.0,
+            "lower_bound": 32.368,
+            "upper_bound": 33.7652,
+            "critical_threshold": 95.0,
+            "risk_level": "LOW",
+            "algorithm": "Linear Trend",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "cpu_percent",
+            "horizon_seconds": 120,
+            "current_value": 28.0,
+            "predicted_value": 35.8906,
+            "lower_bound": 19.5665,
+            "upper_bound": 53.0564,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "memory_percent",
+            "horizon_seconds": 120,
+            "current_value": 45.0,
+            "predicted_value": 45.0,
+            "lower_bound": 41.661,
+            "upper_bound": 54.7316,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Linear Trend",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "latency_ms",
+            "horizon_seconds": 120,
+            "current_value": 55.0,
+            "predicted_value": 1924.2004,
+            "lower_bound": 1338.1367,
+            "upper_bound": 2334.668,
+            "critical_threshold": 1500.0,
+            "risk_level": "ELEVATED",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "error_rate",
+            "horizon_seconds": 120,
+            "current_value": 0.0,
+            "predicted_value": 41.4068,
+            "lower_bound": 31.9548,
+            "upper_bound": 48.0279,
+            "critical_threshold": 10.0,
+            "risk_level": "HIGH",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "disk_percent",
+            "horizon_seconds": 120,
+            "current_value": 33.0,
+            "predicted_value": 33.0,
+            "lower_bound": 32.138,
+            "upper_bound": 34.2056,
+            "critical_threshold": 95.0,
+            "risk_level": "LOW",
+            "algorithm": "Linear Trend",
+            "recent_slope_per_sample": 0.0
+          }
+        ],
+        "warnings": [
+          {
+            "metric": "latency_ms",
+            "horizon_seconds": 60,
+            "current_value": 55.0,
+            "predicted_value": 1363.8655,
+            "lower_bound": 947.7573,
+            "upper_bound": 1582.4636,
+            "critical_threshold": 1500.0,
+            "risk_level": "POSSIBLE",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "latency_ms",
+            "horizon_seconds": 120,
+            "current_value": 55.0,
+            "predicted_value": 1924.2004,
+            "lower_bound": 1338.1367,
+            "upper_bound": 2334.668,
+            "critical_threshold": 1500.0,
+            "risk_level": "ELEVATED",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "error_rate",
+            "horizon_seconds": 120,
+            "current_value": 0.0,
+            "predicted_value": 41.4068,
+            "lower_bound": 31.9548,
+            "upper_bound": 48.0279,
+            "critical_threshold": 10.0,
+            "risk_level": "HIGH",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          }
+        ],
+        "earliest_predicted_critical_horizon_seconds": 120,
+        "interval_method": "EMPIRICAL_CALIBRATION_RESIDUALS",
+        "recovery_authorized": false,
+        "recommended_next_step": "INVESTIGATE_WITH_ROOT_CAUSE_ENGINE"
+      },
+      "all_log_results": [
+        {
+          "model_id": "healops_model_2",
+          "version": "4.0.0",
+          "category": "NORMAL",
+          "status": "CLASSIFIED",
+          "confidence": 0.4307614251262082,
+          "margin": 0.31638797612504516,
+          "candidate_category": "NORMAL",
+          "category_probability": 0.4307614251262082,
+          "decision_source": "ML_AND_EVIDENCE",
+          "evidence": {
+            "NORMAL": [
+              {
+                "pattern": "(?:started|initialized|completed).*normally",
+                "matched_text": "started normally"
+              }
+            ]
+          },
+          "reason": "ML prediction corroborated by technical evidence",
+          "recovery_authorized": false,
+          "recommended_next_step": "CONTINUE_MONITORING"
+        }
+      ],
+      "observed_at": 1797274688.1163998
+    },
+    "template_storage": {
+      "1": {
+        "model_id": "healops_model_1",
+        "version": "4.0.0",
+        "status": "ANOMALY",
+        "is_anomaly": true,
+        "is_warning": false,
+        "ml_score": 0.7497514266417582,
+        "statistical_score": 94.14651302478313,
+        "ml_alert": false,
+        "statistical_alert": true,
+        "health_alert": true,
+        "feature_deviations": {
+          "latency_ms": 94.14651302478313,
+          "process_cpu_percent": 0.0,
+          "process_memory_mb": 0.0
+        },
+        "evidence": [
+          {
+            "feature": "latency_ms",
+            "observed": 1800.0,
+            "baseline": 52.885553759517954,
+            "deviation_score": 94.14651302478313
+          },
+          {
+            "feature": "error_rate",
+            "observed": 0.85,
+            "threshold": 0.3333333333333333,
+            "reason": "Observed request failures"
+          }
+        ],
+        "recovery_authorized": false,
+        "recommended_next_step": "ROOT_CAUSE_ANALYSIS"
+      },
+      "2": {
+        "model_id": "healops_model_2",
+        "version": "4.0.0",
+        "category": "RESOURCE_MISSING",
+        "status": "CLASSIFIED",
+        "confidence": 0.931172243181731,
+        "margin": 0.9224902278446333,
+        "candidate_category": "RESOURCE_MISSING",
+        "category_probability": 0.931172243181731,
+        "decision_source": "ML_AND_EVIDENCE",
+        "evidence": {
+          "RESOURCE_MISSING": [
+            {
+              "pattern": "filenotfounderror",
+              "matched_text": "filenotfounderror"
+            },
+            {
+              "pattern": "(?:file|template|asset|resource).*(?:missing|not found|absent)",
+              "matched_text": "filenotfounderror: required template is missing"
+            }
+          ]
+        },
+        "reason": "ML prediction corroborated by technical evidence",
+        "recovery_authorized": false,
+        "recommended_next_step": "ROOT_CAUSE_ANALYSIS"
+      },
+      "3": {
+        "model_id": "healops_model_3",
+        "version": "1.0.0",
+        "status": "FORECAST_GENERATED",
+        "risk_level": "CURRENT_CRITICAL",
+        "forecasts": [
+          {
+            "metric": "cpu_percent",
+            "horizon_seconds": 30,
+            "current_value": 28.0,
+            "predicted_value": 30.5686,
+            "lower_bound": 22.2427,
+            "upper_bound": 38.5932,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "memory_percent",
+            "horizon_seconds": 30,
+            "current_value": 45.0,
+            "predicted_value": 43.8291,
+            "lower_bound": 41.9573,
+            "upper_bound": 45.9382,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Ridge Regression",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "latency_ms",
+            "horizon_seconds": 30,
+            "current_value": 1800.0,
+            "predicted_value": 2548.8907,
+            "lower_bound": 2315.0499,
+            "upper_bound": 2682.2264,
+            "critical_threshold": 1500.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 75.8696
+          },
+          {
+            "metric": "error_rate",
+            "horizon_seconds": 30,
+            "current_value": 85.0,
+            "predicted_value": 92.8233,
+            "lower_bound": 90.4069,
+            "upper_bound": 95.0349,
+            "critical_threshold": 10.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Ridge Regression",
+            "recent_slope_per_sample": 3.6957
+          },
+          {
+            "metric": "disk_percent",
+            "horizon_seconds": 30,
+            "current_value": 33.0,
+            "predicted_value": 31.4477,
+            "lower_bound": 30.9002,
+            "upper_bound": 31.9595,
+            "critical_threshold": 95.0,
+            "risk_level": "LOW",
+            "algorithm": "Ridge Regression",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "cpu_percent",
+            "horizon_seconds": 60,
+            "current_value": 28.0,
+            "predicted_value": 29.1185,
+            "lower_bound": 17.0987,
+            "upper_bound": 40.0938,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "memory_percent",
+            "horizon_seconds": 60,
+            "current_value": 45.0,
+            "predicted_value": 45.0126,
+            "lower_bound": 42.1568,
+            "upper_bound": 47.3479,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "latency_ms",
+            "horizon_seconds": 60,
+            "current_value": 1800.0,
+            "predicted_value": 2211.2587,
+            "lower_bound": 1795.1504,
+            "upper_bound": 2429.8567,
+            "critical_threshold": 1500.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 75.8696
+          },
+          {
+            "metric": "error_rate",
+            "horizon_seconds": 60,
+            "current_value": 85.0,
+            "predicted_value": 100.0,
+            "lower_bound": 97.7402,
+            "upper_bound": 100.0,
+            "critical_threshold": 10.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Linear Trend",
+            "recent_slope_per_sample": 3.6957
+          },
+          {
+            "metric": "disk_percent",
+            "horizon_seconds": 60,
+            "current_value": 33.0,
+            "predicted_value": 33.0,
+            "lower_bound": 32.368,
+            "upper_bound": 33.7652,
+            "critical_threshold": 95.0,
+            "risk_level": "LOW",
+            "algorithm": "Linear Trend",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "cpu_percent",
+            "horizon_seconds": 120,
+            "current_value": 28.0,
+            "predicted_value": 27.4227,
+            "lower_bound": 11.0986,
+            "upper_bound": 44.5885,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "memory_percent",
+            "horizon_seconds": 120,
+            "current_value": 45.0,
+            "predicted_value": 45.0,
+            "lower_bound": 41.661,
+            "upper_bound": 54.7316,
+            "critical_threshold": 90.0,
+            "risk_level": "LOW",
+            "algorithm": "Linear Trend",
+            "recent_slope_per_sample": 0.0
+          },
+          {
+            "metric": "latency_ms",
+            "horizon_seconds": 120,
+            "current_value": 1800.0,
+            "predicted_value": 2254.3885,
+            "lower_bound": 1668.3248,
+            "upper_bound": 2664.8561,
+            "critical_threshold": 1500.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 75.8696
+          },
+          {
+            "metric": "error_rate",
+            "horizon_seconds": 120,
+            "current_value": 85.0,
+            "predicted_value": 69.0518,
+            "lower_bound": 59.5997,
+            "upper_bound": 75.6729,
+            "critical_threshold": 10.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 3.6957
+          },
+          {
+            "metric": "disk_percent",
+            "horizon_seconds": 120,
+            "current_value": 33.0,
+            "predicted_value": 33.0,
+            "lower_bound": 32.138,
+            "upper_bound": 34.2056,
+            "critical_threshold": 95.0,
+            "risk_level": "LOW",
+            "algorithm": "Linear Trend",
+            "recent_slope_per_sample": 0.0
+          }
+        ],
+        "warnings": [
+          {
+            "metric": "latency_ms",
+            "horizon_seconds": 30,
+            "current_value": 1800.0,
+            "predicted_value": 2548.8907,
+            "lower_bound": 2315.0499,
+            "upper_bound": 2682.2264,
+            "critical_threshold": 1500.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 75.8696
+          },
+          {
+            "metric": "error_rate",
+            "horizon_seconds": 30,
+            "current_value": 85.0,
+            "predicted_value": 92.8233,
+            "lower_bound": 90.4069,
+            "upper_bound": 95.0349,
+            "critical_threshold": 10.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Ridge Regression",
+            "recent_slope_per_sample": 3.6957
+          },
+          {
+            "metric": "latency_ms",
+            "horizon_seconds": 60,
+            "current_value": 1800.0,
+            "predicted_value": 2211.2587,
+            "lower_bound": 1795.1504,
+            "upper_bound": 2429.8567,
+            "critical_threshold": 1500.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 75.8696
+          },
+          {
+            "metric": "error_rate",
+            "horizon_seconds": 60,
+            "current_value": 85.0,
+            "predicted_value": 100.0,
+            "lower_bound": 97.7402,
+            "upper_bound": 100.0,
+            "critical_threshold": 10.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Linear Trend",
+            "recent_slope_per_sample": 3.6957
+          },
+          {
+            "metric": "latency_ms",
+            "horizon_seconds": 120,
+            "current_value": 1800.0,
+            "predicted_value": 2254.3885,
+            "lower_bound": 1668.3248,
+            "upper_bound": 2664.8561,
+            "critical_threshold": 1500.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 75.8696
+          },
+          {
+            "metric": "error_rate",
+            "horizon_seconds": 120,
+            "current_value": 85.0,
+            "predicted_value": 69.0518,
+            "lower_bound": 59.5997,
+            "upper_bound": 75.6729,
+            "critical_threshold": 10.0,
+            "risk_level": "CURRENT_CRITICAL",
+            "algorithm": "Gradient Boosting",
+            "recent_slope_per_sample": 3.6957
+          }
+        ],
+        "earliest_predicted_critical_horizon_seconds": null,
+        "interval_method": "EMPIRICAL_CALIBRATION_RESIDUALS",
+        "recovery_authorized": false,
+        "recommended_next_step": "INVESTIGATE_WITH_ROOT_CAUSE_ENGINE"
+      },
+      "all_log_results": [
+        {
+          "model_id": "healops_model_2",
+          "version": "4.0.0",
+          "category": "RESOURCE_MISSING",
+          "status": "CLASSIFIED",
+          "confidence": 0.931172243181731,
+          "margin": 0.9224902278446333,
+          "candidate_category": "RESOURCE_MISSING",
+          "category_probability": 0.931172243181731,
+          "decision_source": "ML_AND_EVIDENCE",
+          "evidence": {
+            "RESOURCE_MISSING": [
+              {
+                "pattern": "filenotfounderror",
+                "matched_text": "filenotfounderror"
+              },
+              {
+                "pattern": "(?:file|template|asset|resource).*(?:missing|not found|absent)",
+                "matched_text": "filenotfounderror: required template is missing"
+              }
+            ]
+          },
+          "reason": "ML prediction corroborated by technical evidence",
+          "recovery_authorized": false,
+          "recommended_next_step": "ROOT_CAUSE_ANALYSIS"
+        }
+      ],
+      "observed_at": 1797274688.1164162
+    }
+  },
+  "root_cause_analysis": {
+    "model_id": "healops_model_4",
+    "version": "1.0.0",
+    "status": "ROOT_CAUSE_IDENTIFIED",
+    "root_causes": [
+      {
+        "service_id": "template_storage",
+        "service_type": "STORAGE",
+        "health": "FAILED",
+        "root_cause_score": 0.9858,
+        "direct_failure_evidence": true,
+        "contradictory_evidence": false,
+        "failed_dependencies": [],
+        "evidence": [
+          {
+            "service_id": "template_storage",
+            "type": "ANOMALY_DETECTION",
+            "state": "FAILURE",
+            "confidence": 1.0,
+            "message": "Binary anomaly detector signal"
+          },
+          {
+            "service_id": "template_storage",
+            "type": "LOG_CLASSIFICATION",
+            "state": "FAILURE",
+            "confidence": 0.931172243181731,
+            "message": "RESOURCE_MISSING"
+          },
+          {
+            "service_id": "template_storage",
+            "type": "RESOURCE_CHECK",
+            "state": "FAILURE",
+            "confidence": 1.0,
+            "message": "FileNotFoundError: required template is missing"
+          }
+        ],
+        "propagation": {
+          "root_service": "template_storage",
+          "potentially_affected_services": [
+            "appointment_api"
+          ],
+          "critical_dependents": [
+            "appointment_api"
+          ],
+          "observed_affected_services": [
+            "appointment_api"
+          ],
+          "potential_blast_radius": 1,
+          "observed_blast_radius": 1,
+          "propagation_paths": [
+            {
+              "affected_service": "appointment_api",
+              "root_candidate": "template_storage",
+              "dependency_path": [
+                "appointment_api",
+                "template_storage"
+              ],
+              "distance": 1
+            }
+          ]
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "service_id": "template_storage",
+        "service_type": "STORAGE",
+        "health": "FAILED",
+        "root_cause_score": 0.9858,
+        "direct_failure_evidence": true,
+        "contradictory_evidence": false,
+        "failed_dependencies": [],
+        "evidence": [
+          {
+            "service_id": "template_storage",
+            "type": "ANOMALY_DETECTION",
+            "state": "FAILURE",
+            "confidence": 1.0,
+            "message": "Binary anomaly detector signal"
+          },
+          {
+            "service_id": "template_storage",
+            "type": "LOG_CLASSIFICATION",
+            "state": "FAILURE",
+            "confidence": 0.931172243181731,
+            "message": "RESOURCE_MISSING"
+          },
+          {
+            "service_id": "template_storage",
+            "type": "RESOURCE_CHECK",
+            "state": "FAILURE",
+            "confidence": 1.0,
+            "message": "FileNotFoundError: required template is missing"
+          }
+        ],
+        "propagation": {
+          "root_service": "template_storage",
+          "potentially_affected_services": [
+            "appointment_api"
+          ],
+          "critical_dependents": [
+            "appointment_api"
+          ],
+          "observed_affected_services": [
+            "appointment_api"
+          ],
+          "potential_blast_radius": 1,
+          "observed_blast_radius": 1,
+          "propagation_paths": [
+            {
+              "affected_service": "appointment_api",
+              "root_candidate": "template_storage",
+              "dependency_path": [
+                "appointment_api",
+                "template_storage"
+              ],
+              "distance": 1
+            }
+          ]
+        }
+      },
+      {
+        "service_id": "appointment_api",
+        "service_type": "API",
+        "health": "FAILED",
+        "root_cause_score": 0.425,
+        "direct_failure_evidence": false,
+        "contradictory_evidence": false,
+        "failed_dependencies": [
+          "template_storage"
+        ],
+        "evidence": [
+          {
+            "service_id": "appointment_api",
+            "type": "ANOMALY_DETECTION",
+            "state": "FAILURE",
+            "confidence": 1.0,
+            "message": "Binary anomaly detector signal"
+          },
+          {
+            "service_id": "appointment_api",
+            "type": "LOG_CLASSIFICATION",
+            "state": "FAILURE",
+            "confidence": 0.05950506384327869,
+            "message": "API_FAILURE"
+          },
+          {
+            "service_id": "appointment_api",
+            "type": "HEALTH_CHECK",
+            "state": "FAILURE",
+            "confidence": 1.0,
+            "message": "HTTP 503 Service Unavailable"
+          }
+        ],
+        "propagation": {
+          "root_service": "appointment_api",
+          "potentially_affected_services": [],
+          "critical_dependents": [],
+          "observed_affected_services": [],
+          "potential_blast_radius": 0,
+          "observed_blast_radius": 0,
+          "propagation_paths": []
+        }
+      },
+      {
+        "service_id": "database",
+        "service_type": "DATABASE",
+        "health": "HEALTHY",
+        "root_cause_score": 0.0,
+        "direct_failure_evidence": false,
+        "contradictory_evidence": false,
+        "failed_dependencies": [],
+        "evidence": [
+          {
+            "service_id": "database",
+            "type": "FORECAST_WARNING",
+            "state": "WARNING",
+            "confidence": 1.0,
+            "message": "HIGH"
+          },
+          {
+            "service_id": "database",
+            "type": "HEALTH_CHECK",
+            "state": "HEALTHY",
+            "confidence": 1.0,
+            "message": "Application started normally"
+          }
+        ],
+        "propagation": {
+          "root_service": "database",
+          "potentially_affected_services": [
+            "appointment_api"
+          ],
+          "critical_dependents": [
+            "appointment_api"
+          ],
+          "observed_affected_services": [
+            "appointment_api"
+          ],
+          "potential_blast_radius": 1,
+          "observed_blast_radius": 1,
+          "propagation_paths": [
+            {
+              "affected_service": "appointment_api",
+              "root_candidate": "database",
+              "dependency_path": [
+                "appointment_api",
+                "database"
+              ],
+              "distance": 1
+            }
+          ]
+        }
+      }
+    ],
+    "reason": "Evidence-supported dependency analysis",
+    "score_type": "HEURISTIC_EVIDENCE_SCORE",
+    "recovery_authorized": false,
+    "recommended_next_step": "EVALUATE_RECOVERY_POLICY"
+  },
+  "recovery_recommendation": {
+    "model_id": "healops_model_5",
+    "version": "1.0.0",
+    "status": "RECOVERY_RECOMMENDED",
+    "reason": "Ranked using policy relevance, safety and history",
+    "recommended_action": "RESTORE_RESOURCE",
+    "ranked_actions": [
+      {
+        "action": "RESTORE_RESOURCE",
+        "ranking_score": 0.6725,
+        "risk": "MEDIUM",
+        "statistics": {
+          "action": "RESTORE_RESOURCE",
+          "attempts": 0,
+          "successes": 0,
+          "failures": 0,
+          "observed_success_rate": null,
+          "estimated_success_rate": 0.5,
+          "mean_successful_duration_seconds": null,
+          "history_status": "COLD_START",
+          "history_scope": "APPLICATION_SERVICE_FAILURE_ACTION"
+        },
+        "policy_relevance": 1.0,
+        "duration_score": 0.5,
+        "safety_score": 0.65,
+        "requires_backup": true,
+        "requires_approval": false
+      }
+    ],
+    "blocked_actions": [
+      {
+        "action": "SWITCH_TO_BACKUP",
+        "reasons": [
+          "Action not permitted by policy",
+          "Recovery capability unavailable",
+          "Human approval required"
+        ]
+      }
+    ],
+    "accepted_history_records": 0,
+    "rejected_history_records": 0,
+    "score_type": "HEURISTIC_RECOVERY_RANKING",
+    "recovery_authorized": false,
+    "execution_performed": false,
+    "recommended_next_step": "EVALUATE_RECOVERY_POLICY"
+  },
+  "uncertainty_assessment": {
+    "model_id": "healops_model_6",
+    "version": "1.0.0",
+    "status": "PROCEED_TO_POLICY_CHECK",
+    "reasons": [
+      "Direct failure verified",
+      "Root cause evidence sufficient",
+      "Recovery recommendation consistent",
+      "Independent backend policy evaluation required"
+    ],
+    "evidence_completeness": 1.0,
+    "decision_score": 0.8651,
+    "score_type": "HEURISTIC_EVIDENCE_SCORE",
+    "contributions": {
+      "anomaly_detection": 0.15,
+      "log_classification": 0.1862,
+      "failure_forecasting": 0.0,
+      "root_cause_analysis": 0.3943,
+      "recovery_recommendation": 0.1345
+    },
+    "stale_components": [],
+    "recovery_authorized": false,
+    "execution_performed": false,
+    "recommended_next_step": "EVALUATE_BACKEND_POLICY"
+  },
+  "normalized_evidence": {
+    "anomaly_detection": {
+      "model_id": "healops_model_1",
+      "state": "SUPPORTS_FAILURE",
+      "score": 1.0,
+      "score_source": "BINARY_DETECTOR_SIGNAL",
+      "age_seconds": 0.6202976703643799,
+      "service_id": "template_storage",
+      "incident_id": "resource_test_001",
+      "recovery_authorized": false
+    },
+    "log_classification": {
+      "model_id": "healops_model_2",
+      "state": "SUPPORTS_FAILURE",
+      "score": 0.931172243181731,
+      "score_source": "RETURNED_CATEGORY_ML_PROBABILITY",
+      "age_seconds": 0.6203107833862305,
+      "service_id": "template_storage",
+      "incident_id": "resource_test_001",
+      "recovery_authorized": false,
+      "category": "RESOURCE_MISSING"
+    },
+    "failure_forecasting": {
+      "model_id": "healops_model_3",
+      "state": "UNCERTAIN",
+      "score": 0.0,
+      "score_source": "FORECAST_RISK_STATUS_ONLY",
+      "age_seconds": 0.620319128036499,
+      "service_id": "template_storage",
+      "incident_id": "resource_test_001",
+      "recovery_authorized": false,
+      "risk_level": "CURRENT_CRITICAL"
+    },
+    "root_cause_analysis": {
+      "model_id": "healops_model_4",
+      "state": "SUPPORTS_FAILURE",
+      "score": 0.9858,
+      "score_source": "ROOT_CAUSE_HEURISTIC_SCORE",
+      "age_seconds": 0.6202116089998526,
+      "service_id": "template_storage",
+      "incident_id": "resource_test_001",
+      "recovery_authorized": false
+    },
+    "recovery_recommendation": {
+      "model_id": "healops_model_5",
+      "state": "SUPPORTS_FAILURE",
+      "score": 0.6725,
+      "score_source": "RECOVERY_HEURISTIC_RANKING",
+      "age_seconds": 0.6202205790000335,
+      "service_id": "template_storage",
+      "incident_id": "resource_test_001",
+      "recovery_authorized": false,
+      "recommended_action": "RESTORE_RESOURCE"
+    }
+  },
+  "graph_evidence": [
+    {
+      "service_id": "appointment_api",
+      "type": "ANOMALY_DETECTION",
+      "state": "FAILURE",
+      "confidence": 1.0,
+      "message": "Binary anomaly detector signal"
+    },
+    {
+      "service_id": "appointment_api",
+      "type": "LOG_CLASSIFICATION",
+      "state": "FAILURE",
+      "confidence": 0.05950506384327869,
+      "message": "API_FAILURE"
+    },
+    {
+      "service_id": "appointment_api",
+      "type": "HEALTH_CHECK",
+      "state": "FAILURE",
+      "confidence": 1.0,
+      "message": "HTTP 503 Service Unavailable"
+    },
+    {
+      "service_id": "database",
+      "type": "FORECAST_WARNING",
+      "state": "WARNING",
+      "confidence": 1.0,
+      "message": "HIGH"
+    },
+    {
+      "service_id": "database",
+      "type": "HEALTH_CHECK",
+      "state": "HEALTHY",
+      "confidence": 1.0,
+      "message": "Application started normally"
+    },
+    {
+      "service_id": "template_storage",
+      "type": "ANOMALY_DETECTION",
+      "state": "FAILURE",
+      "confidence": 1.0,
+      "message": "Binary anomaly detector signal"
+    },
+    {
+      "service_id": "template_storage",
+      "type": "LOG_CLASSIFICATION",
+      "state": "FAILURE",
+      "confidence": 0.931172243181731,
+      "message": "RESOURCE_MISSING"
+    },
+    {
+      "service_id": "template_storage",
+      "type": "RESOURCE_CHECK",
+      "state": "FAILURE",
+      "confidence": 1.0,
+      "message": "FileNotFoundError: required template is missing"
+    }
+  ],
+  "guard_reasons": [],
+  "recovery_authorized": false,
+  "execution_performed": false,
+  "processing_time_ms": 620.361
+}

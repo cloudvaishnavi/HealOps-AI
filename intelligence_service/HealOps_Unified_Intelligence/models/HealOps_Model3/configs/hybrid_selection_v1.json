@@ -1,0 +1,17 @@
+{
+    "cpu_percent_h6": "Gradient Boosting",
+    "memory_percent_h6": "Ridge Regression",
+    "latency_ms_h6": "Gradient Boosting",
+    "error_rate_h6": "Ridge Regression",
+    "disk_percent_h6": "Ridge Regression",
+    "cpu_percent_h12": "Gradient Boosting",
+    "memory_percent_h12": "Gradient Boosting",
+    "latency_ms_h12": "Gradient Boosting",
+    "error_rate_h12": "Linear Trend",
+    "disk_percent_h12": "Linear Trend",
+    "cpu_percent_h24": "Gradient Boosting",
+    "memory_percent_h24": "Linear Trend",
+    "latency_ms_h24": "Gradient Boosting",
+    "error_rate_h24": "Gradient Boosting",
+    "disk_percent_h24": "Linear Trend"
+}

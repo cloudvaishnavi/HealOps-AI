@@ -1,0 +1,62 @@
+{
+    "RESTART_SERVICE": {
+        "risk": "MEDIUM",
+        "requires_backup": false,
+        "requires_approval": false
+    },
+    "RECONNECT_DATABASE": {
+        "risk": "LOW",
+        "requires_backup": false,
+        "requires_approval": false
+    },
+    "RESTORE_RESOURCE": {
+        "risk": "MEDIUM",
+        "requires_backup": true,
+        "requires_approval": false
+    },
+    "ROLLBACK_CONFIGURATION": {
+        "risk": "MEDIUM",
+        "requires_backup": true,
+        "requires_approval": false
+    },
+    "RETRY_WITH_BACKOFF": {
+        "risk": "LOW",
+        "requires_backup": false,
+        "requires_approval": false
+    },
+    "SWITCH_TO_BACKUP": {
+        "risk": "MEDIUM",
+        "requires_backup": false,
+        "requires_approval": true
+    },
+    "ENABLE_CIRCUIT_BREAKER": {
+        "risk": "MEDIUM",
+        "requires_backup": false,
+        "requires_approval": false
+    },
+    "REDUCE_WORKLOAD": {
+        "risk": "MEDIUM",
+        "requires_backup": false,
+        "requires_approval": true
+    },
+    "SCALE_SERVICE": {
+        "risk": "HIGH",
+        "requires_backup": false,
+        "requires_approval": true
+    },
+    "ROTATE_LOGS": {
+        "risk": "MEDIUM",
+        "requires_backup": false,
+        "requires_approval": true
+    },
+    "RELOAD_CONFIGURATION": {
+        "risk": "MEDIUM",
+        "requires_backup": false,
+        "requires_approval": true
+    },
+    "MANUAL_INVESTIGATION": {
+        "risk": "NONE",
+        "requires_backup": false,
+        "requires_approval": true
+    }
+}

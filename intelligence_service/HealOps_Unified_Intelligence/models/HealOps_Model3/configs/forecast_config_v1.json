@@ -1,0 +1,38 @@
+{
+    "model_id": "healops_model_3",
+    "version": "1.0.0",
+    "random_seed": 42,
+    "telemetry_features": [
+        "cpu_percent",
+        "memory_percent",
+        "latency_ms",
+        "error_rate",
+        "disk_percent",
+        "requests_per_second"
+    ],
+    "forecast_targets": [
+        "cpu_percent",
+        "memory_percent",
+        "latency_ms",
+        "error_rate",
+        "disk_percent"
+    ],
+    "sample_interval_seconds": 5,
+    "history_window": 24,
+    "forecast_horizons": {
+        "30_seconds": 6,
+        "60_seconds": 12,
+        "120_seconds": 24
+    },
+    "default_thresholds": {
+        "cpu_percent": 90.0,
+        "memory_percent": 90.0,
+        "latency_ms": 1500.0,
+        "error_rate": 10.0,
+        "disk_percent": 95.0
+    },
+    "error_rate_unit": "percent",
+    "application_specific_thresholds": true,
+    "direct_recovery_authorization": false,
+    "created_at": "2026-12-14T17:35:59.803739+00:00"
+}

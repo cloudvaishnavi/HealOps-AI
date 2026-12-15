@@ -1,0 +1,45 @@
+{
+    "model_id": "healops_model_1",
+    "name": "Adaptive Hybrid Anomaly Detection",
+    "version": "4.0.0",
+    "algorithm": "Isolation Forest + Robust Statistics",
+    "framework": "scikit-learn",
+    "training_environment": "Google Colab",
+    "model_file": "models/anomaly_detector_v4.joblib",
+    "sha256": "0c9186a130e662d307c2f08b1ef794bb7665e147e95e9771d7e35528a81eb61a",
+    "input_features": [
+        "cpu_percent",
+        "memory_percent",
+        "disk_percent",
+        "latency_ms",
+        "error_rate",
+        "process_cpu_percent",
+        "process_memory_mb"
+    ],
+    "active_features": [
+        "cpu_percent",
+        "memory_percent",
+        "latency_ms",
+        "error_rate",
+        "process_cpu_percent",
+        "process_memory_mb"
+    ],
+    "excluded_features": [
+        "disk_percent"
+    ],
+    "metrics": {
+        "accuracy": 0.995,
+        "precision": 1.0,
+        "recall": 0.9916666666666667,
+        "f1_score": 0.99581589958159,
+        "false_positive_rate": 0.0,
+        "healthy_warning_rate": 0.0
+    },
+    "validation_samples": 600,
+    "validation_runs": 30,
+    "status": "approved_controlled_prototype",
+    "application_calibration_required": true,
+    "sklearn_version": "1.6.1",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3"
+}

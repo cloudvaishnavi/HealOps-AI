@@ -1,0 +1,160 @@
+{
+    "model_id": "healops_model_2",
+    "version": "4.0.0",
+    "algorithm": "Logistic Regression",
+    "confidence_threshold": 0.55,
+    "margin_threshold": 0.15,
+    "evidence_confidence_floor": 0.2,
+    "failure_classes": {
+        "0": "NORMAL",
+        "1": "API_FAILURE",
+        "2": "DATABASE_FAILURE",
+        "3": "RESOURCE_MISSING",
+        "4": "CONFIGURATION_ERROR",
+        "5": "TIMEOUT",
+        "6": "MEMORY_PRESSURE",
+        "7": "CPU_OVERLOAD",
+        "8": "NETWORK_FAILURE",
+        "9": "DEPENDENCY_FAILURE",
+        "10": "PERMISSION_ERROR",
+        "11": "STORAGE_FAILURE"
+    },
+    "evidence_patterns": {
+        "API_FAILURE": [
+            "\\bhttp(?:/\\d(?:\\.\\d)?)?\\s*(?:status\\s*(?:code)?\\s*[:=]?\\s*)?(?:500|501|502|503|505)\\b",
+            "\\bstatus(?:[_ ]code)?\\s*[:=]?\\s*(?:500|501|502|503|505)\\b",
+            "internal server error",
+            "bad gateway",
+            "(?:endpoint|controller|route|handler).*(?:exception|crashed|failed)",
+            "(?:api|response).*serialization failed"
+        ],
+        "DATABASE_FAILURE": [
+            "(?:postgres(?:ql)?|mysql|sqlite|mongodb|sqlalchemy|jdbc|database|sql).*(?:failed|locked|error|exhausted|aborted|rejected|deadlock)",
+            "no such table",
+            "database connection.*(?:unavailable|refused)",
+            "database.*(?:invalid column|connection limit)"
+        ],
+        "RESOURCE_MISSING": [
+            "filenotfounderror",
+            "templatenotfound",
+            "\\benoent\\b",
+            "no such file",
+            "(?:file|template|asset|resource).*(?:missing|not found|absent)"
+        ],
+        "CONFIGURATION_ERROR": [
+            "jsondecodeerror",
+            "configuration.*(?:invalid|failed|error)",
+            "invalid.*(?:configuration|settings|port)",
+            "environment variable.*(?:missing|undefined)",
+            "malformed.*(?:yaml|json|toml)"
+        ],
+        "TIMEOUT": [
+            "timeout",
+            "timed out",
+            "deadline.*(?:exceeded|expired)",
+            "http\\s*504",
+            "gateway timeout",
+            "\\bhttp\\s*504\\b",
+            "status\\s*[:=]?\\s*504\\b",
+            "execution deadline",
+            "maximum allowed execution time",
+            "response.*not received.*timeout"
+        ],
+        "MEMORY_PRESSURE": [
+            "outofmemoryerror",
+            "out of memory",
+            "\\boom\\b",
+            "memoryerror",
+            "heap.*(?:exhausted|failed)",
+            "memory.*(?:pressure|limit|allocation failed)",
+            "cannot allocate memory"
+        ],
+        "CPU_OVERLOAD": [
+            "cpu.*(?:overload|saturation|throttling)",
+            "cpu.*(?:high|exceeded|limit)",
+            "processor.*(?:utilization|contention)",
+            "cpu quota exhausted"
+        ],
+        "NETWORK_FAILURE": [
+            "dns.*(?:failed|error|nxdomain)",
+            "network.*(?:unreachable|failure|down)",
+            "no route to host",
+            "tcp.*(?:reset|disconnected)",
+            "packet loss",
+            "socket transport"
+        ],
+        "DEPENDENCY_FAILURE": [
+            "(?:upstream|downstream|dependent).*(?:unavailable|failed|offline|unhealthy)",
+            "dependency.*(?:failed|unavailable|offline)",
+            "microservice.*(?:unavailable|not responding)",
+            "interservice.*failed"
+        ],
+        "PERMISSION_ERROR": [
+            "permissionerror",
+            "permission denied",
+            "access denied",
+            "\\beacces\\b",
+            "insufficient privileges",
+            "http\\s*403",
+            "accessdeniedexception",
+            "insufficient (?:access )?privileges",
+            "(?:access|authorization).*denied",
+            "forbidden",
+            "status\\s*[:=]?\\s*403\\b",
+            "(?:permissions|security policy).*prevented",
+            "access control.*rejected"
+        ],
+        "STORAGE_FAILURE": [
+            "\\benospc\\b",
+            "no space left",
+            "disk quota exceeded",
+            "disk.*(?:full|capacity exceeded)",
+            "filesystem.*(?:read.only|insufficient free space)",
+            "storage.*(?:write failed|capacity exhausted)",
+            "read[- ]only filesystem",
+            "filesystem.*read[- ]only",
+            "storage.*(?:quota|capacity|volume).*exhausted",
+            "disk.*(?:allocation failed|insufficient space)",
+            "storage device.*write failed",
+            "filesystem.*unable to allocate",
+            "persistent.*volume.*capacity"
+        ],
+        "NORMAL": [
+            "\\b(?:http|status)\\s*[:=]?\\s*20[0-9]\\b",
+            "(?:completed|finished|started|initialized|established).*successfully",
+            "(?:started|initialized|completed).*normally",
+            "without (?:errors|exceptions|faults)",
+            "(?:health|readiness|liveness|startup).*checks?.*passed",
+            "exit code (?:0|zero)\\b",
+            "ready to serve"
+        ]
+    },
+    "ambiguity_patterns": [
+        "connection refused",
+        "service unavailable",
+        "unexpected error occurred",
+        "operation failed",
+        "unknown error",
+        "request failed",
+        "internal error",
+        "something went wrong",
+        "connection failed",
+        "connection interrupted",
+        "connection lost",
+        "component unavailable",
+        "component failed",
+        "request unsuccessful",
+        "application encountered a problem",
+        "unable to complete operation",
+        "an unspecified exception occurred",
+        "something failed unexpectedly",
+        "component encountered an issue",
+        "error",
+        "failed",
+        "unavailable"
+    ],
+    "recovery_authorized": false,
+    "training_records": 487,
+    "development_accuracy": 100.0,
+    "independent_validation": "PENDING"
+}

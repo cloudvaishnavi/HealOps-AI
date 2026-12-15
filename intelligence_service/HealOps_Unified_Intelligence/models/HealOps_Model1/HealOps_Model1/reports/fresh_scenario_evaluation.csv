@@ -1,0 +1,8 @@
+scenario,samples,accuracy,detection_rate
+combined_failure,40,100.0,100.0
+healthy,180,0.0,100.0
+high_cpu,40,100.0,100.0
+high_error_rate,40,60.0,60.0
+high_latency,40,100.0,100.0
+memory_pressure,40,100.0,100.0
+service_unavailable,40,100.0,100.0

@@ -1,0 +1,12 @@
+{
+    "statuses": [
+        "ROOT_CAUSE_IDENTIFIED",
+        "MULTIPLE_ROOT_CAUSES",
+        "NO_FAILURE_DETECTED",
+        "ABSTAIN"
+    ],
+    "root_causes": "ranked candidate objects",
+    "candidates": "ranked diagnostic evidence",
+    "score_type": "HEURISTIC_EVIDENCE_SCORE",
+    "recovery_authorized": false
+}

@@ -1,0 +1,11 @@
+test,expected,actual,recovery_authorized,passed
+Empty topology,ABSTAIN,ABSTAIN,False,True
+Cyclic topology,ABSTAIN,ABSTAIN,False,True
+Unknown dependency,ABSTAIN,ABSTAIN,False,True
+Duplicate service,ABSTAIN,ABSTAIN,False,True
+Invalid confidence,ABSTAIN,ABSTAIN,False,True
+Unknown evidence service,ABSTAIN,ABSTAIN,False,True
+Invalid evidence type,ABSTAIN,ABSTAIN,False,True
+Null evidence,ABSTAIN,ABSTAIN,False,True
+Invalid health input,ABSTAIN,ABSTAIN,False,True
+Duplicate evidence protection,ROOT_CAUSE_IDENTIFIED,ROOT_CAUSE_IDENTIFIED,False,True

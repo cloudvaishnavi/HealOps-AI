@@ -1,0 +1,76 @@
+{
+    "context_example": {
+        "application_id": "hospital_demo",
+        "service_id": "database",
+        "incident_id": "incident_001",
+        "failure_category": "DATABASE_FAILURE",
+        "root_cause_status": "ROOT_CAUSE_IDENTIFIED",
+        "recovery_status": "RECOVERY_RECOMMENDED",
+        "recommended_action": "RECONNECT_DATABASE",
+        "direct_failure_verified": true,
+        "emergency_stop": false
+    },
+    "evidence_example": {
+        "anomaly_detection": {
+            "model_id": "healops_model_1",
+            "state": "SUPPORTS_FAILURE",
+            "score": 0.95,
+            "age_seconds": 2,
+            "service_id": "database",
+            "incident_id": "incident_001",
+            "recovery_authorized": false
+        },
+        "log_classification": {
+            "model_id": "healops_model_2",
+            "state": "SUPPORTS_FAILURE",
+            "score": 0.95,
+            "age_seconds": 2,
+            "service_id": "database",
+            "incident_id": "incident_001",
+            "recovery_authorized": false,
+            "category": "DATABASE_FAILURE"
+        },
+        "failure_forecasting": {
+            "model_id": "healops_model_3",
+            "state": "UNCERTAIN",
+            "score": 0.5,
+            "age_seconds": 2,
+            "service_id": "database",
+            "incident_id": "incident_001",
+            "recovery_authorized": false
+        },
+        "root_cause_analysis": {
+            "model_id": "healops_model_4",
+            "state": "SUPPORTS_FAILURE",
+            "score": 0.98,
+            "age_seconds": 2,
+            "service_id": "database",
+            "incident_id": "incident_001",
+            "recovery_authorized": false
+        },
+        "recovery_recommendation": {
+            "model_id": "healops_model_5",
+            "state": "SUPPORTS_FAILURE",
+            "score": 0.85,
+            "age_seconds": 2,
+            "service_id": "database",
+            "incident_id": "incident_001",
+            "recovery_authorized": false,
+            "recommended_action": "RECONNECT_DATABASE"
+        }
+    },
+    "supported_components": {
+        "anomaly_detection": "healops_model_1",
+        "log_classification": "healops_model_2",
+        "failure_forecasting": "healops_model_3",
+        "root_cause_analysis": "healops_model_4",
+        "recovery_recommendation": "healops_model_5"
+    },
+    "valid_signal_states": [
+        "SUPPORTS_FAILURE",
+        "SUPPORTS_HEALTHY",
+        "UNAVAILABLE",
+        "UNCERTAIN"
+    ],
+    "trusted_backend_input_required": true
+}

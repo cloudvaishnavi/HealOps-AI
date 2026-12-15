@@ -1,0 +1,45 @@
+{
+    "context": {
+        "application_id": "string",
+        "service_id": "string",
+        "failure_category": [
+            "API_FAILURE",
+            "DATABASE_FAILURE",
+            "RESOURCE_MISSING",
+            "CONFIGURATION_ERROR",
+            "TIMEOUT",
+            "MEMORY_PRESSURE",
+            "CPU_OVERLOAD",
+            "NETWORK_FAILURE",
+            "DEPENDENCY_FAILURE",
+            "PERMISSION_ERROR",
+            "STORAGE_FAILURE",
+            "UNKNOWN",
+            "NORMAL"
+        ],
+        "registered_service": "boolean",
+        "allowed_actions": "array[string]",
+        "available_actions": "array[string]",
+        "emergency_stop": "boolean",
+        "attempts": "non-negative integer",
+        "seconds_since_last_attempt": "non-negative number",
+        "verified_backup": "boolean",
+        "approved_actions": "array[string]",
+        "diagnosis_status": "string"
+    },
+    "history": {
+        "type": "array",
+        "optional": true,
+        "required_record_fields": [
+            "incident_id",
+            "application_id",
+            "service_id",
+            "failure_category",
+            "action",
+            "success",
+            "duration_seconds",
+            "verified",
+            "timestamp"
+        ]
+    }
+}

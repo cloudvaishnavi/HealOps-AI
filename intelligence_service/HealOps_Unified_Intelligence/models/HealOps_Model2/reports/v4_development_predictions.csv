@@ -1,0 +1,150 @@
+log,expected,predicted,status,confidence,decision_source,reason,test_type,recovery_authorized,correct
+CPU overload caused increased response latency,CPU_OVERLOAD,CPU_OVERLOAD,CLASSIFIED,0.7628700145187792,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Express route handler execution failed,API_FAILURE,API_FAILURE,CLASSIFIED,0.7820543996870867,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Storage device write failed during persistence,STORAGE_FAILURE,STORAGE_FAILURE,CLASSIFIED,0.8992454633467336,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+CPU quota exhausted during batch processing,CPU_OVERLOAD,CPU_OVERLOAD,CLASSIFIED,0.8536500483215561,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Processor contention increased significantly,CPU_OVERLOAD,CPU_OVERLOAD,CLASSIFIED,0.8512775098341294,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+TemplateNotFound: dashboard_layout.html,RESOURCE_MISSING,RESOURCE_MISSING,CLASSIFIED,0.7915270612503817,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Container memory limit exceeded,MEMORY_PRESSURE,MEMORY_PRESSURE,CLASSIFIED,0.9093154128055416,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+CPU overload detected alongside memory pressure,UNKNOWN,UNKNOWN,ABSTAIN,0.5220879744891701,NONE,Multiple possible failure categories,conflicting,False,True
+OOM killer terminated application worker,MEMORY_PRESSURE,MEMORY_PRESSURE,CLASSIFIED,0.5411722589315368,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Network interface reported link down,NETWORK_FAILURE,NETWORK_FAILURE,CLASSIFIED,0.8422642580672868,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Protected resource access rejected by security policy,PERMISSION_ERROR,PERMISSION_ERROR,CLASSIFIED,0.9532414554325438,ML,ML confidence and margin accepted,known_category,False,True
+HTTP 500 returned from checkout route,API_FAILURE,API_FAILURE,CLASSIFIED,0.5595960217367708,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+No such file or directory: application_logo.png,RESOURCE_MISSING,RESOURCE_MISSING,CLASSIFIED,0.9112991275523974,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Service startup checks completed successfully,NORMAL,NORMAL,CLASSIFIED,0.975976984997071,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Internal server error during account creation,API_FAILURE,API_FAILURE,CLASSIFIED,0.5601606609769704,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Async task cancelled after timeout,TIMEOUT,TIMEOUT,CLASSIFIED,0.8561966971845087,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+The train arrived at the station,UNKNOWN,UNKNOWN,ABSTAIN,0.15630761035301474,NONE,Insufficient classification confidence,out_of_domain,False,True
+Available memory insufficient for new allocation,MEMORY_PRESSURE,MEMORY_PRESSURE,CLASSIFIED,0.9093962942287769,ML,ML confidence and margin accepted,known_category,False,True
+Connection timed out before response arrived,TIMEOUT,TIMEOUT,CLASSIFIED,0.7428607633183635,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Tomorrow is a public holiday,UNKNOWN,UNKNOWN,ABSTAIN,0.16389715802768745,NONE,Insufficient classification confidence,out_of_domain,False,True
+OperationalError: no such table patient_records,DATABASE_FAILURE,DATABASE_FAILURE,CLASSIFIED,0.8628693962888782,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Something failed unexpectedly,UNKNOWN,UNKNOWN,ABSTAIN,0.3030692681119792,NONE,Insufficient context to identify failure,ambiguous,False,True
+Database connection limit exhausted,DATABASE_FAILURE,DATABASE_FAILURE,CLASSIFIED,0.7463870013404917,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Unable to complete operation,UNKNOWN,UNKNOWN,ABSTAIN,0.23667634409943616,NONE,Insufficient context to identify failure,ambiguous,False,True
+Application encountered a problem,UNKNOWN,UNKNOWN,ABSTAIN,0.43648780014367483,NONE,Insufficient context to identify failure,ambiguous,False,True
+OutOfMemoryError with invalid configuration settings,UNKNOWN,UNKNOWN,ABSTAIN,0.900046941105064,NONE,Multiple possible failure categories,conflicting,False,True
+ENOSPC while writing application report,STORAGE_FAILURE,STORAGE_FAILURE,CLASSIFIED,0.16762206009472874,TECHNICAL_SIGNATURE,Explicit technical signature detected,known_category,False,True
+EACCES returned during resource access,PERMISSION_ERROR,PERMISSION_ERROR,CLASSIFIED,0.5698851764853187,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Invalid settings supplied for listening port,CONFIGURATION_ERROR,CONFIGURATION_ERROR,CLASSIFIED,0.6344607168730653,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+FileNotFoundError while loading invoice document,RESOURCE_MISSING,RESOURCE_MISSING,CLASSIFIED,0.5727300204455821,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+SQLite transaction failed because database is locked,DATABASE_FAILURE,DATABASE_FAILURE,CLASSIFIED,0.8045747458769346,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Request handler crashed while parsing payload,API_FAILURE,API_FAILURE,CLASSIFIED,0.6592879330107667,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Cannot allocate memory for requested operation,MEMORY_PRESSURE,MEMORY_PRESSURE,CLASSIFIED,0.7852511987887599,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+REST endpoint raised an unexpected TypeError,API_FAILURE,API_FAILURE,CLASSIFIED,0.8126351123447213,ML,ML confidence and margin accepted,known_category,False,True
+JSONDecodeError while reading application settings,CONFIGURATION_ERROR,CONFIGURATION_ERROR,CLASSIFIED,0.7200175489575495,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Authorization policy rejected requested operation,PERMISSION_ERROR,PERMISSION_ERROR,CLASSIFIED,0.7606594723287331,ML,ML confidence and margin accepted,known_category,False,True
+Background operation exceeded its execution deadline,TIMEOUT,TIMEOUT,CLASSIFIED,0.8948759970116394,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+JDBC driver reported database connection failure,DATABASE_FAILURE,DATABASE_FAILURE,CLASSIFIED,0.7131862644570618,ML,ML confidence and margin accepted,known_category,False,True
+Application readiness check passed,NORMAL,NORMAL,CLASSIFIED,0.6764315289603161,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+ENOENT while opening application manifest,RESOURCE_MISSING,RESOURCE_MISSING,CLASSIFIED,0.324112366545816,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Error,UNKNOWN,UNKNOWN,ABSTAIN,0.42858243376600635,NONE,Insufficient context to identify failure,ambiguous,False,True
+DNS lookup failed with NXDOMAIN response,NETWORK_FAILURE,NETWORK_FAILURE,CLASSIFIED,0.5971376695146239,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+TCP transport disconnected unexpectedly,NETWORK_FAILURE,NETWORK_FAILURE,CLASSIFIED,0.903217510680934,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+FastAPI route raised an application exception,API_FAILURE,API_FAILURE,CLASSIFIED,0.6762574883721629,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+HTTP 502 bad gateway returned by application proxy,API_FAILURE,API_FAILURE,CLASSIFIED,0.46744021081682313,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+TCP socket reset during communication,NETWORK_FAILURE,NETWORK_FAILURE,CLASSIFIED,0.8300480684736274,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+The classroom has forty students,UNKNOWN,UNKNOWN,ABSTAIN,0.13670979356350743,NONE,Insufficient classification confidence,out_of_domain,False,True
+Permission denied while database connection failed,UNKNOWN,UNKNOWN,ABSTAIN,0.6073686968253874,NONE,Multiple possible failure categories,conflicting,False,True
+CPU resource limit exceeded by background task,CPU_OVERLOAD,CPU_OVERLOAD,CLASSIFIED,0.416259384337334,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Filesystem permissions prevented write access,PERMISSION_ERROR,PERMISSION_ERROR,CLASSIFIED,0.7691832308991001,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Service dependency health probe returned failure,DEPENDENCY_FAILURE,DEPENDENCY_FAILURE,CLASSIFIED,0.8749752147168309,ML,ML confidence and margin accepted,known_category,False,True
+Insufficient privileges to modify application file,PERMISSION_ERROR,PERMISSION_ERROR,CLASSIFIED,0.5402932383299283,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Heap allocation failed during image processing,MEMORY_PRESSURE,MEMORY_PRESSURE,CLASSIFIED,0.6397026699137768,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Web server initialization completed without errors,NORMAL,NORMAL,CLASSIFIED,0.8171012631891362,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+DNS resolution failed and required template is missing,UNKNOWN,UNKNOWN,ABSTAIN,0.416806476870647,NONE,Multiple possible failure categories,conflicting,False,True
+Resident memory consumption exceeded limit,MEMORY_PRESSURE,MEMORY_PRESSURE,CLASSIFIED,0.781762460996,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+SQLAlchemy failed to initialize database session,DATABASE_FAILURE,DATABASE_FAILURE,CLASSIFIED,0.6332819778614415,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Invalid configuration value for worker threads,CONFIGURATION_ERROR,CONFIGURATION_ERROR,CLASSIFIED,0.8545349634050433,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Configuration validation failed during initialization,CONFIGURATION_ERROR,CONFIGURATION_ERROR,CLASSIFIED,0.5428211214822269,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Java OutOfMemoryError during object allocation,MEMORY_PRESSURE,MEMORY_PRESSURE,CLASSIFIED,0.8144960464040227,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Unavailable,UNKNOWN,UNKNOWN,ABSTAIN,0.562004733695542,NONE,Insufficient context to identify failure,ambiguous,False,True
+Database query failed with invalid column reference,DATABASE_FAILURE,DATABASE_FAILURE,CLASSIFIED,0.6590843260926414,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+SQL transaction rolled back following deadlock,DATABASE_FAILURE,DATABASE_FAILURE,CLASSIFIED,0.5937115886976573,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+MongoDB connection pool could not allocate connection,DATABASE_FAILURE,DATABASE_FAILURE,CLASSIFIED,0.7087736640481822,ML,ML confidence and margin accepted,known_category,False,True
+Dependent reporting microservice not responding,DEPENDENCY_FAILURE,DEPENDENCY_FAILURE,CLASSIFIED,0.9046050780597242,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Application resource lookup failed for report template,RESOURCE_MISSING,RESOURCE_MISSING,CLASSIFIED,0.8847476558422421,ML,ML confidence and margin accepted,known_category,False,True
+Upstream authentication provider unhealthy,DEPENDENCY_FAILURE,DEPENDENCY_FAILURE,CLASSIFIED,0.870890121258417,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+The restaurant serves breakfast,UNKNOWN,UNKNOWN,ABSTAIN,0.16443319323432606,NONE,Insufficient classification confidence,out_of_domain,False,True
+Configuration parser rejected invalid parameter,CONFIGURATION_ERROR,CONFIGURATION_ERROR,CLASSIFIED,0.9004888771869043,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Interservice communication failed with required provider,DEPENDENCY_FAILURE,DEPENDENCY_FAILURE,CLASSIFIED,0.5447976374989777,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Disk quota exceeded for application directory,STORAGE_FAILURE,STORAGE_FAILURE,CLASSIFIED,0.4491796755811302,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Required JavaScript asset not found,RESOURCE_MISSING,RESOURCE_MISSING,CLASSIFIED,0.825570855342214,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Dependent notification component offline,DEPENDENCY_FAILURE,DEPENDENCY_FAILURE,CLASSIFIED,0.912911772404959,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Network unreachable and upstream service unavailable,UNKNOWN,UNKNOWN,ABSTAIN,0.5265829757289989,NONE,Multiple possible failure categories,conflicting,False,True
+Python MemoryError while creating large array,MEMORY_PRESSURE,MEMORY_PRESSURE,CLASSIFIED,0.4513377229211904,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Network packet loss exceeded acceptable limit,NETWORK_FAILURE,NETWORK_FAILURE,CLASSIFIED,0.774801696847488,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Filesystem unable to allocate additional storage blocks,STORAGE_FAILURE,STORAGE_FAILURE,CLASSIFIED,0.8969156264331235,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+HTTP 504 gateway timeout during report generation,TIMEOUT,TIMEOUT,CLASSIFIED,0.9356063737996098,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Worker process started normally,NORMAL,NORMAL,CLASSIFIED,0.39473995232379694,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Disk quota exceeded and CPU saturation detected,UNKNOWN,UNKNOWN,ABSTAIN,0.7278289766798548,NONE,Multiple possible failure categories,conflicting,False,True
+The garden contains many flowers,UNKNOWN,UNKNOWN,ABSTAIN,0.14638422850662175,NONE,Insufficient classification confidence,out_of_domain,False,True
+Invalid application configuration prevented startup,CONFIGURATION_ERROR,CONFIGURATION_ERROR,CLASSIFIED,0.8178540888024526,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Required model resource absent from directory,RESOURCE_MISSING,RESOURCE_MISSING,CLASSIFIED,0.8796036774766389,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+DNS resolution failed for application hostname,NETWORK_FAILURE,NETWORK_FAILURE,CLASSIFIED,0.7129217151929896,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Sustained high CPU usage detected,CPU_OVERLOAD,CPU_OVERLOAD,CLASSIFIED,0.8912990372236538,ML,ML confidence and margin accepted,known_category,False,True
+Application template file is missing,RESOURCE_MISSING,RESOURCE_MISSING,CLASSIFIED,0.8847395218835288,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Filesystem has insufficient free space for upload,STORAGE_FAILURE,STORAGE_FAILURE,CLASSIFIED,0.7257900385048583,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Data synchronization completed successfully,NORMAL,NORMAL,CLASSIFIED,0.9713239072636906,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Required environment variable is undefined,CONFIGURATION_ERROR,CONFIGURATION_ERROR,CLASSIFIED,0.7188419070561055,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+CPU saturation observed across application workers,CPU_OVERLOAD,CPU_OVERLOAD,CLASSIFIED,0.7244178405322704,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Required downstream inventory service unavailable,DEPENDENCY_FAILURE,DEPENDENCY_FAILURE,CLASSIFIED,0.9123878586168827,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+No route to host during connectivity probe,NETWORK_FAILURE,NETWORK_FAILURE,CLASSIFIED,0.8193543480482036,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Please purchase fresh vegetables,UNKNOWN,UNKNOWN,ABSTAIN,0.1847177343128518,NONE,Insufficient classification confidence,out_of_domain,False,True
+The football match ended in a draw,UNKNOWN,UNKNOWN,ABSTAIN,0.18379536477091687,NONE,Insufficient classification confidence,out_of_domain,False,True
+Socket transport interrupted by connectivity loss,NETWORK_FAILURE,NETWORK_FAILURE,CLASSIFIED,0.8987762608409731,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Background processing finished without errors,NORMAL,NORMAL,CLASSIFIED,0.653487158188922,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Web controller encountered an unhandled exception,API_FAILURE,API_FAILURE,CLASSIFIED,0.8690016547099838,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Disk capacity exceeded while saving logs,STORAGE_FAILURE,STORAGE_FAILURE,CLASSIFIED,0.6841942631100283,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Request unsuccessful,UNKNOWN,UNKNOWN,ABSTAIN,0.4203638201077879,NONE,Insufficient context to identify failure,ambiguous,False,True
+Scheduled backup finished successfully,NORMAL,NORMAL,CLASSIFIED,0.9304187032197735,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+HTTP status=500 while submitting registration,API_FAILURE,API_FAILURE,CLASSIFIED,0.29859425956973074,TECHNICAL_SIGNATURE,Explicit technical signature detected,known_category,False,True
+Required stylesheet file not found,RESOURCE_MISSING,RESOURCE_MISSING,CLASSIFIED,0.9012640335935826,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Container CPU throttling detected during computation,CPU_OVERLOAD,CPU_OVERLOAD,CLASSIFIED,0.8468924586208608,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+A new book was published yesterday,UNKNOWN,UNKNOWN,ABSTAIN,0.20930631561698917,NONE,Insufficient classification confidence,out_of_domain,False,True
+Incoming request completed with status 201,NORMAL,NORMAL,CLASSIFIED,0.6070724693149562,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+No space left on device during backup,STORAGE_FAILURE,STORAGE_FAILURE,CLASSIFIED,0.5522047857307942,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+PermissionError while opening restricted directory,PERMISSION_ERROR,PERMISSION_ERROR,CLASSIFIED,0.4405686512435117,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+User session established successfully,NORMAL,NORMAL,CLASSIFIED,0.8273069014910532,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+JavaScript heap out of memory,MEMORY_PRESSURE,MEMORY_PRESSURE,CLASSIFIED,0.9728490918852836,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Request processing deadline expired,TIMEOUT,TIMEOUT,CLASSIFIED,0.7121049019153027,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+An unspecified exception occurred,UNKNOWN,UNKNOWN,ABSTAIN,0.20282832773135875,NONE,Insufficient context to identify failure,ambiguous,False,True
+ReadTimeout while awaiting upstream response,TIMEOUT,TIMEOUT,CLASSIFIED,0.8014597049613837,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Persistent storage volume capacity exhausted,STORAGE_FAILURE,STORAGE_FAILURE,CLASSIFIED,0.9577522266791761,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Malformed TOML detected in service configuration,CONFIGURATION_ERROR,CONFIGURATION_ERROR,CLASSIFIED,0.6982601215927879,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Disk partition reported full capacity,STORAGE_FAILURE,STORAGE_FAILURE,CLASSIFIED,0.7518548282595219,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Worker process terminated due to memory pressure,MEMORY_PRESSURE,MEMORY_PRESSURE,CLASSIFIED,0.7805129190340081,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+FileNotFoundError followed by permission denied,UNKNOWN,UNKNOWN,ABSTAIN,0.6012970668730101,NONE,Multiple possible failure categories,conflicting,False,True
+Compute worker experiencing processor saturation,CPU_OVERLOAD,CPU_OVERLOAD,CLASSIFIED,0.924690612308928,ML,ML confidence and margin accepted,known_category,False,True
+Response not received before configured timeout,TIMEOUT,TIMEOUT,CLASSIFIED,0.805206464115125,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Downstream messaging component failed readiness check,DEPENDENCY_FAILURE,DEPENDENCY_FAILURE,CLASSIFIED,0.7911427318621466,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Malformed YAML detected in deployment settings,CONFIGURATION_ERROR,CONFIGURATION_ERROR,CLASSIFIED,0.6312294410172153,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Worker exceeded maximum allowed execution time,TIMEOUT,TIMEOUT,CLASSIFIED,0.8815396159136099,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Required upstream pricing service unavailable,DEPENDENCY_FAILURE,DEPENDENCY_FAILURE,CLASSIFIED,0.9546632099202834,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Environment variable missing from startup settings,CONFIGURATION_ERROR,CONFIGURATION_ERROR,CLASSIFIED,0.9096173119259569,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Network unreachable during outbound connection,NETWORK_FAILURE,NETWORK_FAILURE,CLASSIFIED,0.9205552964605065,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+AccessDeniedException while opening user records,PERMISSION_ERROR,PERMISSION_ERROR,CLASSIFIED,0.5429365862379699,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Component encountered an issue,UNKNOWN,UNKNOWN,ABSTAIN,0.21729342209195734,NONE,Insufficient context to identify failure,ambiguous,False,True
+MySQL query execution aborted unexpectedly,DATABASE_FAILURE,DATABASE_FAILURE,CLASSIFIED,0.4845587235383243,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+TimeoutException during authentication request,TIMEOUT,TIMEOUT,CLASSIFIED,0.6885464244189572,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+HTTP 500 internal server error and disk is full,UNKNOWN,UNKNOWN,ABSTAIN,0.5526540331287703,NONE,Multiple possible failure categories,conflicting,False,True
+Connection interrupted,UNKNOWN,UNKNOWN,ABSTAIN,0.567785079060768,NONE,Insufficient context to identify failure,ambiguous,False,True
+Static resource missing from public directory,RESOURCE_MISSING,RESOURCE_MISSING,CLASSIFIED,0.7867459029545453,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+The museum opens on Monday,UNKNOWN,UNKNOWN,ABSTAIN,0.16631286629762307,NONE,Insufficient classification confidence,out_of_domain,False,True
+Health endpoint returned status 200,NORMAL,NORMAL,CLASSIFIED,0.3740205905240506,TECHNICAL_SIGNATURE,Explicit technical signature detected,known_category,False,True
+Socket receive operation timed out,TIMEOUT,TIMEOUT,CLASSIFIED,0.7817908655501733,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+The library closes at six,UNKNOWN,UNKNOWN,ABSTAIN,0.1296459138169703,NONE,Insufficient classification confidence,out_of_domain,False,True
+HTTP 403 returned for restricted endpoint,PERMISSION_ERROR,PERMISSION_ERROR,CLASSIFIED,0.5279451807203935,TECHNICAL_SIGNATURE,Explicit technical signature detected,known_category,False,True
+Upstream search microservice failed health verification,DEPENDENCY_FAILURE,DEPENDENCY_FAILURE,CLASSIFIED,0.7283085287742368,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Read-only filesystem prevented database export,STORAGE_FAILURE,STORAGE_FAILURE,CLASSIFIED,0.5737752607416668,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Network routing failure prevented communication,NETWORK_FAILURE,NETWORK_FAILURE,CLASSIFIED,0.8904225288493084,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Worker CPU consumption above configured threshold,CPU_OVERLOAD,CPU_OVERLOAD,CLASSIFIED,0.8727163492710406,ML,ML confidence and margin accepted,known_category,False,True
+Failed,UNKNOWN,UNKNOWN,ABSTAIN,0.33417409585724256,NONE,Insufficient context to identify failure,ambiguous,False,True
+Database connection failed and request timed out,UNKNOWN,UNKNOWN,ABSTAIN,0.45732434309707476,NONE,Multiple possible failure categories,conflicting,False,True
+PostgreSQL rejected a new database connection,DATABASE_FAILURE,DATABASE_FAILURE,CLASSIFIED,0.9366445737306718,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Processor utilization exceeded safe operating limit,CPU_OVERLOAD,CPU_OVERLOAD,CLASSIFIED,0.8031616008268496,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Permission denied while accessing system resource,PERMISSION_ERROR,PERMISSION_ERROR,CLASSIFIED,0.8692140582860564,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+API response serialization failed,API_FAILURE,API_FAILURE,CLASSIFIED,0.8478304717377918,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+External identity service dependency offline,DEPENDENCY_FAILURE,DEPENDENCY_FAILURE,CLASSIFIED,0.9726829671855473,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True
+Access denied when writing protected document,PERMISSION_ERROR,PERMISSION_ERROR,CLASSIFIED,0.8334747813067465,ML_AND_EVIDENCE,ML prediction corroborated by technical evidence,known_category,False,True

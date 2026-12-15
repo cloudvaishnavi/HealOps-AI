@@ -1,0 +1,21 @@
+log,prediction,confidence,margin
+GET /appointments returned HTTP 500,API_FAILURE,0.2683,0.0933
+PostgreSQL connection pool exhausted,NETWORK_FAILURE,0.2925,0.1818
+Unable to locate the requested template,API_FAILURE,0.2018,0.0553
+Invalid port value in application settings,API_FAILURE,0.2346,0.001
+Response deadline exceeded,TIMEOUT,0.5548,0.4474
+Java heap space allocation failed,API_FAILURE,0.2006,0.0374
+Processor utilization sustained at 98 percent,CPU_OVERLOAD,0.2562,0.0981
+TCP connection reset by peer,NETWORK_FAILURE,0.5486,0.4549
+Upstream billing microservice unavailable,DEPENDENCY_FAILURE,0.2479,0.1177
+Access denied while opening protected file,PERMISSION_ERROR,0.3553,0.2482
+Filesystem has insufficient free space,STORAGE_FAILURE,0.4333,0.2812
+Application startup completed successfully,NORMAL,0.9266,0.91
+Connection refused,NETWORK_FAILURE,0.6741,0.4122
+Unexpected error occurred,API_FAILURE,0.2356,0.0785
+Operation failed,API_FAILURE,0.2665,0.0798
+Service unavailable,DEPENDENCY_FAILURE,0.281,0.0736
+The weather is pleasant today,API_FAILURE,0.2148,0.0625
+Student examination results published,API_FAILURE,0.1985,0.0188
+Customer ordered a blue shirt,API_FAILURE,0.2062,0.0693
+Hello world,NORMAL,0.1901,0.0081

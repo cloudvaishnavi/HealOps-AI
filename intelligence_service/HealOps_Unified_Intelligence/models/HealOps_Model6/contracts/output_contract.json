@@ -1,0 +1,37 @@
+{
+    "statuses": [
+        "PROCEED_TO_POLICY_CHECK",
+        "NO_ACTION_REQUIRED",
+        "MONITOR_ONLY",
+        "BLOCKED",
+        "ABSTAIN"
+    ],
+    "score_type": "HEURISTIC_EVIDENCE_SCORE",
+    "recovery_authorized": false,
+    "execution_performed": false,
+    "example": {
+        "model_id": "healops_model_6",
+        "version": "1.0.0",
+        "status": "PROCEED_TO_POLICY_CHECK",
+        "reasons": [
+            "Direct failure verified",
+            "Root cause evidence sufficient",
+            "Recovery recommendation consistent",
+            "Independent backend policy evaluation required"
+        ],
+        "evidence_completeness": 1.0,
+        "decision_score": 0.8945,
+        "score_type": "HEURISTIC_EVIDENCE_SCORE",
+        "contributions": {
+            "anomaly_detection": 0.1425,
+            "log_classification": 0.19,
+            "failure_forecasting": 0.0,
+            "root_cause_analysis": 0.392,
+            "recovery_recommendation": 0.17
+        },
+        "stale_components": [],
+        "recovery_authorized": false,
+        "execution_performed": false,
+        "recommended_next_step": "EVALUATE_BACKEND_POLICY"
+    }
+}

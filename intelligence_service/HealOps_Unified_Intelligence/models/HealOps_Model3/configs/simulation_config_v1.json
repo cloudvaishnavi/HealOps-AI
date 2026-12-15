@@ -1,0 +1,26 @@
+{
+    "seed": 31042,
+    "scenarios": [
+        "healthy_stable",
+        "cpu_saturation",
+        "linear_memory_leak",
+        "accelerating_memory_leak",
+        "latency_degradation",
+        "error_escalation",
+        "disk_exhaustion",
+        "temporary_spike",
+        "periodic_workload",
+        "application_recovery",
+        "combined_degradation",
+        "sudden_failure",
+        "intermittent_degradation",
+        "gradual_workload_increase",
+        "stable_high_utilization"
+    ],
+    "observations_per_run": 120,
+    "runs_per_scenario": 24,
+    "total_runs": 360,
+    "sampling_interval_seconds": 5,
+    "data_source": "SIMULATED_CONTROLLED",
+    "production_data": false
+}

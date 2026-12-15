@@ -1,0 +1,62 @@
+{
+    "cpu_percent_h6": {
+        "lower_error": -8.325906799033193,
+        "upper_error": 8.024652784389074
+    },
+    "memory_percent_h6": {
+        "lower_error": -1.8718379776486396,
+        "upper_error": 2.1090537400969187
+    },
+    "latency_ms_h6": {
+        "lower_error": -233.8408701014759,
+        "upper_error": 133.33564827150244
+    },
+    "error_rate_h6": {
+        "lower_error": -2.4164386682866756,
+        "upper_error": 2.211587256136435
+    },
+    "disk_percent_h6": {
+        "lower_error": -0.5475290489792062,
+        "upper_error": 0.5117745270035794
+    },
+    "cpu_percent_h12": {
+        "lower_error": -12.019732799158165,
+        "upper_error": 10.975375368235166
+    },
+    "memory_percent_h12": {
+        "lower_error": -2.8557367202375485,
+        "upper_error": 2.3353586948950507
+    },
+    "latency_ms_h12": {
+        "lower_error": -416.1082419355446,
+        "upper_error": 218.59807273843734
+    },
+    "error_rate_h12": {
+        "lower_error": -2.2597990678488253,
+        "upper_error": 3.097712403701685
+    },
+    "disk_percent_h12": {
+        "lower_error": -0.632015642963134,
+        "upper_error": 0.7651621087161531
+    },
+    "cpu_percent_h24": {
+        "lower_error": -16.324103175802133,
+        "upper_error": 17.165789994721425
+    },
+    "memory_percent_h24": {
+        "lower_error": -3.3390208718068854,
+        "upper_error": 9.731641667174824
+    },
+    "latency_ms_h24": {
+        "lower_error": -586.0636665234165,
+        "upper_error": 410.4676549905531
+    },
+    "error_rate_h24": {
+        "lower_error": -9.452030247944416,
+        "upper_error": 6.621107770927655
+    },
+    "disk_percent_h24": {
+        "lower_error": -0.8620257932855495,
+        "upper_error": 1.2056023969654497
+    }
+}

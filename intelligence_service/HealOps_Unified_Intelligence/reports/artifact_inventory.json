@@ -1,0 +1,44 @@
+[
+    {
+        "model": 1,
+        "artifact": "anomaly_detector_v4.joblib",
+        "path": "models/HealOps_Model1/HealOps_Model1/models/anomaly_detector_v4.joblib",
+        "sha256": "0c9186a130e662d307c2f08b1ef794bb7665e147e95e9771d7e35528a81eb61a",
+        "verified": true
+    },
+    {
+        "model": 2,
+        "artifact": "log_classifier_v4.joblib",
+        "path": "models/HealOps_Model2/models/log_classifier_v4.joblib",
+        "sha256": "876baf9c0cc56d00dde3c180143108c7cabcd6061e9b9d39ff401905b9c9a2ff",
+        "verified": true
+    },
+    {
+        "model": 3,
+        "artifact": "predictive_forecaster_v1.joblib",
+        "path": "models/HealOps_Model3/models/predictive_forecaster_v1.joblib",
+        "sha256": "19b5c10462ec9c26b3fc92ec000cf18c785234b3b4ce94dc6b7f561cf2c7d397",
+        "verified": true
+    },
+    {
+        "model": 4,
+        "artifact": "root_cause_analyzer.py",
+        "path": "models/HealOps_Model4/inference/root_cause_analyzer.py",
+        "sha256": "d2dd5c775db8467a3787829db7d09da19ba580367d5e88503c4f117a74de25ee",
+        "verified": true
+    },
+    {
+        "model": 5,
+        "artifact": "recovery_intelligence.py",
+        "path": "models/HealOps_Model5/inference/recovery_intelligence.py",
+        "sha256": "18f590310d544aa399c89c47a58c858ce22d1700a524fa3d0b6706f09f6ee83f",
+        "verified": true
+    },
+    {
+        "model": 6,
+        "artifact": "uncertainty_engine.py",
+        "path": "models/HealOps_Model6/inference/uncertainty_engine.py",
+        "sha256": "e7f5523f2d3f89ad1dfb4b2cbf4943591998d2959d2abbdd87e028e33502aa66",
+        "verified": true
+    }
+]

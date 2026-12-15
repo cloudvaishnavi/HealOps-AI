@@ -1,0 +1,15 @@
+scenario,expected_status,actual_status,expected_roots,actual_roots,passed
+Failure: database,ROOT_CAUSE_IDENTIFIED,ROOT_CAUSE_IDENTIFIED,database,database,True
+Failure: appointment_api,ROOT_CAUSE_IDENTIFIED,ROOT_CAUSE_IDENTIFIED,appointment_api,appointment_api,True
+Failure: storage,ROOT_CAUSE_IDENTIFIED,ROOT_CAUSE_IDENTIFIED,storage,storage,True
+Failure: config_service,ROOT_CAUSE_IDENTIFIED,ROOT_CAUSE_IDENTIFIED,config_service,config_service,True
+Failure: network,ROOT_CAUSE_IDENTIFIED,ROOT_CAUSE_IDENTIFIED,network,network,True
+Failure: notification,ROOT_CAUSE_IDENTIFIED,ROOT_CAUSE_IDENTIFIED,notification,notification,True
+Failure: cache,ROOT_CAUSE_IDENTIFIED,ROOT_CAUSE_IDENTIFIED,cache,cache,True
+Failure: auth_service,ROOT_CAUSE_IDENTIFIED,ROOT_CAUSE_IDENTIFIED,auth_service,auth_service,True
+Simultaneous independent failures,MULTIPLE_ROOT_CAUSES,MULTIPLE_ROOT_CAUSES,"cache, storage","cache, storage",True
+Healthy application,NO_FAILURE_DETECTED,NO_FAILURE_DETECTED,,,True
+Unknown failure,ABSTAIN,ABSTAIN,,,True
+Conflicting database evidence,ABSTAIN,ABSTAIN,,,True
+Missing health evidence,ABSTAIN,ABSTAIN,,,True
+Invalid health state,ABSTAIN,ABSTAIN,,,True

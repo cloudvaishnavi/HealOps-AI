@@ -1,0 +1,290 @@
+{
+    "project": "HealOps AI",
+    "model_id": "healops_model_2",
+    "version": "4.0.0",
+    "acceptance": "9/9",
+    "safety_tests": "16/16",
+    "validation_accuracy": 97.92,
+    "files": [
+        {
+            "path": "contracts/input_contract.json",
+            "size_bytes": 657,
+            "sha256": "f1a679c8741ac96f2b958fdee78760ea64766e852919bdd6d05cb8558e221ae1"
+        },
+        {
+            "path": "contracts/model_contract.json",
+            "size_bytes": 1937,
+            "sha256": "96391e3c5b63c7dfddeea272ca34d98d709e6151b1b7bace5e7a9934175f673f"
+        },
+        {
+            "path": "contracts/output_contract.json",
+            "size_bytes": 1350,
+            "sha256": "4f63bb23309ecbf2d441031444f653a63a73dcfdfb04f1b2b04261e931e80527"
+        },
+        {
+            "path": "datasets/processed/calibration.csv",
+            "size_bytes": 36410,
+            "sha256": "d7ca75549a12517a0620ac1f4c37ca81713f5ea6812fe0b1d7c3a85351678583"
+        },
+        {
+            "path": "datasets/processed/normalized_logs.csv",
+            "size_bytes": 874233,
+            "sha256": "46b8077117ef24705ed625b834ea07a4a6f29ba88c7e7c71ddfd1a611dacab38"
+        },
+        {
+            "path": "datasets/processed/test.csv",
+            "size_bytes": 36250,
+            "sha256": "8c59afe183c61cf2d25a102458807b747a5201306bfd22fbbe46fe2863a62a91"
+        },
+        {
+            "path": "datasets/processed/train.csv",
+            "size_bytes": 107471,
+            "sha256": "9e6ab16b5b0ae7ad600110ccae513448bcbe9338a5fdc93973c247ccdba5bbd0"
+        },
+        {
+            "path": "datasets/processed/unique_logs.csv",
+            "size_bytes": 179843,
+            "sha256": "8e129f5fc5ab92865b7bb88092107653c156464748b6a996b0704ea7741c8b1b"
+        },
+        {
+            "path": "datasets/processed/v2_training.csv",
+            "size_bytes": 133122,
+            "sha256": "e00ffc01a92497788d27b1247b8bab0206d5af9c3b6c595b106c49d22945090e"
+        },
+        {
+            "path": "datasets/processed/v3_fresh_validation.csv",
+            "size_bytes": 17101,
+            "sha256": "e16ade0a0d969e9fe2f27a466dd2378d159e4aaa48d8a4ca5afe50ba90da91ad"
+        },
+        {
+            "path": "datasets/processed/v4_training.csv",
+            "size_bytes": 37035,
+            "sha256": "92c0d827d9ccf8e439b5f2f996ed6b20fe8dce86a9b8d5dde76e6fedb46c877d"
+        },
+        {
+            "path": "datasets/raw/application_logs.csv",
+            "size_bytes": 708328,
+            "sha256": "ca845d18a444abe4a188deae9ab987ccb1db74cba7122fd049951d10d6573d3a"
+        },
+        {
+            "path": "datasets/validation/v4_final_independent_logs.csv",
+            "size_bytes": 16640,
+            "sha256": "00fcef739f89ae66be4e2d9213289e5777f20652f96993290860bd63942cfd0d"
+        },
+        {
+            "path": "docs/BACKEND_INTEGRATION.md",
+            "size_bytes": 2346,
+            "sha256": "8adfe8efcc72b9cecff4fa015da4451b36a25987eec9944ff79612991c6ae2a5"
+        },
+        {
+            "path": "docs/MODEL_CARD.md",
+            "size_bytes": 2539,
+            "sha256": "2fbe45431b6f6c0c6513987b4fb178f14011f5b4efa25ef545fbc2f154b2094c"
+        },
+        {
+            "path": "docs/environment.json",
+            "size_bytes": 202,
+            "sha256": "85791c29281c1c9fdd57b3786d663df011a5992675cd758a5a3810dacb822e6b"
+        },
+        {
+            "path": "inference/__init__.py",
+            "size_bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+            "path": "inference/log_classifier.py",
+            "size_bytes": 15051,
+            "sha256": "26d9e824b29cb8345bcb7a5133a30a488a25fb83c2c755efd02ea16df45666a3"
+        },
+        {
+            "path": "models/log_classifier_v3.joblib",
+            "size_bytes": 833886,
+            "sha256": "54e61a6a146f3a89c87f65a0eb50a09a81cde7d9a96a682eeaf555f3383494df"
+        },
+        {
+            "path": "models/log_classifier_v4.joblib",
+            "size_bytes": 327764,
+            "sha256": "876baf9c0cc56d00dde3c180143108c7cabcd6061e9b9d39ff401905b9c9a2ff"
+        },
+        {
+            "path": "models/log_classifier_v4_config.json",
+            "size_bytes": 5834,
+            "sha256": "75f425db6727f5071bb61f65a025470ad1cab7f06917d40aab5dbeb05f633363"
+        },
+        {
+            "path": "models/model_metadata.json",
+            "size_bytes": 2553,
+            "sha256": "c1c011ca3a2a43222324aecdfb030110273616b22c0d6474b1865913096130e8"
+        },
+        {
+            "path": "models/v4_frozen_manifest.json",
+            "size_bytes": 302,
+            "sha256": "20b3dfc05150c276cf4799a9bc2def7765100c030b18ee08a271453d40f5962a"
+        },
+        {
+            "path": "models/v4_inference_snapshot.py",
+            "size_bytes": 8418,
+            "sha256": "3feb7e75c94214ea91628611998ac422d6568ddcd90c57bd515260078b052b6a"
+        },
+        {
+            "path": "reports/backend_safety_verification.csv",
+            "size_bytes": 956,
+            "sha256": "e17a4293d442407ab238ffb82b6504b3a699db42ee304000c9f2b1e15bb65c7a"
+        },
+        {
+            "path": "reports/confidence_analysis.csv",
+            "size_bytes": 412,
+            "sha256": "1584de5250ca36c688c0f7025ef154b7339162009f28de4042888515afd755dc"
+        },
+        {
+            "path": "reports/dataset_visualization.png",
+            "size_bytes": 116503,
+            "sha256": "279e120e2194986f829cd37a0d44687d79bc66c486600178919d04562bbc82ea"
+        },
+        {
+            "path": "reports/exported_inference_parity.csv",
+            "size_bytes": 13647,
+            "sha256": "eaaedfaeec134f26c6a12788848711b803aa6aec2f06e7e1c212d2235077c52f"
+        },
+        {
+            "path": "reports/unfamiliar_log_diagnostics.csv",
+            "size_bytes": 1222,
+            "sha256": "354af08c0c03f6b1462e10eda216dcc5cd0d0f5478f107ebe1f3ac5c100e4635"
+        },
+        {
+            "path": "reports/v1_error_analysis.csv",
+            "size_bytes": 705,
+            "sha256": "85c0e99223d8965def2f0c63441cc854f6edfb0c73189b291e1c6fc183881319"
+        },
+        {
+            "path": "reports/v1_evaluation.json",
+            "size_bytes": 196,
+            "sha256": "78f31fb07135ace6a96a3232dd284d4d507fa4135f0d39e2ded7449a3abd0206"
+        },
+        {
+            "path": "reports/v1_evaluation_graphs.png",
+            "size_bytes": 291139,
+            "sha256": "4b05eb7dc74584c733007885e2005215429731d278201106fe42752801c5a2b3"
+        },
+        {
+            "path": "reports/v1_predictions.csv",
+            "size_bytes": 39384,
+            "sha256": "525149f56afc934f7de9e2834c1b88480d511e38153894c4360760cb7ed021e4"
+        },
+        {
+            "path": "reports/v1_v2_comparison.csv",
+            "size_bytes": 186,
+            "sha256": "9572ec7d791e7bc428af80a72a3a7b052085ce6465f22c64d8ab3050d84a4a70"
+        },
+        {
+            "path": "reports/v1_v2_comparison.png",
+            "size_bytes": 51980,
+            "sha256": "0a5d27603cc28242ad0b82714d1cade560f003f084c5b41f89ef88d3a6ed6eef"
+        },
+        {
+            "path": "reports/v2_calibration.csv",
+            "size_bytes": 729,
+            "sha256": "0c104e063f3d4aff0d1a5dc38ddf474b28b7469d5d873957ea24fceb621dcdad"
+        },
+        {
+            "path": "reports/v2_diagnostics.csv",
+            "size_bytes": 1240,
+            "sha256": "2bb9a8de83d9b4cfcf1e55c0ca890cdd83c3e130d3b146caa6fe6aaaa2df1a38"
+        },
+        {
+            "path": "reports/v3_acceptance.json",
+            "size_bytes": 495,
+            "sha256": "be8feb9a1805f01fb4545b3e23264fdd7116bc7dd27a33152f824c4c1d56d57e"
+        },
+        {
+            "path": "reports/v3_development_reference.csv",
+            "size_bytes": 26980,
+            "sha256": "ce71e7a867d6a91b5b480e33cb63b9938fedf44f15bad7a394949df4c86182c5"
+        },
+        {
+            "path": "reports/v3_development_validation.csv",
+            "size_bytes": 3013,
+            "sha256": "acd11a4b7587322fe96e70ad80cc230a22aef69eeed160a738a5aae084f9c4ae"
+        },
+        {
+            "path": "reports/v3_fresh_errors.csv",
+            "size_bytes": 2762,
+            "sha256": "3082056c67bb074d671feb06422d5885b712d0f16fd52b4c755d54001f61182a"
+        },
+        {
+            "path": "reports/v3_fresh_evaluation.json",
+            "size_bytes": 360,
+            "sha256": "dbd767856a55586646f0964f330263d851b7a576122fe6740196a646749961d5"
+        },
+        {
+            "path": "reports/v3_fresh_evaluation.png",
+            "size_bytes": 315244,
+            "sha256": "55033ed021bb740991ee85c99ac6fdc2cdc22ede66b54ef23be4fc0905002b7a"
+        },
+        {
+            "path": "reports/v3_fresh_predictions.csv",
+            "size_bytes": 26980,
+            "sha256": "ce71e7a867d6a91b5b480e33cb63b9938fedf44f15bad7a394949df4c86182c5"
+        },
+        {
+            "path": "reports/v3_vs_v4_comparison.png",
+            "size_bytes": 84742,
+            "sha256": "4c0d5a65c5bc8b19f5a16d04fcd476857f216bcc40dc6437489505bb8eea5546"
+        },
+        {
+            "path": "reports/v4_development_metrics.json",
+            "size_bytes": 272,
+            "sha256": "f6fc93f032829c41dc8a2d05c50528306adf0c31705440102fd9ce0539b2c149"
+        },
+        {
+            "path": "reports/v4_development_predictions.csv",
+            "size_bytes": 27479,
+            "sha256": "679fa25203663a8949149c429be54a6a62e24f6b43217260d76da9644c867fb2"
+        },
+        {
+            "path": "reports/v4_final_confusion_matrix.png",
+            "size_bytes": 179670,
+            "sha256": "58a64cfb887890af61c57f35a07b1b9cdda091f328655a1ab793aec299962299"
+        },
+        {
+            "path": "reports/v4_final_performance.png",
+            "size_bytes": 88077,
+            "sha256": "de108e068cdfd69078fa667c62695bafb43b07afd14ad57886fd239c41113f2a"
+        },
+        {
+            "path": "reports/v4_final_validation_metrics.json",
+            "size_bytes": 333,
+            "sha256": "2f25113ff8b4876449459d6774e09468d1c46915c9f7252f90d95f350cd7bb00"
+        },
+        {
+            "path": "reports/v4_final_validation_results.csv",
+            "size_bytes": 29210,
+            "sha256": "58c0281d5f4660ad65562bbc0b69c0e2a3b2d8806ab704afddb0970946f8fd8a"
+        },
+        {
+            "path": "requirements.txt",
+            "size_bytes": 82,
+            "sha256": "ea6dc32824ce9a6edaadfd2a2b4acf65212a8caa217b9eac7caa0143544dd462"
+        },
+        {
+            "path": "versions/log_classifier_v1.joblib",
+            "size_bytes": 505561,
+            "sha256": "ce75a5b97b5958fff075e9b5c635d17b45fd5e31cb4414783f4952b735840e83"
+        },
+        {
+            "path": "versions/log_classifier_v2.joblib",
+            "size_bytes": 831969,
+            "sha256": "526ab0329691c30aacedfd17b8f4d06b3ebcc258e1f3a4402a6ebd3b020cef90"
+        },
+        {
+            "path": "versions/log_classifier_v3.joblib",
+            "size_bytes": 833886,
+            "sha256": "54e61a6a146f3a89c87f65a0eb50a09a81cde7d9a96a682eeaf555f3383494df"
+        },
+        {
+            "path": "versions/log_classifier_v4_checkpoint.joblib",
+            "size_bytes": 904892,
+            "sha256": "7b20e00e265a85880b755f353700c486bdd09ea1fe0a4203aef333c507744535"
+        }
+    ]
+}

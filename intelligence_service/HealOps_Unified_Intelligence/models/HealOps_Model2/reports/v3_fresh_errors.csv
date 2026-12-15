@@ -1,0 +1,16 @@
+log,expected,test_type,predicted,status,confidence,margin,reason,recovery_authorized,correct
+HTTP 500 returned from checkout route,API_FAILURE,known_category,UNKNOWN,ABSTAIN,0.2570073709086197,0.08635708590522942,Insufficient classification confidence,False,False
+ENOSPC while writing application report,STORAGE_FAILURE,known_category,UNKNOWN,ABSTAIN,0.14759985597826283,0.03232132427959296,ML prediction conflicts with technical evidence,False,False
+FastAPI route raised an application exception,API_FAILURE,known_category,UNKNOWN,ABSTAIN,0.5369685677272947,0.4734284562530899,Insufficient classification confidence,False,False
+HTTP 502 bad gateway returned by application proxy,API_FAILURE,known_category,UNKNOWN,ABSTAIN,0.21746046402438365,0.05097423468693407,Insufficient classification confidence,False,False
+Insufficient privileges to modify application file,PERMISSION_ERROR,known_category,UNKNOWN,ABSTAIN,0.34152000383971554,0.14907531637063964,Insufficient classification confidence,False,False
+HTTP 504 gateway timeout during report generation,TIMEOUT,known_category,UNKNOWN,ABSTAIN,0.7802235363437668,0.7444589940236498,Multiple possible failure categories,False,False
+Worker process started normally,NORMAL,known_category,UNKNOWN,ABSTAIN,0.23652582653628093,0.021548139507246433,Insufficient classification confidence,False,False
+Background processing finished without errors,NORMAL,known_category,UNKNOWN,ABSTAIN,0.4912818860382228,0.389917234716056,Insufficient classification confidence,False,False
+HTTP status=500 while submitting registration,API_FAILURE,known_category,UNKNOWN,ABSTAIN,0.23004475989851442,0.10044593654084955,ML prediction conflicts with technical evidence,False,False
+AccessDeniedException while opening user records,PERMISSION_ERROR,known_category,UNKNOWN,ABSTAIN,0.5113886431841724,0.44880007103240416,Insufficient classification confidence,False,False
+MySQL query execution aborted unexpectedly,DATABASE_FAILURE,known_category,UNKNOWN,ABSTAIN,0.27526909938825556,0.10529250336151086,Insufficient classification confidence,False,False
+Connection interrupted,UNKNOWN,ambiguous,NETWORK_FAILURE,CLASSIFIED,0.5768096396109611,0.4729356570938401,ML confidence and margin accepted,False,False
+Health endpoint returned status 200,NORMAL,known_category,UNKNOWN,ABSTAIN,0.26634134387224606,0.07691114415673458,Insufficient classification confidence,False,False
+HTTP 403 returned for restricted endpoint,PERMISSION_ERROR,known_category,UNKNOWN,ABSTAIN,0.5011322039860837,0.41703548813295604,ML prediction conflicts with technical evidence,False,False
+Read-only filesystem prevented database export,STORAGE_FAILURE,known_category,UNKNOWN,ABSTAIN,0.47477584639760717,0.3237728718230518,Insufficient classification confidence,False,False

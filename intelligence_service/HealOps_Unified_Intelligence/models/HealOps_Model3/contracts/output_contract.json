@@ -1,0 +1,33 @@
+{
+    "statuses": [
+        "FORECAST_GENERATED",
+        "ABSTAIN"
+    ],
+    "risk_levels": [
+        "LOW",
+        "POSSIBLE",
+        "ELEVATED",
+        "HIGH",
+        "CURRENT_CRITICAL",
+        "UNKNOWN"
+    ],
+    "forecast_horizons_seconds": [
+        30,
+        60,
+        120
+    ],
+    "forecast_count_on_success": 15,
+    "recovery_authorized": false,
+    "forecast_fields": [
+        "metric",
+        "horizon_seconds",
+        "current_value",
+        "predicted_value",
+        "lower_bound",
+        "upper_bound",
+        "critical_threshold",
+        "risk_level",
+        "algorithm",
+        "recent_slope_per_sample"
+    ]
+}

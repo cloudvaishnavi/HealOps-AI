@@ -1,0 +1,34 @@
+{
+    "model_id": "healops_model_1",
+    "model_name": "System Anomaly Detection",
+    "algorithm": "Isolation Forest",
+    "version": "1.0.0",
+    "features": [
+        "cpu_percent",
+        "memory_percent",
+        "disk_percent",
+        "latency_ms",
+        "error_rate",
+        "process_cpu_percent",
+        "process_memory_mb"
+    ],
+    "label_mapping": {
+        "0": "normal",
+        "1": "anomaly"
+    },
+    "units": {
+        "cpu_percent": "percent",
+        "memory_percent": "percent",
+        "disk_percent": "percent",
+        "latency_ms": "milliseconds",
+        "error_rate": "fraction_0_to_1",
+        "process_cpu_percent": "percent",
+        "process_memory_mb": "megabytes"
+    },
+    "outputs": [
+        "is_anomaly",
+        "anomaly_score",
+        "severity",
+        "metric_deviations"
+    ]
+}

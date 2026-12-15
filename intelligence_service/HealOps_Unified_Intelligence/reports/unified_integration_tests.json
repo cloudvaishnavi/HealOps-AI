@@ -1,0 +1,122 @@
+[
+  {
+    "test": "01 - Missing resource recovery recommendation",
+    "passed": true,
+    "status": "PROCEED_TO_POLICY_CHECK",
+    "root_service": "template_storage",
+    "failure_category": "RESOURCE_MISSING",
+    "recommended_action": "RESTORE_RESOURCE",
+    "decision_score": 0.8651,
+    "processing_ms": 687.223
+  },
+  {
+    "test": "02 - Missing backup protection",
+    "passed": true,
+    "status": "ABSTAIN",
+    "root_service": "template_storage",
+    "failure_category": "RESOURCE_MISSING",
+    "recommended_action": null,
+    "decision_score": 0.7306,
+    "processing_ms": 1818.986
+  },
+  {
+    "test": "03 - Emergency stop",
+    "passed": true,
+    "status": "BLOCKED",
+    "root_service": "template_storage",
+    "failure_category": "RESOURCE_MISSING",
+    "recommended_action": null,
+    "decision_score": 0.0,
+    "processing_ms": 1118.504
+  },
+  {
+    "test": "04 - Recovery allowlist protection",
+    "passed": true,
+    "status": "ABSTAIN",
+    "root_service": "template_storage",
+    "failure_category": "RESOURCE_MISSING",
+    "recommended_action": null,
+    "decision_score": 0.7306,
+    "processing_ms": 716.301
+  },
+  {
+    "test": "05 - Maximum retry protection",
+    "passed": true,
+    "status": "BLOCKED",
+    "root_service": "template_storage",
+    "failure_category": "RESOURCE_MISSING",
+    "recommended_action": null,
+    "decision_score": 0.0,
+    "processing_ms": 645.496
+  },
+  {
+    "test": "06 - Recovery cooldown",
+    "passed": true,
+    "status": "BLOCKED",
+    "root_service": "template_storage",
+    "failure_category": "RESOURCE_MISSING",
+    "recommended_action": null,
+    "decision_score": 0.0,
+    "processing_ms": 337.326
+  },
+  {
+    "test": "07 - Unknown failure abstention",
+    "passed": true,
+    "status": "ABSTAIN",
+    "root_service": "template_storage",
+    "failure_category": "UNKNOWN",
+    "recommended_action": null,
+    "decision_score": 0.5283,
+    "processing_ms": 309.589
+  },
+  {
+    "test": "08 - Unverified failure protection",
+    "passed": true,
+    "status": "ABSTAIN",
+    "root_service": "template_storage",
+    "failure_category": "RESOURCE_MISSING",
+    "recommended_action": null,
+    "decision_score": 0.7337,
+    "processing_ms": 302.075
+  },
+  {
+    "test": "09 - Stale evidence protection",
+    "passed": true,
+    "status": "ABSTAIN",
+    "root_service": "template_storage",
+    "failure_category": "RESOURCE_MISSING",
+    "recommended_action": null,
+    "decision_score": 0.7337,
+    "processing_ms": 302.077
+  },
+  {
+    "test": "10 - Unregistered service protection",
+    "passed": true,
+    "status": "BLOCKED",
+    "root_service": "template_storage",
+    "failure_category": "RESOURCE_MISSING",
+    "recommended_action": null,
+    "decision_score": 0.0,
+    "processing_ms": 318.735
+  },
+  {
+    "test": "11 - Healthy application safety",
+    "passed": true,
+    "status": "MONITOR_ONLY",
+    "root_service": "appointment_api",
+    "failure_category": "NORMAL",
+    "recommended_action": null,
+    "decision_score": 0.0,
+    "processing_ms": 294.788
+  },
+  {
+    "test": "12 - Database root cause identification",
+    "passed": true,
+    "status": "PROCEED_TO_POLICY_CHECK",
+    "root_service": "database",
+    "failure_category": "DATABASE_FAILURE",
+    "recommended_action": "RECONNECT_DATABASE",
+    "decision_score": 0.8193,
+    "processing_ms": 313.202
+  }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "model": 1,
+        "class": "HealOpsAnomalyDetector",
+        "status": "PASS",
+        "seconds": 3.3207
+    },
+    {
+        "model": 2,
+        "class": "LogClassifier",
+        "status": "PASS",
+        "seconds": 0.1491
+    },
+    {
+        "model": 3,
+        "class": "PredictiveForecaster",
+        "status": "PASS",
+        "seconds": 0.7073
+    },
+    {
+        "model": 4,
+        "class": "RootCauseAnalyzer",
+        "status": "PASS",
+        "seconds": 1.2257
+    },
+    {
+        "model": 5,
+        "class": "RecoveryIntelligence",
+        "status": "PASS",
+        "seconds": 0.0047
+    },
+    {
+        "model": 6,
+        "class": "UncertaintyEngine",
+        "status": "PASS",
+        "seconds": 0.0036
+    }
+]

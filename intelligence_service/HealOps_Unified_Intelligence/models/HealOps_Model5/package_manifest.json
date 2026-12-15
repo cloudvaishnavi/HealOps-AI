@@ -1,0 +1,17 @@
+{
+    "configs/failure_recovery_map.json": "152f07aa6b72368f8f332978024b9cce5a2211ab163bd09d92b60cdfb19553ec",
+    "configs/recovery_actions.json": "aa7eb75b0245a9ed1815365806e9ce1b5817ff0a5cc0c3a9850ae6fb544a9d08",
+    "configs/recovery_config_v1.json": "a9735321dd831a60c44f7757be09954f4b6782dd5c8c9bbbdc0ed51302265736",
+    "contracts/input_contract.json": "453b66f9dd0edc80bc4722de4c74020402c6bfda87bee09e16d33fb8702d09b3",
+    "contracts/output_contract.json": "50664666671c92fc078790739978b9dbffd0a919e49e76532be8776f342282fc",
+    "datasets/raw/simulated_recovery_history.json": "75355287d5eeab17bbf80755acf4812ddba8cdc4e72835ca49c618200969e6ec",
+    "docs/BACKEND_INTEGRATION.md": "e138b53d37869af24c4fb7aceaca93637f0306ed03680a228c5a0124ae2d7696",
+    "inference/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "inference/recovery_intelligence.py": "18f590310d544aa399c89c47a58c858ce22d1700a524fa3d0b6706f09f6ee83f",
+    "models/model_metadata.json": "19fa6676febf26b13eece1c748cf510ccdee58c3e30e46550535b2a276f1351b",
+    "reports/adaptive_learning_validation.csv": "60ef172ed963bc579250abada09f6c1099337eeb8e11a1b2df86ad59de2b5593",
+    "reports/graphs/adaptive_learning.png": "b42af5738b081fd9022534878aab245d92a97af4a0f12e5074706cce1d4b0a76",
+    "reports/history_integrity_v1.csv": "d0f89588cce68758136fca018dfa20374899c1670b9060e9c01a5e4cdd4ddb95",
+    "reports/recovery_validation_v1.csv": "f49c70099908deab99c9c3bab708ca9c7e1068fc80fd2898d4a509cbd73972a0",
+    "requirements.txt": "7242524339a9388141e1383e79b66ac2fd4b82276448eae06b8fa428192ccd1f"
+}

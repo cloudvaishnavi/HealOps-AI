@@ -1,0 +1,15 @@
+{
+    "configs/uncertainty_config_v1.json": "08c293648a82c531e7ed928b10aabd811dc370ab83cc07aca2954da384d06c4e",
+    "contracts/input_contract.json": "434a1c0a055ed8f57228659b217eee71dc381a00c3c06973b501a6f5ea4139ed",
+    "contracts/output_contract.json": "a121c29944a1a356690568f98ebf2e08e5aa83f3a3f2d10ef7eb9a1941db9aa9",
+    "datasets/independent_test/application_scenarios_v1.json": "a181f31cada6ae2657eab4313a45f223b5c1a428e35f58ebd075dfce0664ad52",
+    "datasets/validation/scenarios_v1.json": "3209ebfbe901e0662e392209be49ce88cc2e7d58e9da35983eea6d683d4d7945",
+    "docs/BACKEND_INTEGRATION.md": "8a87beb9fb881b3ef3db589a30916b949b07b9ab0272f43e42b55c00d24fc079",
+    "inference/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "inference/uncertainty_engine.py": "e7f5523f2d3f89ad1dfb4b2cbf4943591998d2959d2abbdd87e028e33502aa66",
+    "models/model_metadata.json": "890d7a714871344707e8068e6008d8ccb69dee6c132fdc8e8715e3caa831014e",
+    "reports/challenge_validation_v1.csv": "efb84fcc2333cf0966bdbcf766b6ffdad656a78e2b8301772e4972552976f1f8",
+    "reports/graphs/decision_distribution.png": "0882fa677967ca859b87456db8b6d65c8d7f192c87a19c5f9fbd807e5c7f828b",
+    "reports/validation_v1.csv": "149a672bc5cded7dba1c558254e27b8252a6177a7a550443c7646ed7d4dca821",
+    "requirements.txt": "0d0ef12c4db54bd69b87784ac0a7ceefb2f94dd1de29d98fe46e40026b157a3e"
+}

@@ -1,0 +1,50 @@
+[
+    {
+        "model_number": 1,
+        "filename": "HealOps_Model1.zip",
+        "size_mb": 5.38,
+        "file_count": 62,
+        "sha256": "43a28576406079bd4a12be68dd980cf07a546d6528442e91d544f45e32eae3a1",
+        "zip_integrity": "PASS"
+    },
+    {
+        "model_number": 2,
+        "filename": "HealOps_Model2.zip",
+        "size_mb": 2.6,
+        "file_count": 57,
+        "sha256": "3bafabff3176ba4667522e7b3e2a2ebf0e49237c935b592ec0c6be203fcdc72d",
+        "zip_integrity": "PASS"
+    },
+    {
+        "model_number": 3,
+        "filename": "HealOps_Model3.zip",
+        "size_mb": 34.15,
+        "file_count": 50,
+        "sha256": "533c94381567cbfd9573578e5a118188505aa6081322bd3b986d3f7291a209e2",
+        "zip_integrity": "PASS"
+    },
+    {
+        "model_number": 4,
+        "filename": "HealOps_Model4.zip",
+        "size_mb": 0.22,
+        "file_count": 15,
+        "sha256": "f5a2b315469523988d46e7ccb086c44efce468cdc162ac28ed1ade621658dd45",
+        "zip_integrity": "PASS"
+    },
+    {
+        "model_number": 5,
+        "filename": "HealOps_Model5.zip",
+        "size_mb": 0.04,
+        "file_count": 16,
+        "sha256": "b18446994d8cd4d63a6433b4a00357f5bdc610c0d03038ca20ae2dd48187316a",
+        "zip_integrity": "PASS"
+    },
+    {
+        "model_number": 6,
+        "filename": "HealOps_Model6.zip",
+        "size_mb": 0.06,
+        "file_count": 14,
+        "sha256": "484b3327a9b57f8b5b60cf14acab09456dc93539b2a14e3a6367b49610d8c435",
+        "zip_integrity": "PASS"
+    }
+]

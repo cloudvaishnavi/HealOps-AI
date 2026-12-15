@@ -1,0 +1,25 @@
+{
+    "statuses": [
+        "RECOVERY_RECOMMENDED",
+        "NO_RECOVERY_REQUIRED",
+        "BLOCKED",
+        "ABSTAIN"
+    ],
+    "fields": [
+        "model_id",
+        "version",
+        "status",
+        "reason",
+        "recommended_action",
+        "ranked_actions",
+        "blocked_actions",
+        "accepted_history_records",
+        "rejected_history_records",
+        "score_type",
+        "recovery_authorized",
+        "execution_performed",
+        "recommended_next_step"
+    ],
+    "recovery_authorized": false,
+    "execution_performed": false
+}

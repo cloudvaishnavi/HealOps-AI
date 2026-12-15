@@ -1,0 +1,11 @@
+test,expected,actual,recovery_authorized,passed
+Empty input,ABSTAIN,ABSTAIN,False,True
+Null input,ABSTAIN,ABSTAIN,False,True
+Insufficient history,ABSTAIN,ABSTAIN,False,True
+Missing metric,ABSTAIN,ABSTAIN,False,True
+Invalid range,ABSTAIN,ABSTAIN,False,True
+NaN telemetry,ABSTAIN,ABSTAIN,False,True
+Invalid sampling interval,ABSTAIN,ABSTAIN,False,True
+Invalid threshold,ABSTAIN,ABSTAIN,False,True
+Valid history,FORECAST_GENERATED,FORECAST_GENERATED,False,True
+Custom thresholds,FORECAST_GENERATED,FORECAST_GENERATED,False,True

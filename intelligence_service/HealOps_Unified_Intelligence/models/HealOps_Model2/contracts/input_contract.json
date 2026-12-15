@@ -1,0 +1,27 @@
+{
+    "model_id": "healops_model_2",
+    "version": "4.0.0",
+    "input": {
+        "message": {
+            "type": "string",
+            "required": true,
+            "description": "Raw application log message"
+        }
+    },
+    "supported_categories": [
+        "NORMAL",
+        "API_FAILURE",
+        "DATABASE_FAILURE",
+        "RESOURCE_MISSING",
+        "CONFIGURATION_ERROR",
+        "TIMEOUT",
+        "MEMORY_PRESSURE",
+        "CPU_OVERLOAD",
+        "NETWORK_FAILURE",
+        "DEPENDENCY_FAILURE",
+        "PERMISSION_ERROR",
+        "STORAGE_FAILURE"
+    ],
+    "invalid_input_behavior": "UNKNOWN",
+    "batch_inference_supported": true
+}

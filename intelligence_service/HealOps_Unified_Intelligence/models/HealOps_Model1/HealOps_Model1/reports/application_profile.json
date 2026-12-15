@@ -1,0 +1,24 @@
+{
+    "baseline": {
+        "latency_ms": {
+            "median": 8.432290666670877,
+            "mad": 0.695323000021137,
+            "scale": 5.0
+        },
+        "process_cpu_percent": {
+            "median": 0.0,
+            "mad": 0.0,
+            "scale": 5.0
+        },
+        "process_memory_mb": {
+            "median": 19.359375,
+            "mad": 0.015625,
+            "scale": 5.0
+        }
+    },
+    "ml_threshold": 0.7580303921286973,
+    "statistical_threshold": 5.0,
+    "error_rate_threshold": 0.3333333333333333,
+    "calibration_samples": 100,
+    "calibration_runs": 5
+}

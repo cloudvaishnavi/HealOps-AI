@@ -1,0 +1,28 @@
+{
+    "model_id": "healops_model_5",
+    "version": "1.0.0",
+    "architecture": "ADAPTIVE_BAYESIAN_RECOVERY_RANKING",
+    "maximum_attempts": 3,
+    "cooldown_seconds": 30,
+    "minimum_history_samples": 5,
+    "bayesian_prior_alpha": 1.0,
+    "bayesian_prior_beta": 1.0,
+    "ranking_weights": {
+        "historical_success": 0.45,
+        "policy_relevance": 0.3,
+        "execution_duration": 0.1,
+        "safety": 0.15
+    },
+    "risk_scores": {
+        "NONE": 1.0,
+        "LOW": 1.0,
+        "MEDIUM": 0.65,
+        "HIGH": 0.25
+    },
+    "require_verified_outcomes": true,
+    "require_registered_service": true,
+    "require_allowed_action": true,
+    "require_verified_backup": true,
+    "unknown_failure_abstention": true,
+    "direct_recovery_authorization": false
+}

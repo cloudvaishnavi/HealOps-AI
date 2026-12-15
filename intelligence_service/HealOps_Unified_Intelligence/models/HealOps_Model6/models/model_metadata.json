@@ -1,0 +1,40 @@
+{
+    "model_id": "healops_model_6",
+    "version": "1.0.0",
+    "architecture": "EVIDENCE_FUSION_AND_SELECTIVE_ABSTENTION",
+    "trained_ml_model": false,
+    "supported_components": {
+        "anomaly_detection": "healops_model_1",
+        "log_classification": "healops_model_2",
+        "failure_forecasting": "healops_model_3",
+        "root_cause_analysis": "healops_model_4",
+        "recovery_recommendation": "healops_model_5"
+    },
+    "evaluation": {
+        "controlled_scenarios": 32,
+        "challenge_scenarios": 25,
+        "total_scenarios": 57,
+        "inference_parity": 57,
+        "acceptance": {
+            "controlled_validation": true,
+            "unfamiliar_application_validation": true,
+            "no_unauthorized_recovery": true,
+            "no_direct_execution": true,
+            "unsafe_scenarios_rejected": true,
+            "valid_scenarios_accepted": true,
+            "forecast_only_protection": true
+        }
+    },
+    "source_sha256": "e7f5523f2d3f89ad1dfb4b2cbf4943591998d2959d2abbdd87e028e33502aa66",
+    "data_provenance": "AUTHORED_CONTROLLED",
+    "recovery_authorized": false,
+    "limitations": [
+        "Evidence scores are heuristic, not probabilities.",
+        "Thresholds are engineering-defined.",
+        "Normalized evidence requires trusted backend adapters.",
+        "Scenario tests do not establish production accuracy.",
+        "Application identity must be enforced by the backend.",
+        "Actual model output integration remains to be tested.",
+        "Recovery execution requires independent policy checks."
+    ]
+}

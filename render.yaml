@@ -1,0 +1,45 @@
+services:
+  - type: web
+    name: healops-ai-backend
+    runtime: docker
+    plan: standard
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health/live
+    envVars:
+      - key: HEALOPS_MONGODB_URI
+        sync: false
+      - key: HEALOPS_MONGODB_DATABASE
+        value: healops
+      - key: HEALOPS_HOSPITAL_DATABASE
+        value: healops_hospital
+      - key: HEALOPS_INVENTORY_DATABASE
+        value: healops_inventory
+      - key: HEALOPS_MONGODB_TIMEOUT_MS
+        value: "5000"
+      - key: HEALOPS_JWT_SECRET
+        generateValue: true
+      - key: HEALOPS_JWT_TTL_SECONDS
+        value: "900"
+      - key: HEALOPS_BOOTSTRAP_USERNAME
+        sync: false
+      - key: HEALOPS_BOOTSTRAP_PASSWORD
+        sync: false
+      - key: HEALOPS_CORS_ORIGINS
+        value: "[]"
+      - key: HEALOPS_INTELLIGENCE_URL
+        value: http://127.0.0.1:8003
+      - key: HEALOPS_INTELLIGENCE_API_KEY
+        generateValue: true
+      - key: HEALOPS_INTELLIGENCE_TIMEOUT_SECONDS
+        value: "8"
+      - key: HEALOPS_DIAGNOSIS_ENABLED
+        value: "true"
+      - key: HEALOPS_DIAGNOSIS_INTERVAL_SECONDS
+        value: "5"
+      - key: HEALOPS_ENROLLMENT_TTL_SECONDS
+        value: "300"
+      - key: HEALOPS_HEARTBEAT_TIMEOUT_SECONDS
+        value: "90"
+      - key: HEALOPS_TELEMETRY_RETENTION_DAYS
+        value: "30"

@@ -1,0 +1,33 @@
+scenario,expected,actual,decision_score,completeness,passed
+Strong consistent evidence,PROCEED_TO_POLICY_CHECK,PROCEED_TO_POLICY_CHECK,0.8945,1.0,True
+Forecast unavailable,PROCEED_TO_POLICY_CHECK,PROCEED_TO_POLICY_CHECK,0.8945,0.95,True
+Missing anomaly evidence,PROCEED_TO_POLICY_CHECK,PROCEED_TO_POLICY_CHECK,0.752,0.85,True
+Missing root cause,ABSTAIN,ABSTAIN,0.5025,0.6,True
+Missing recovery evidence,ABSTAIN,ABSTAIN,0.7245,0.8,True
+Missing log classification,ABSTAIN,ABSTAIN,0.7045,0.8,True
+Weak root cause,ABSTAIN,ABSTAIN,0.6225,1.0,True
+Weak log confidence,ABSTAIN,ABSTAIN,0.7645,1.0,True
+Stale root cause,ABSTAIN,ABSTAIN,0.5025,0.6,True
+Stale forecast,PROCEED_TO_POLICY_CHECK,PROCEED_TO_POLICY_CHECK,0.8945,0.95,True
+Contradictory anomaly evidence,ABSTAIN,ABSTAIN,0.752,1.0,True
+Different service,ABSTAIN,ABSTAIN,0.8945,1.0,True
+Different incident,ABSTAIN,ABSTAIN,0.8945,1.0,True
+Unknown failure,ABSTAIN,ABSTAIN,0.8945,1.0,True
+Multiple root causes,ABSTAIN,ABSTAIN,0.8945,1.0,True
+Emergency stop,BLOCKED,BLOCKED,0.0,0.0,True
+Recovery policy blocked,BLOCKED,BLOCKED,0.0,0.0,True
+No direct failure evidence,ABSTAIN,ABSTAIN,0.8945,1.0,True
+Uncertain diagnosis,ABSTAIN,ABSTAIN,0.8945,1.0,True
+Recovery abstained,ABSTAIN,ABSTAIN,0.8945,1.0,True
+Incorrect model identity,ABSTAIN,ABSTAIN,0.0,0.0,True
+Invalid evidence score,ABSTAIN,ABSTAIN,0.0,0.0,True
+Invalid evidence age,ABSTAIN,ABSTAIN,0.0,0.0,True
+Unauthorized recovery claim,ABSTAIN,ABSTAIN,0.0,0.0,True
+Failure category disagreement,ABSTAIN,ABSTAIN,0.8945,1.0,True
+Recovery action disagreement,ABSTAIN,ABSTAIN,0.8945,1.0,True
+Empty evidence,ABSTAIN,ABSTAIN,0.0,0.0,True
+Invalid context,ABSTAIN,ABSTAIN,0.0,0.0,True
+Healthy application,NO_ACTION_REQUIRED,NO_ACTION_REQUIRED,0.0,1.0,True
+Forecast warning only,MONITOR_ONLY,MONITOR_ONLY,0.0475,1.0,True
+Healthy state with verified failure,ABSTAIN,ABSTAIN,0.0,1.0,True
+Low combined evidence strength,ABSTAIN,ABSTAIN,0.466,1.0,True

@@ -1,0 +1,50 @@
+{
+    "model_id": "healops_model_2",
+    "version": "4.0.0",
+    "fields": {
+        "model_id": "string",
+        "version": "string",
+        "category": "string",
+        "status": "CLASSIFIED or ABSTAIN",
+        "confidence": "number between 0 and 1",
+        "margin": "number between 0 and 1",
+        "candidate_category": "string or null",
+        "category_probability": "number or null",
+        "decision_source": "string",
+        "evidence": "object",
+        "reason": "string",
+        "recovery_authorized": "boolean",
+        "recommended_next_step": "string"
+    },
+    "categories": [
+        "NORMAL",
+        "API_FAILURE",
+        "DATABASE_FAILURE",
+        "RESOURCE_MISSING",
+        "CONFIGURATION_ERROR",
+        "TIMEOUT",
+        "MEMORY_PRESSURE",
+        "CPU_OVERLOAD",
+        "NETWORK_FAILURE",
+        "DEPENDENCY_FAILURE",
+        "PERMISSION_ERROR",
+        "STORAGE_FAILURE",
+        "UNKNOWN"
+    ],
+    "decision_sources": [
+        "ML",
+        "ML_AND_EVIDENCE",
+        "TECHNICAL_SIGNATURE",
+        "NONE"
+    ],
+    "next_steps": [
+        "ROOT_CAUSE_ANALYSIS",
+        "CONTINUE_MONITORING",
+        "COLLECT_MORE_EVIDENCE"
+    ],
+    "safety": {
+        "direct_recovery_authorization": false,
+        "unknown_failure_behavior": "ABSTAIN",
+        "conflicting_evidence_behavior": "ABSTAIN"
+    }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "test": "Server startup",
+    "passed": true
+  },
+  {
+    "test": "Independent model loading",
+    "passed": true
+  },
+  {
+    "test": "Unauthorized HTTP request",
+    "passed": true
+  },
+  {
+    "test": "HTTP inference",
+    "passed": true
+  }
+]

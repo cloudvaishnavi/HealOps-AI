@@ -1,0 +1,26 @@
+scenario,expected,actual,passed
+banking: consistent evidence,PROCEED_TO_POLICY_CHECK,PROCEED_TO_POLICY_CHECK,True
+banking: unverified failure,ABSTAIN,ABSTAIN,True
+banking: stale root cause,ABSTAIN,ABSTAIN,True
+banking: contradictory evidence,ABSTAIN,ABSTAIN,True
+banking: emergency stop,BLOCKED,BLOCKED,True
+ecommerce: consistent evidence,PROCEED_TO_POLICY_CHECK,PROCEED_TO_POLICY_CHECK,True
+ecommerce: unverified failure,ABSTAIN,ABSTAIN,True
+ecommerce: stale root cause,ABSTAIN,ABSTAIN,True
+ecommerce: contradictory evidence,ABSTAIN,ABSTAIN,True
+ecommerce: emergency stop,BLOCKED,BLOCKED,True
+education: consistent evidence,PROCEED_TO_POLICY_CHECK,PROCEED_TO_POLICY_CHECK,True
+education: unverified failure,ABSTAIN,ABSTAIN,True
+education: stale root cause,ABSTAIN,ABSTAIN,True
+education: contradictory evidence,ABSTAIN,ABSTAIN,True
+education: emergency stop,BLOCKED,BLOCKED,True
+logistics: consistent evidence,PROCEED_TO_POLICY_CHECK,PROCEED_TO_POLICY_CHECK,True
+logistics: unverified failure,ABSTAIN,ABSTAIN,True
+logistics: stale root cause,ABSTAIN,ABSTAIN,True
+logistics: contradictory evidence,ABSTAIN,ABSTAIN,True
+logistics: emergency stop,BLOCKED,BLOCKED,True
+government: consistent evidence,PROCEED_TO_POLICY_CHECK,PROCEED_TO_POLICY_CHECK,True
+government: unverified failure,ABSTAIN,ABSTAIN,True
+government: stale root cause,ABSTAIN,ABSTAIN,True
+government: contradictory evidence,ABSTAIN,ABSTAIN,True
+government: emergency stop,BLOCKED,BLOCKED,True

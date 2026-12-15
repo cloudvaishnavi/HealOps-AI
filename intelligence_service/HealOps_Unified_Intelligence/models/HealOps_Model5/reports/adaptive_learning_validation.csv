@@ -1,0 +1,5 @@
+stage,action,ranking_score,estimated_success,history_samples
+Cold start,RECONNECT_DATABASE,0.725,0.5,0
+Cold start,RESTART_SERVICE,0.5725,0.5,0
+Historical learning,RESTART_SERVICE,0.7923,0.9091,20
+Historical learning,RECONNECT_DATABASE,0.5509,0.0909,20

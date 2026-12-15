@@ -1,0 +1,11 @@
+test,accepted,rejected,passed
+Valid recovery record,1,0,True
+Duplicate recovery record,1,1,True
+Unverified outcome,0,1,True
+Negative duration,0,1,True
+NaN duration,0,1,True
+Invalid success value,0,1,True
+Invalid action,0,1,True
+Missing required fields,0,1,True
+Future timestamp,0,1,True
+Invalid timestamp,0,1,True

@@ -1,0 +1,55 @@
+{
+    "API_FAILURE": [
+        "RESTART_SERVICE",
+        "SWITCH_TO_BACKUP",
+        "ENABLE_CIRCUIT_BREAKER"
+    ],
+    "DATABASE_FAILURE": [
+        "RECONNECT_DATABASE",
+        "RESTART_SERVICE",
+        "SWITCH_TO_BACKUP"
+    ],
+    "RESOURCE_MISSING": [
+        "RESTORE_RESOURCE",
+        "SWITCH_TO_BACKUP"
+    ],
+    "CONFIGURATION_ERROR": [
+        "ROLLBACK_CONFIGURATION",
+        "RELOAD_CONFIGURATION"
+    ],
+    "TIMEOUT": [
+        "RETRY_WITH_BACKOFF",
+        "ENABLE_CIRCUIT_BREAKER",
+        "SWITCH_TO_BACKUP"
+    ],
+    "MEMORY_PRESSURE": [
+        "REDUCE_WORKLOAD",
+        "RESTART_SERVICE",
+        "SCALE_SERVICE"
+    ],
+    "CPU_OVERLOAD": [
+        "REDUCE_WORKLOAD",
+        "SCALE_SERVICE"
+    ],
+    "NETWORK_FAILURE": [
+        "RETRY_WITH_BACKOFF",
+        "SWITCH_TO_BACKUP",
+        "ENABLE_CIRCUIT_BREAKER"
+    ],
+    "DEPENDENCY_FAILURE": [
+        "ENABLE_CIRCUIT_BREAKER",
+        "SWITCH_TO_BACKUP",
+        "RETRY_WITH_BACKOFF"
+    ],
+    "PERMISSION_ERROR": [
+        "MANUAL_INVESTIGATION"
+    ],
+    "STORAGE_FAILURE": [
+        "ROTATE_LOGS",
+        "SWITCH_TO_BACKUP"
+    ],
+    "UNKNOWN": [
+        "MANUAL_INVESTIGATION"
+    ],
+    "NORMAL": []
+}

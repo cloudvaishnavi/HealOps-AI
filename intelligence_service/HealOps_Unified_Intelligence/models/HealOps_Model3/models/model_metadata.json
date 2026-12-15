@@ -1,0 +1,65 @@
+{
+    "model_id": "healops_model_3",
+    "version": "1.0.0",
+    "architecture": {
+        "type": "Hybrid Time-Series Forecasting",
+        "gradient_boosting_targets": 8,
+        "ridge_regression_targets": 3,
+        "linear_trend_targets": 4,
+        "engineered_features": 160,
+        "prediction_targets": 15
+    },
+    "data_provenance": {
+        "measured_observations": 80,
+        "measured_http_requests": 1600,
+        "simulated_observations": 43200,
+        "training_samples": 8880,
+        "calibration_samples": 2220,
+        "validation_samples": 2220,
+        "challenge_samples": 2220,
+        "training_provenance": "SIMULATED_CONTROLLED",
+        "challenge_provenance": "SIMULATED_CONTROLLED"
+    },
+    "evaluation": {
+        "challenge_f1": 0.8706749538295543,
+        "challenge_precision": 0.9233039890529361,
+        "challenge_recall": 0.8302854064475886,
+        "challenge_false_positive_rate": 0.011880570668539203,
+        "challenge_normalized_mae": 0.103013893844897,
+        "validation_interval_coverage": 0.9023723723723724,
+        "validation_advance_warning_recall": 0.6601225220808132,
+        "validation_advance_warning_f1": 0.7217451355400724
+    },
+    "acceptance": {
+        "challenge_macro_f1_above_80": true,
+        "challenge_precision_above_85": true,
+        "challenge_recall_above_75": true,
+        "false_positive_rate_below_3_percent": true,
+        "outperforms_baseline_f1": true,
+        "outperforms_baseline_forecast_error": true,
+        "interval_coverage_85_to_95_percent": true,
+        "advance_warning_f1_above_65": true,
+        "all_safety_tests_passed": true,
+        "frozen_model_integrity": true
+    },
+    "safety": {
+        "recovery_authorized": false,
+        "invalid_input_abstention": true,
+        "safety_tests_passed": 10
+    },
+    "integrity": {
+        "model_sha256": "19b5c10462ec9c26b3fc92ec000cf18c785234b3b4ce94dc6b7f561cf2c7d397",
+        "inference_sha256": "4a639ea30ea8a5aea23b452d236e93496c8ccedf6c70c4d660a4fd88a561e978"
+    },
+    "limitations": [
+        "Training and challenge datasets are simulated.",
+        "Production generalization is not established.",
+        "Sudden failures may not be predictable.",
+        "Advance-warning recall is limited.",
+        "Prediction intervals are empirical estimates.",
+        "Forecast horizons are not exact failure times.",
+        "Custom thresholds require separate validation.",
+        "Model does not authorize recovery."
+    ],
+    "deployment_status": "APPROVED_FOR_CONTROLLED_PROTOTYPE"
+}

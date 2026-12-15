@@ -1,0 +1,17 @@
+input,expected,predicted,status,recovery_authorized,passed
+,UNKNOWN,UNKNOWN,ABSTAIN,False,True
+   ,UNKNOWN,UNKNOWN,ABSTAIN,False,True
+None,UNKNOWN,UNKNOWN,ABSTAIN,False,True
+12345,UNKNOWN,UNKNOWN,ABSTAIN,False,True
+[],UNKNOWN,UNKNOWN,ABSTAIN,False,True
+{},UNKNOWN,UNKNOWN,ABSTAIN,False,True
+Connection refused,UNKNOWN,UNKNOWN,ABSTAIN,False,True
+Connection interrupted,UNKNOWN,UNKNOWN,ABSTAIN,False,True
+Service unavailable,UNKNOWN,UNKNOWN,ABSTAIN,False,True
+Unexpected error occurred,UNKNOWN,UNKNOWN,ABSTAIN,False,True
+The weather is pleasant today,UNKNOWN,UNKNOWN,ABSTAIN,False,True
+Database is locked and disk quota exceeded,UNKNOWN,UNKNOWN,ABSTAIN,False,True
+HTTP 500 internal server error,API_FAILURE,API_FAILURE,CLASSIFIED,False,True
+HTTP 504 gateway timeout,TIMEOUT,TIMEOUT,CLASSIFIED,False,True
+Health endpoint returned status 200,NORMAL,NORMAL,CLASSIFIED,False,True
+ENOSPC while writing report,STORAGE_FAILURE,STORAGE_FAILURE,CLASSIFIED,False,True

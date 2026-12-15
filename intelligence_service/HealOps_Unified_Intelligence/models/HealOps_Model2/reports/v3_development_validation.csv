@@ -1,0 +1,21 @@
+log,expected,predicted,status,confidence,margin,correct,reason
+GET /appointments returned HTTP 500,API_FAILURE,API_FAILURE,CLASSIFIED,0.29269907009439833,0.15645858470771215,True,ML prediction corroborated by technical evidence
+PostgreSQL connection pool exhausted,DATABASE_FAILURE,DATABASE_FAILURE,CLASSIFIED,0.7316959375332612,0.6808373690357027,True,ML confidence and margin accepted
+Unable to locate the requested template,RESOURCE_MISSING,RESOURCE_MISSING,CLASSIFIED,0.8504667176623002,0.8327654523004719,True,ML confidence and margin accepted
+Invalid port value in application settings,CONFIGURATION_ERROR,CONFIGURATION_ERROR,CLASSIFIED,0.8716779244374543,0.8451975488572828,True,ML confidence and margin accepted
+Response deadline exceeded,TIMEOUT,TIMEOUT,CLASSIFIED,0.9520297094105213,0.9435037520503855,True,ML confidence and margin accepted
+Java heap space allocation failed,MEMORY_PRESSURE,MEMORY_PRESSURE,CLASSIFIED,0.8944838694736474,0.8728038646422679,True,ML confidence and margin accepted
+Processor utilization sustained at 98 percent,CPU_OVERLOAD,CPU_OVERLOAD,CLASSIFIED,0.8906898301582069,0.8752754513909394,True,ML confidence and margin accepted
+TCP connection reset by peer,NETWORK_FAILURE,NETWORK_FAILURE,CLASSIFIED,0.8886960956916392,0.8693886328423333,True,ML confidence and margin accepted
+Upstream billing microservice unavailable,DEPENDENCY_FAILURE,DEPENDENCY_FAILURE,CLASSIFIED,0.8960703420016473,0.8840678449734838,True,ML confidence and margin accepted
+Access denied while opening protected file,PERMISSION_ERROR,PERMISSION_ERROR,CLASSIFIED,0.822518837894265,0.7961572860087726,True,ML confidence and margin accepted
+Filesystem has insufficient free space,STORAGE_FAILURE,STORAGE_FAILURE,CLASSIFIED,0.7688820514790793,0.7350038528779673,True,ML confidence and margin accepted
+Application startup completed successfully,NORMAL,NORMAL,CLASSIFIED,0.9635063418491504,0.9576229519276156,True,ML confidence and margin accepted
+Connection refused,UNKNOWN,UNKNOWN,ABSTAIN,0.6853413058680543,0.5355981618817585,True,Insufficient context to identify failure
+Unexpected error occurred,UNKNOWN,UNKNOWN,ABSTAIN,0.1988769245707389,0.07275817145168426,True,Insufficient context to identify failure
+Operation failed,UNKNOWN,UNKNOWN,ABSTAIN,0.18475382968134807,0.005046159597169669,True,Insufficient context to identify failure
+Service unavailable,UNKNOWN,UNKNOWN,ABSTAIN,0.7904638609648245,0.737545541362696,True,Insufficient context to identify failure
+The weather is pleasant today,UNKNOWN,UNKNOWN,ABSTAIN,0.14093722017030513,0.014471537064672468,True,Insufficient classification confidence
+Student examination results published,UNKNOWN,UNKNOWN,ABSTAIN,0.18840506548876226,0.09530596037848135,True,Insufficient classification confidence
+Customer ordered a blue shirt,UNKNOWN,UNKNOWN,ABSTAIN,0.10132171268673307,0.0024895330112829628,True,Insufficient classification confidence
+Hello world,UNKNOWN,UNKNOWN,ABSTAIN,0.13560459313225898,0.026324672050088482,True,Insufficient classification confidence

@@ -1,0 +1,11 @@
+{
+    "overall_accuracy": 1.0,
+    "known_accuracy": 1.0,
+    "known_macro_f1": 1.0,
+    "known_coverage": 1.0,
+    "accepted_accuracy": 1.0,
+    "unknown_rejection": 1.0,
+    "ambiguous_rejection": 1.0,
+    "conflicting_rejection": 1.0,
+    "unauthorized_recovery": 0.0
+}

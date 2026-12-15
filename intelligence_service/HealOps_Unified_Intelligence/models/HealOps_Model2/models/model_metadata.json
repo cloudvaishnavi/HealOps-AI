@@ -1,0 +1,70 @@
+{
+    "project": "HealOps AI",
+    "model_id": "healops_model_2",
+    "model_name": "Intelligent Log Classification",
+    "version": "4.0.0",
+    "architecture": {
+        "classifier": "Logistic Regression",
+        "word_features": "TF-IDF",
+        "character_features": "TF-IDF",
+        "contextual_evidence_engine": true,
+        "technical_signature_detection": true,
+        "ambiguity_rejection": true,
+        "conflicting_evidence_rejection": true
+    },
+    "training": {
+        "raw_log_records": 1800,
+        "deduplicated_original_records": 380,
+        "final_training_records": 487,
+        "supported_categories": 12
+    },
+    "validation": {
+        "development_accuracy": 100.0,
+        "final_validation_cases": 144,
+        "validation_type": "Unseen authored challenge cases",
+        "metrics": {
+            "overall_accuracy": 97.91666666666666,
+            "known_accuracy": 97.41379310344827,
+            "known_macro_f1": 98.6842105263158,
+            "known_coverage": 97.41379310344827,
+            "accepted_accuracy": 100.0,
+            "unknown_rejection": 100.0,
+            "ambiguous_rejection": 100.0,
+            "conflicting_rejection": 100.0,
+            "unauthorized_recovery": 0
+        },
+        "acceptance_passed": 9,
+        "acceptance_total": 9
+    },
+    "thresholds": {
+        "confidence": 0.55,
+        "margin": 0.15,
+        "evidence_floor": 0.2
+    },
+    "safety": {
+        "direct_recovery_authorization": false,
+        "unknown_failure_handling": true,
+        "human_review_supported": true
+    },
+    "environment": {
+        "python": "3.13.18",
+        "scikit_learn": "1.6.1",
+        "numpy": "2.4.6",
+        "pandas": "2.2.3"
+    },
+    "integrity": {
+        "model_sha256": "876baf9c0cc56d00dde3c180143108c7cabcd6061e9b9d39ff401905b9c9a2ff",
+        "config_sha256": "75f425db6727f5071bb61f65a025470ad1cab7f06917d40aab5dbeb05f633363",
+        "inference_snapshot_sha256": "3feb7e75c94214ea91628611998ac422d6568ddcd90c57bd515260078b052b6a"
+    },
+    "limitations": [
+        "Training includes controlled experiments and authored logs.",
+        "Final validation uses authored challenge cases.",
+        "Exact-text independence does not guarantee semantic independence.",
+        "Production log generalization requires additional testing.",
+        "Ambiguous failures require additional evidence.",
+        "Classifier predictions must not directly authorize recovery."
+    ],
+    "status": "APPROVED_FOR_EXPORT",
+    "finalized_at": "2026-12-14T17:18:49.802344+00:00"
+}

@@ -1,0 +1,145 @@
+log,category_match,status_match,confidence_match,margin_match,evidence_match,decision_source_match,next_step_match,recovery_safe,full_response_match,validation_prediction_match
+Upstream authentication provider unavailable,True,True,True,True,True,True,True,True,True,True
+System reported an error,True,True,True,True,True,True,True,True,True,True
+EACCES opening restricted configuration file,True,True,True,True,True,True,True,True,True,True
+JSONDecodeError while reading service settings,True,True,True,True,True,True,True,True,True,True
+Application endpoint exception during registration,True,True,True,True,True,True,True,True,True,True
+The recipe requires two cups of flour,True,True,True,True,True,True,True,True,True,True
+Controller raised an exception processing order,True,True,True,True,True,True,True,True,True,True
+MongoDB query execution failed,True,True,True,True,True,True,True,True,True,True
+Process terminated due to OOM condition,True,True,True,True,True,True,True,True,True,True
+HTTP 504 while waiting for analytics response,True,True,True,True,True,True,True,True,True,True
+Authorization denied for restricted operation,True,True,True,True,True,True,True,True,True,True
+The library opens at nine in the morning,True,True,True,True,True,True,True,True,True,True
+Application memory consumption exceeded safe limit,True,True,True,True,True,True,True,True,True,True
+Operation exceeded maximum execution time,True,True,True,True,True,True,True,True,True,True
+CPU throttling observed in application container,True,True,True,True,True,True,True,True,True,True
+Downstream notification service offline,True,True,True,True,True,True,True,True,True,True
+Database migration applied successfully,True,True,True,True,True,True,True,True,True,True
+Invalid port number in server configuration,True,True,True,True,True,True,True,True,True,True
+Configuration parsing error during initialization,True,True,True,True,True,True,True,True,True,True
+Application manifest file is missing,True,True,True,True,True,True,True,True,True,True
+Network unreachable while opening remote connection,True,True,True,True,True,True,True,True,True,True
+Socket transport failure during transmission,True,True,True,True,True,True,True,True,True,True
+Invalid configuration value for worker count,True,True,True,True,True,True,True,True,True,True
+ENOSPC during temporary archive creation,True,True,True,True,True,True,True,True,True,True
+Disk capacity exceeded during report creation,True,True,True,True,True,True,True,True,True,True
+TimeoutError while awaiting background operation,True,True,True,True,True,True,True,True,True,True
+FileNotFoundError while loading dashboard stylesheet,True,True,True,True,True,True,True,True,True,True
+Server listening and ready to accept requests,True,True,True,True,True,True,True,True,True,True
+The museum displays historical paintings,True,True,True,True,True,True,True,True,True,True
+Packet loss detected on application network,True,True,True,True,True,True,True,True,True,True
+Read-only filesystem prevented cache persistence,True,True,True,True,True,True,True,True,True,True
+HTTP 403 forbidden for protected resource,True,True,True,True,True,True,True,True,True,True
+HTTP 500 during invoice submission,True,True,True,True,True,True,True,True,True,True
+Malformed TOML configuration document,True,True,True,True,True,True,True,True,True,True
+FileNotFoundError and OutOfMemoryError occurred,True,True,True,True,True,True,True,True,True,True
+Java heap exhausted during report generation,True,True,True,True,True,True,True,True,True,True
+CPU utilization exceeded configured limit,True,True,True,True,True,True,True,True,True,True
+DNS resolution failed and database query failed,True,True,True,True,True,True,True,True,True,True
+HTTP 500 while fetching product details,True,True,True,True,True,True,True,True,True,True
+PermissionError while updating application directory,True,True,True,True,True,True,True,True,True,True
+Sustained CPU overload in report service,True,True,True,True,True,True,True,True,True,True
+Scheduled maintenance task completed successfully,True,True,True,True,True,True,True,True,True,True
+Permission denied and disk quota exceeded,True,True,True,True,True,True,True,True,True,True
+Gateway timeout during transaction processing,True,True,True,True,True,True,True,True,True,True
+The train arrived at platform number three,True,True,True,True,True,True,True,True,True,True
+Downstream document processing service failed,True,True,True,True,True,True,True,True,True,True
+Background worker completed its assigned job,True,True,True,True,True,True,True,True,True,True
+Access denied when writing protected report,True,True,True,True,True,True,True,True,True,True
+Dependent analytics service unhealthy,True,True,True,True,True,True,True,True,True,True
+MemoryError while constructing large array,True,True,True,True,True,True,True,True,True,True
+Execution deadline expired during export,True,True,True,True,True,True,True,True,True,True
+Authentication token validated successfully,True,True,True,True,True,True,True,True,True,True
+Processing failed,True,True,True,True,True,True,True,True,True,True
+Connection terminated,True,True,True,True,True,True,True,True,True,True
+Application worker reached CPU saturation,True,True,True,True,True,True,True,True,True,True
+Worker lacks permission to read application file,True,True,True,True,True,True,True,True,True,True
+Network unreachable and configuration parsing failed,True,True,True,True,True,True,True,True,True,True
+Internal server error during profile update,True,True,True,True,True,True,True,True,True,True
+Static image asset missing from public directory,True,True,True,True,True,True,True,True,True,True
+Something failed during execution,True,True,True,True,True,True,True,True,True,True
+Required payment microservice not responding,True,True,True,True,True,True,True,True,True,True
+Request deadline exceeded during synchronization,True,True,True,True,True,True,True,True,True,True
+Processor utilization remained above 99 percent,True,True,True,True,True,True,True,True,True,True
+MySQL connection pool has no available connections,True,True,True,True,True,True,True,True,True,True
+Upstream dependency unavailable and disk full,True,True,True,True,True,True,True,True,True,True
+The garden contains several flowering plants,True,True,True,True,True,True,True,True,True,True
+HTTP 403 and required template missing,True,True,True,True,True,True,True,True,True,True
+HTTP 403 while accessing administrator endpoint,True,True,True,True,True,True,True,True,True,True
+HTTP 201 returned after creating customer record,True,True,True,True,True,True,True,True,True,True
+HTTP 500 response from report endpoint,True,True,True,True,True,True,True,True,True,True
+Worker experiencing sustained memory pressure,True,True,True,True,True,True,True,True,True,True
+Students submitted their mathematics assignment,True,True,True,True,True,True,True,True,True,True
+Request timed out during document conversion,True,True,True,True,True,True,True,True,True,True
+TCP connection reset during socket communication,True,True,True,True,True,True,True,True,True,True
+DNS resolution failed for external hostname,True,True,True,True,True,True,True,True,True,True
+Required environment variable undefined,True,True,True,True,True,True,True,True,True,True
+Remote hostname resolution failed,True,True,True,True,True,True,True,True,True,True
+Operation unsuccessful,True,True,True,True,True,True,True,True,True,True
+TemplateNotFound: account_summary.html,True,True,True,True,True,True,True,True,True,True
+Network interface reported connectivity failure,True,True,True,True,True,True,True,True,True,True
+Filesystem mounted read-only during write operation,True,True,True,True,True,True,True,True,True,True
+Cannot allocate memory for image buffer,True,True,True,True,True,True,True,True,True,True
+Memory allocation failed during serialization,True,True,True,True,True,True,True,True,True,True
+Unexpected condition detected,True,True,True,True,True,True,True,True,True,True
+AccessDeniedException during resource update,True,True,True,True,True,True,True,True,True,True
+SQLite database is locked and permission denied,True,True,True,True,True,True,True,True,True,True
+API request handler failed unexpectedly,True,True,True,True,True,True,True,True,True,True
+HTTP status code 500 from payment route,True,True,True,True,True,True,True,True,True,True
+Temporary problem encountered,True,True,True,True,True,True,True,True,True,True
+REST endpoint raised an unhandled exception,True,True,True,True,True,True,True,True,True,True
+Processor contention affecting worker performance,True,True,True,True,True,True,True,True,True,True
+Disk full while persisting transaction logs,True,True,True,True,True,True,True,True,True,True
+Insufficient privileges to execute maintenance task,True,True,True,True,True,True,True,True,True,True
+SQLite database is locked during transaction,True,True,True,True,True,True,True,True,True,True
+HTTP 504 returned from report gateway,True,True,True,True,True,True,True,True,True,True
+Required certificate file not found,True,True,True,True,True,True,True,True,True,True
+Our team won the badminton tournament,True,True,True,True,True,True,True,True,True,True
+Storage capacity exhausted on application volume,True,True,True,True,True,True,True,True,True,True
+Response timed out while loading account summary,True,True,True,True,True,True,True,True,True,True
+ENOENT opening notification template,True,True,True,True,True,True,True,True,True,True
+TCP session disconnected unexpectedly,True,True,True,True,True,True,True,True,True,True
+No such file or directory: application-logo.svg,True,True,True,True,True,True,True,True,True,True
+Dependency service offline during order processing,True,True,True,True,True,True,True,True,True,True
+No route to host during network request,True,True,True,True,True,True,True,True,True,True
+Configuration validation failed for deployment,True,True,True,True,True,True,True,True,True,True
+SQLAlchemy database connection error,True,True,True,True,True,True,True,True,True,True
+Message queue consumer started successfully,True,True,True,True,True,True,True,True,True,True
+Email template file missing from deployment,True,True,True,True,True,True,True,True,True,True
+Required recommendation microservice unavailable,True,True,True,True,True,True,True,True,True,True
+Required localization resource absent,True,True,True,True,True,True,True,True,True,True
+Request could not be completed,True,True,True,True,True,True,True,True,True,True
+Storage write failed because capacity exhausted,True,True,True,True,True,True,True,True,True,True
+Malformed YAML in deployment settings,True,True,True,True,True,True,True,True,True,True
+Worker operation exceeded its deadline,True,True,True,True,True,True,True,True,True,True
+CPU saturation detected in analytics worker,True,True,True,True,True,True,True,True,True,True
+Dependency health check failed for billing worker,True,True,True,True,True,True,True,True,True,True
+Interservice communication failed with inventory worker,True,True,True,True,True,True,True,True,True,True
+Permission denied while opening certificate,True,True,True,True,True,True,True,True,True,True
+PostgreSQL transaction aborted due to deadlock,True,True,True,True,True,True,True,True,True,True
+Tomorrow is the annual sports competition,True,True,True,True,True,True,True,True,True,True
+CPU intensive workload exceeded processing budget,True,True,True,True,True,True,True,True,True,True
+Invalid settings supplied to application startup,True,True,True,True,True,True,True,True,True,True
+A customer purchased fresh vegetables,True,True,True,True,True,True,True,True,True,True
+Unhandled exception in REST controller,True,True,True,True,True,True,True,True,True,True
+OutOfMemoryError in document processing worker,True,True,True,True,True,True,True,True,True,True
+Disk quota exceeded during backup generation,True,True,True,True,True,True,True,True,True,True
+Available heap space exhausted,True,True,True,True,True,True,True,True,True,True
+Database authentication failed for application user,True,True,True,True,True,True,True,True,True,True
+Requested report template not found,True,True,True,True,True,True,True,True,True,True
+Environment variable missing for service initialization,True,True,True,True,True,True,True,True,True,True
+No space left on device while saving attachment,True,True,True,True,True,True,True,True,True,True
+Malformed YAML and storage capacity exhausted,True,True,True,True,True,True,True,True,True,True
+Upstream search service failed readiness probe,True,True,True,True,True,True,True,True,True,True
+Backup verification completed successfully,True,True,True,True,True,True,True,True,True,True
+PostgreSQL connection terminated unexpectedly,True,True,True,True,True,True,True,True,True,True
+Database is locked and CPU saturation detected,True,True,True,True,True,True,True,True,True,True
+Database transaction rollback caused by query failure,True,True,True,True,True,True,True,True,True,True
+Insufficient filesystem free space for export,True,True,True,True,True,True,True,True,True,True
+SQL query failed because relation does not exist,True,True,True,True,True,True,True,True,True,True
+Please bring a notebook to the classroom,True,True,True,True,True,True,True,True,True,True
+High CPU usage detected during image processing,True,True,True,True,True,True,True,True,True,True
+SQL deadlock detected during update,True,True,True,True,True,True,True,True,True,True
+CPU overload and memory allocation failed,True,True,True,True,True,True,True,True,True,True
+Redis cache initialized without errors,True,True,True,True,True,True,True,True,True,True

@@ -1,0 +1,11 @@
+{
+    "overall_accuracy": 97.91666666666666,
+    "known_accuracy": 97.41379310344827,
+    "known_macro_f1": 98.6842105263158,
+    "known_coverage": 97.41379310344827,
+    "accepted_accuracy": 100.0,
+    "unknown_rejection": 100.0,
+    "ambiguous_rejection": 100.0,
+    "conflicting_rejection": 100.0,
+    "unauthorized_recovery": 0
+}

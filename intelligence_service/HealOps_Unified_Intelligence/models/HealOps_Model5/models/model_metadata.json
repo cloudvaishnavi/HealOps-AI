@@ -1,0 +1,42 @@
+{
+    "model_id": "healops_model_5",
+    "version": "1.0.0",
+    "architecture": "ADAPTIVE_BAYESIAN_RECOVERY_RANKING",
+    "trained_ml_model": false,
+    "adaptive_statistical_learning": true,
+    "supported_actions": 12,
+    "supported_failure_categories": 13,
+    "evaluation": {
+        "recovery_scenarios": 29,
+        "recovery_pass_rate": 1.0,
+        "history_integrity_tests": 10,
+        "history_integrity_pass_rate": 1.0,
+        "inference_parity_tests": 29,
+        "cross_application_isolation": true,
+        "adaptive_learning": true
+    },
+    "acceptance": {
+        "recovery_scenario_validation": true,
+        "history_integrity": true,
+        "cold_start_handling": true,
+        "adaptive_historical_learning": true,
+        "cross_application_isolation": true,
+        "recovery_authorization_disabled": true,
+        "execution_disabled": true
+    },
+    "data_provenance": "SIMULATED_CONTROLLED_TEST",
+    "production_history_records": 0,
+    "source_sha256": "18f590310d544aa399c89c47a58c858ce22d1700a524fa3d0b6706f09f6ee83f",
+    "recovery_authorized": false,
+    "execution_performed": false,
+    "limitations": [
+        "Initial action mapping is engineering-defined.",
+        "Ranking scores are heuristic, not probabilities.",
+        "Historical success estimates use a Bayesian prior.",
+        "Validation uses simulated recovery outcomes.",
+        "Actual recovery effectiveness is not established.",
+        "Backend must provide trusted recovery context.",
+        "Backend must independently enforce recovery policies.",
+        "Simulated history must not enter production learning."
+    ]
+}

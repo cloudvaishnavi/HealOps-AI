@@ -1,0 +1,17 @@
+{
+    "latency_ms": {
+        "median": 1.8491800000030403,
+        "mad": 0.05647466671613666,
+        "scale": 5.0
+    },
+    "process_cpu_percent": {
+        "median": 0.0,
+        "mad": 0.0,
+        "scale": 5.0
+    },
+    "process_memory_mb": {
+        "median": 19.4140625,
+        "mad": 0.06640625,
+        "scale": 5.0
+    }
+}

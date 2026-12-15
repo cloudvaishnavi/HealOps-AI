@@ -1,0 +1,52 @@
+{
+    "type": "object",
+    "required": [
+        "model_id",
+        "version",
+        "status",
+        "is_anomaly",
+        "is_warning",
+        "evidence",
+        "recovery_authorized"
+    ],
+    "properties": {
+        "model_id": {
+            "type": "string"
+        },
+        "version": {
+            "type": "string"
+        },
+        "status": {
+            "enum": [
+                "HEALTHY",
+                "WARNING",
+                "ANOMALY",
+                "CALIBRATION_REQUIRED"
+            ]
+        },
+        "is_anomaly": {
+            "type": [
+                "boolean",
+                "null"
+            ]
+        },
+        "is_warning": {
+            "type": [
+                "boolean",
+                "null"
+            ]
+        },
+        "ml_score": {
+            "type": "number"
+        },
+        "statistical_score": {
+            "type": "number"
+        },
+        "evidence": {
+            "type": "array"
+        },
+        "recovery_authorized": {
+            "const": false
+        }
+    }
+}
