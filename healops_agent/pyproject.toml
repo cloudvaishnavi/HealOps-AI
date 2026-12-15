@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "healops-agent"
+version = "0.3.0"
+requires-python = ">=3.11"
+description = "Read-only monitoring agent for HealOps"
+dependencies = [
+    "pydantic>=2.11,<3",
+    "httpx>=0.28,<0.29",
+    "psutil>=6,<8",
+    "websockets>=16,<17",
+    "pywin32>=306; sys_platform == 'win32'",
+]
+
+[project.scripts]
+healops-agent = "healops_agent.__main__:main"
+
+[tool.setuptools]
+packages = ["healops_agent"]
+package-dir = {healops_agent = "."}

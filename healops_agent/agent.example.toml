@@ -1,0 +1,38 @@
+backend_url = "http://127.0.0.1:8000"
+allow_http_loopback = true
+websocket_heartbeat = true
+heartbeat_seconds = 15
+assignment_refresh_seconds = 15
+offline_assignment_seconds = 300
+queue_events = 5000
+queue_bytes = 10000000
+log_bytes_per_poll = 65536
+disk_path = 'C:\'
+
+[[applications]]
+application_id = "00000000000000000000000000000000"
+service = "example"
+health_url = "http://127.0.0.1:8101/health/live"
+interval_seconds = 10
+timeout_seconds = 4
+
+[[applications.probes]]
+name = "readiness"
+category = "readiness"
+url = "http://127.0.0.1:8101/health/ready"
+
+[applications.metrics]
+url = "http://127.0.0.1:8101/metrics"
+keys = ["requests_total", "server_errors_total"]
+
+# [[applications.logs]]
+# name = "service-requests"
+# service = "example"
+# path = 'C:\example\runtime\requests.jsonl'
+# start_at_beginning = false
+# approved_messages = ["request completed"]
+#
+# [applications.process]
+# pid = 1234
+# executable = 'C:\example\.venv\Scripts\python.exe'
+# required_arguments = ["-m", "example_service"]

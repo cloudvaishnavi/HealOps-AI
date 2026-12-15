@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HealOps AI — Developer Operations Console</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <!-- Left Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">HO</div>
+        <div>
+          <div class="brand-title">HealOps AI</div>
+          <div class="brand-sub">Dev Testing Console</div>
+        </div>
+      </div>
+
+      <nav class="nav" id="nav-list">
+        <button class="nav-item active" data-view="dashboard">Dashboard</button>
+        <button class="nav-item" data-view="applications">Applications</button>
+        <button class="nav-item" data-view="telemetry">Monitoring &amp; Telemetry</button>
+        <button class="nav-item" data-view="intelligence">AI Intelligence (6 Models)</button>
+        <button class="nav-item" data-view="incidents">Incidents &amp; Timeline</button>
+        <button class="nav-item" data-view="recovery">Recovery &amp; Approvals</button>
+        <button class="nav-item" data-view="analytics">Recovery Analytics</button>
+        <button class="nav-item" data-view="alerts">
+          <span>Alert Center</span>
+          <span class="nav-badge hidden" id="nav-alert-badge">0</span>
+        </button>
+        <button class="nav-item" data-view="reports">Reports &amp; Export</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="note-box">
+          <strong>Testing Console Only</strong>
+          <span>Separate from production frontend. No fabricated values. Credentials stay off disk.</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main workspace -->
+    <div class="main-area">
+      <!-- Top Bar -->
+      <header class="topbar">
+        <div class="topbar-group">
+          <button class="btn btn-ghost mobile-only" id="menu-toggle" type="button">Menu</button>
+          <label class="field-inline">
+            <span>Backend</span>
+            <input id="backend-url-input" type="url" value="http://127.0.0.1:8000" spellcheck="false" />
+          </label>
+          <button class="btn btn-sm" id="backend-apply-btn" type="button">Connect</button>
+          <span class="pill pill-muted" id="backend-status-pill">Backend: Checking</span>
+          <span class="pill pill-muted" id="intel-status-pill">Intelligence: Not Checked</span>
+          <span class="pill pill-muted hidden" id="estop-top-pill">Emergency Stop: CLEAR</span>
+        </div>
+
+        <div class="topbar-group">
+          <label class="field-inline">
+            <span>App Scope</span>
+            <select id="global-app-select">
+              <option value="">All Applications</option>
+            </select>
+          </label>
+          <label class="field-inline">
+            <span>Auto</span>
+            <select id="auto-refresh-select">
+              <option value="0">Off</option>
+              <option value="5000">5s</option>
+              <option value="10000" selected>10s</option>
+              <option value="30000">30s</option>
+            </select>
+          </label>
+          <button class="btn btn-sm" id="refresh-now-btn" type="button">Refresh</button>
+          <span class="user-badge hidden" id="user-badge">Signed Out</span>
+          <button class="btn btn-sm btn-danger hidden" id="logout-btn" type="button">Logout</button>
+        </div>
+      </header>
+
+      <!-- Global Error / Info Banners -->
+      <div class="banner-area">
+        <div class="banner banner-error hidden" id="error-banner"></div>
+        <div class="banner banner-info hidden" id="info-banner"></div>
+      </div>
+
+      <!-- Login Gate -->
+      <section class="login-gate" id="login-gate">
+        <div class="card login-card">
+          <h1>Sign in to HealOps AI Console</h1>
+          <p class="muted">
+            Authenticates against <code>POST /api/v1/auth/token</code> and verifies identity via
+            <code>GET /api/v1/auth/me</code>. Tokens stay in memory only for this session.
+          </p>
+          <form id="login-form" class="stack">
+            <label class="field">
+              <span>Username</span>
+              <input id="login-username" type="text" autocomplete="username" required minlength="3" />
+            </label>
+            <label class="field">
+              <span>Password</span>
+              <input id="login-password" type="password" autocomplete="current-password" required />
+            </label>
+            <button class="btn btn-primary" type="submit" id="login-submit-btn">Sign In</button>
+          </form>
+          <div class="status-line muted" id="login-status-text"></div>
+        </div>
+      </section>
+
+      <!-- Authenticated Views -->
+      <main class="content hidden" id="app-views">
+        <!-- 1. Dashboard -->
+        <section class="view" id="view-dashboard">
+          <div class="view-header">
+            <h2>Unified Application Health Dashboard</h2>
+            <span class="muted" id="dash-updated-at">Updated: Loading...</span>
+          </div>
+          <div class="kpi-grid" id="dash-kpis"></div>
+
+          <div class="two-col">
+            <div class="card">
+              <div class="card-head">
+                <h3>Intelligence &amp; Calibration Readiness</h3>
+              </div>
+              <div id="dash-calibration-body"></div>
+            </div>
+            <div class="card">
+              <div class="card-head">
+                <h3>Latest Persisted Failure-Risk Predictions</h3>
+              </div>
+              <div id="dash-predictions-body"></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h3>Registered Applications Overview</h3>
+            </div>
+            <div class="table-wrap" id="dash-apps-body"></div>
+          </div>
+        </section>
+
+        <!-- 2. Applications -->
+        <section class="view hidden" id="view-applications">
+          <div class="view-header">
+            <h2>Application Management</h2>
+            <span class="muted" id="apps-role-hint"></span>
+          </div>
+
+          <div class="two-col">
+            <div class="card">
+              <div class="card-head"><h3>Registered Applications</h3></div>
+              <div class="table-wrap" id="apps-table-body"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-head"><h3>Register Application</h3></div>
+              <form id="app-register-form" class="stack">
+                <label class="field">
+                  <span>Application Name</span>
+                  <input name="name" required maxlength="128" placeholder="e.g. Hospital App" />
+                </label>
+                <div class="grid-2">
+                  <label class="field">
+                    <span>Base URL</span>
+                    <input name="base_url" type="url" required placeholder="http://127.0.0.1:8001" />
+                  </label>
+                  <label class="field">
+                    <span>Health Path</span>
+                    <input name="health_check_path" required value="/health/live" />
+                  </label>
+                </div>
+                <div class="grid-2">
+                  <label class="field">
+                    <span>Monitoring Mode</span>
+                    <select name="monitoring_mode" id="reg-mode-select">
+                      <option value="EXTERNAL">EXTERNAL (Operator/Admin)</option>
+                      <option value="MANAGED">MANAGED (Admin Only)</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span>Technology</span>
+                    <input name="technology" required value="FastAPI" />
+                  </label>
+                </div>
+                <div class="grid-2">
+                  <label class="field">
+                    <span>Agent ID (Managed only)</span>
+                    <input name="agent_id" id="reg-agent-id" placeholder="32-char hex agent ID" />
+                  </label>
+                  <label class="field">
+                    <span>Interval (seconds)</span>
+                    <input name="monitoring_interval_seconds" type="number" min="5" max="3600" value="10" />
+                  </label>
+                </div>
+                <label class="checkbox-line">
+                  <input type="checkbox" name="sandbox" checked />
+                  <span>Sandbox / non-production target</span>
+                </label>
+                <div class="actions-row">
+                  <button class="btn btn-primary" type="submit" id="reg-submit-btn">Register Application</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="card" id="app-detail-card">
+            <div class="card-head"><h3>Selected Application Details, Agent &amp; Policy</h3></div>
+            <div id="app-detail-body" class="muted">Select an application from the table or top scope selector.</div>
+          </div>
+        </section>
+
+        <!-- 3. Monitoring & Telemetry -->
+        <section class="view hidden" id="view-telemetry">
+          <div class="view-header">
+            <h2>Monitoring &amp; Live Telemetry</h2>
+            <span class="pill pill-muted" id="tel-freshness-pill">No Application Selected</span>
+          </div>
+          <div class="kpi-grid" id="tel-kpis"></div>
+
+          <div class="two-col">
+            <div class="card">
+              <div class="card-head"><h3>Host &amp; Process CPU / Memory (%)</h3></div>
+              <div id="tel-chart-resources" class="chart-box"></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h3>HTTP Latency (ms) &amp; Error Rate (%)</h3></div>
+              <div id="tel-chart-http" class="chart-box"></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Recent Redacted Application Logs</h3></div>
+            <div class="table-wrap" id="tel-logs-body"></div>
+          </div>
+        </section>
+
+        <!-- 4. Six AI Intelligence Components -->
+        <section class="view hidden" id="view-intelligence">
+          <div class="view-header">
+            <h2>Six Intelligence Components</h2>
+            <div class="actions-row">
+              <button class="btn btn-primary btn-sm" id="intel-calibrate-btn" type="button">Calibrate Selected App (100 Samples)</button>
+            </div>
+          </div>
+          <div class="notice-strip">
+            Trained ML components and heuristic reasoning components are separated explicitly below. Heuristic scores are not calibrated probabilities, recommendations carry zero execution authority, and the backend retains the intelligence API key.
+          </div>
+          <div class="six-grid" id="intel-six-grid"></div>
+        </section>
+
+        <!-- 5. Incidents & Timeline -->
+        <section class="view hidden" id="view-incidents">
+          <div class="view-header">
+            <h2>Incident Management &amp; Chronological Timeline</h2>
+            <div class="actions-row">
+              <select id="inc-status-filter">
+                <option value="">All Statuses</option>
+                <option value="OPEN">OPEN</option>
+                <option value="RESOLVED">RESOLVED</option>
+              </select>
+            </div>
+          </div>
+          <div class="two-col">
+            <div class="card">
+              <div class="card-head"><h3>Detected Incidents</h3></div>
+              <div class="table-wrap" id="inc-table-body"></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h3>Incident Detail &amp; Evidence</h3></div>
+              <div id="inc-detail-body" class="muted">Select an incident to inspect its diagnosis and timeline.</div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-head"><h3>Unified Chronological Incident Timeline</h3></div>
+            <div id="inc-timeline-body" class="muted">Select an incident above to load persisted lifecycle events.</div>
+          </div>
+        </section>
+
+        <!-- 6. Recovery & Approvals -->
+        <section class="view hidden" id="view-recovery">
+          <div class="view-header">
+            <h2>Recovery Operations, Approvals &amp; Safety Controls</h2>
+            <div class="actions-row">
+              <button class="btn btn-danger btn-sm" id="estop-activate-btn" type="button">Activate Emergency Stop</button>
+              <button class="btn btn-success btn-sm" id="estop-resume-btn" type="button">Resume Recovery (Admin)</button>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <div class="card">
+              <div class="card-head"><h3>Pending Approvals &amp; Human Gate</h3></div>
+              <div class="table-wrap" id="rec-approvals-body"></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h3>Request Manual Recovery (Allowlisted Only)</h3></div>
+              <form id="manual-recovery-form" class="stack">
+                <p class="muted">Explicitly marked MANUAL recovery. Backend policy, capability, emergency stop, and safety checks still apply.</p>
+                <label class="field">
+                  <span>Open / Target Incident ID</span>
+                  <select name="incident_id" id="manual-incident-select" required></select>
+                </label>
+                <label class="field">
+                  <span>Supported Recovery Action</span>
+                  <select name="action" id="manual-action-select" required></select>
+                </label>
+                <label class="field">
+                  <span>Operator Reason</span>
+                  <input name="reason" required minlength="3" maxlength="256" placeholder="Verified service outage requiring restart" />
+                </label>
+                <button class="btn btn-warning" type="submit" id="manual-submit-btn">Request Manual Recovery</button>
+              </form>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h3>Recovery Records</h3>
+              <div class="tab-bar" id="rec-tabs">
+                <button class="tab active" data-rectab="jobs">Jobs</button>
+                <button class="tab" data-rectab="attempts">Attempts &amp; Agent Results</button>
+                <button class="tab" data-rectab="verifications">Verifications</button>
+                <button class="tab" data-rectab="audit">Audit Events</button>
+              </div>
+            </div>
+            <div class="table-wrap" id="rec-tab-body"></div>
+          </div>
+        </section>
+
+        <!-- 7. Analytics -->
+        <section class="view hidden" id="view-analytics">
+          <div class="view-header">
+            <h2>Recovery Analytics &amp; Definitions</h2>
+            <label class="field-inline">
+              <span>Window</span>
+              <select id="analytics-days-select">
+                <option value="">All Persisted History</option>
+                <option value="1">Last 24h</option>
+                <option value="7">Last 7 Days</option>
+                <option value="30">Last 30 Days</option>
+              </select>
+            </label>
+          </div>
+          <div class="kpi-grid" id="analytics-kpis"></div>
+          <div class="two-col">
+            <div class="card">
+              <div class="card-head"><h3>Daily Incident Trends (UTC)</h3></div>
+              <div class="table-wrap" id="analytics-trends-body"></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h3>Recovery Action Distribution</h3></div>
+              <div class="table-wrap" id="analytics-actions-body"></div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-head"><h3>Measured Metric Definitions</h3></div>
+            <div id="analytics-defs-body"></div>
+          </div>
+        </section>
+
+        <!-- 8. Alerts -->
+        <section class="view hidden" id="view-alerts">
+          <div class="view-header">
+            <h2>Persistent Alert Center</h2>
+            <div class="actions-row">
+              <select id="alert-type-filter">
+                <option value="">All Types</option>
+                <option value="APPLICATION_FAILURE">APPLICATION_FAILURE</option>
+                <option value="HIGH_RISK_PREDICTION">HIGH_RISK_PREDICTION</option>
+                <option value="AGENT_OFFLINE">AGENT_OFFLINE</option>
+                <option value="RECOVERY_STARTED">RECOVERY_STARTED</option>
+                <option value="RECOVERY_SUCCEEDED">RECOVERY_SUCCEEDED</option>
+                <option value="RECOVERY_FAILED">RECOVERY_FAILED</option>
+                <option value="HUMAN_APPROVAL_REQUIRED">HUMAN_APPROVAL_REQUIRED</option>
+                <option value="INTELLIGENCE_UNAVAILABLE">INTELLIGENCE_UNAVAILABLE</option>
+              </select>
+              <label class="checkbox-line">
+                <input type="checkbox" id="alert-unread-only" />
+                <span>Unread Only</span>
+              </label>
+              <button class="btn btn-sm" id="alerts-read-all-btn" type="button">Mark All Read</button>
+            </div>
+          </div>
+          <div class="kpi-grid" id="alerts-summary-kpis"></div>
+          <div class="card">
+            <div class="card-head"><h3>Deduplicated Alerts</h3></div>
+            <div class="table-wrap" id="alerts-table-body"></div>
+          </div>
+        </section>
+
+        <!-- 9. Reports -->
+        <section class="view hidden" id="view-reports">
+          <div class="view-header">
+            <h2>Safe Report Export (JSON &amp; CSV)</h2>
+            <span class="muted">Secrets, agent credentials, and password digests are excluded by backend export sanitizers.</span>
+          </div>
+          <div class="six-grid" id="reports-grid"></div>
+          <div class="card">
+            <div class="card-head"><h3>Last JSON Preview</h3></div>
+            <pre class="code-box" id="report-preview-box">Click a JSON or CSV export button above to generate a report.</pre>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Confirmation Modal -->
+  <div class="modal-backdrop hidden" id="confirm-modal">
+    <div class="modal-card">
+      <h3 id="modal-title">Confirm Action</h3>
+      <p id="modal-message" class="muted"></p>
+      <div class="field hidden" id="modal-reason-wrap">
+        <span id="modal-reason-label">Reason</span>
+        <input id="modal-reason-input" type="text" maxlength="256" />
+      </div>
+      <div class="actions-row modal-actions">
+        <button class="btn" id="modal-cancel-btn" type="button">Cancel</button>
+        <button class="btn btn-danger" id="modal-confirm-btn" type="button">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
